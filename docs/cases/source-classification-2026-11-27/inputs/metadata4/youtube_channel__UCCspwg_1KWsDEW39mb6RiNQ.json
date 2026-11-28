@@ -1,0 +1,61 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:26:34+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCCspwg_1KWsDEW39mb6RiNQ"
+  },
+  "channel": "Eyes In The Rockies",
+  "channel_follower_count": 24400,
+  "channel_id": "UCCspwg_1KWsDEW39mb6RiNQ",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCCspwg_1KWsDEW39mb6RiNQ",
+  "description": "Welcome to Eyes In The Rockies!\n\nDiscover Colorado’s Pike National Forest through stunning educational trail camera videos capturing Colorado wildlife in action. Watch mule deer, elk, moose, black bear, mountain lions, bobcats, coyotes, and more thriving in their natural habitat.\n\nPerfect for wildlife enthusiasts and nature lovers, this channel offers an up-close look at the Rocky Mountains’ hidden wonders while helping viewers learn about wildlife behavior, habitat use, seasonal movement, and how animals interact with their environment.\n\nAll footage is captured responsibly and presented for educational, informational, and conservation awareness purposes, offering real-world insights into Rocky Mountain wildlife through ethical observation.\n\nSubscribe today to explore and learn from trail camera videos of Colorado’s wildlife.\n\n#wildlife #trailcam #ColoradoWildlife #RockyMountains #wildlifephotography #wildlifeeducation #naturedocumentary\n",
+  "entity": "channel",
+  "id": "UCCspwg_1KWsDEW39mb6RiNQ",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCCspwg_1KWsDEW39mb6RiNQ/channel__UCCspwg_1KWsDEW39mb6RiNQ.raw.json.gz",
+  "source_names": [
+    "Eyes In The Rockies"
+  ],
+  "tags": [
+    "trail camera videos",
+    "wildlife videos",
+    "Colorado wildlife",
+    "Rocky Mountains",
+    "mule deer trail cam",
+    "black bear trail cam",
+    "moose trail cam",
+    "elk trail cam",
+    "mountain lion trail cam",
+    "bobcat trail cam",
+    "coyote trail cam",
+    "wildlife photography",
+    "Colorado nature",
+    "Pike National Forest"
+  ],
+  "uploader_id": "@EyesInTheRockies",
+  "url": "https://www.youtube.com/channel/UCCspwg_1KWsDEW39mb6RiNQ",
+  "vendor": "youtube",
+  "vendor_id": "UCCspwg_1KWsDEW39mb6RiNQ",
+  "view_count": null
+}

@@ -1,0 +1,57 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:25:19+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC8T83RXBVi4Sqe-bTyzqfHg"
+  },
+  "channel": "Main Effort HQ",
+  "channel_follower_count": 4060,
+  "channel_id": "UC8T83RXBVi4Sqe-bTyzqfHg",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UC8T83RXBVi4Sqe-bTyzqfHg",
+  "description": "Main Effort explains how modern warfare really works.\n\nWe go beyond the headlines with clear military analysis of the conflicts shaping our world, from the Russia–Ukraine war and NATO to China, Taiwan and the Middle East. Our videos break down military strategy, drone warfare, air defense, missiles, weapons systems and defense technology into easy-to-follow explanations, built on real numbers and reliable sources.\n\nWhether it’s geopolitics, battlefield tactics or the logistics behind the front line, we explain what really decides wars today.\n\nNo hype, no propaganda, just war explained.\n\nSubscribe for in-depth military analysis and modern warfare explained.\n",
+  "entity": "channel",
+  "id": "UC8T83RXBVi4Sqe-bTyzqfHg",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UC8T83RXBVi4Sqe-bTyzqfHg/channel__UC8T83RXBVi4Sqe-bTyzqfHg.raw.json.gz",
+  "source_names": [
+    "Main Effort HQ"
+  ],
+  "tags": [
+    "military analysis",
+    "modern warfare",
+    "drone warfare",
+    "Russia Ukraine war",
+    "NATO",
+    "military strategy",
+    "air defense",
+    "military technology",
+    "geopolitics",
+    "war explained"
+  ],
+  "uploader_id": "@MainEffortHQ",
+  "url": "https://www.youtube.com/channel/UC8T83RXBVi4Sqe-bTyzqfHg",
+  "vendor": "youtube",
+  "vendor_id": "UC8T83RXBVi4Sqe-bTyzqfHg",
+  "view_count": null
+}

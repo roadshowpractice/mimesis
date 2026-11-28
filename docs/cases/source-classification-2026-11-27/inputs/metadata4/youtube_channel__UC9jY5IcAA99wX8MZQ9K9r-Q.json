@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:25:27+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC9jY5IcAA99wX8MZQ9K9r-Q"
+  },
+  "channel": "The Electronic Intifada",
+  "channel_follower_count": 351000,
+  "channel_id": "UC9jY5IcAA99wX8MZQ9K9r-Q",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UC9jY5IcAA99wX8MZQ9K9r-Q",
+  "description": "The Electronic Intifada is an independent online news publication and educational resource focusing on Palestine, its people, politics, culture and place in the world. \n\nFounded in 2001, The Electronic Intifada has won awards and earned widespread recognition for publishing original, high-quality news and analysis, and first-person accounts and reviews. The Electronic Intifada’s writers and reporters include Palestinians and others living inside Palestine and everywhere else that news about Palestine and Palestinians is made. \n\n𝐓𝐡𝐞 𝐄𝐥𝐞𝐜𝐭𝐫𝐨𝐧𝐢𝐜 𝐈𝐧𝐭𝐢𝐟𝐚𝐝𝐚\n\nVisit our website for more reporting: http://electronicintifada.net\n\nRumble: https://rumble.com/c/intifada \nFacebook: https://www.facebook.com/electronicintifada\nTwitter: https://twitter.com/intifada\nInstagram: https://www.instagram.com/electronicintifada/\nSoundcloud: https://soundcloud.com/intifada\n\n#TheElectronicIntifada\n",
+  "entity": "channel",
+  "id": "UC9jY5IcAA99wX8MZQ9K9r-Q",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UC9jY5IcAA99wX8MZQ9K9r-Q/channel__UC9jY5IcAA99wX8MZQ9K9r-Q.raw.json.gz",
+  "source_names": [
+    "The Electronic Intifada"
+  ],
+  "tags": [],
+  "uploader_id": "@TheElectronicIntifada",
+  "url": "https://www.youtube.com/channel/UC9jY5IcAA99wX8MZQ9K9r-Q",
+  "vendor": "youtube",
+  "vendor_id": "UC9jY5IcAA99wX8MZQ9K9r-Q",
+  "view_count": null
+}

@@ -1,0 +1,58 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:31:34+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCX-rdqpv-Cy7JvGRPQRcRdg"
+  },
+  "channel": "Horror_Heather",
+  "channel_follower_count": 22300,
+  "channel_id": "UCX-rdqpv-Cy7JvGRPQRcRdg",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCX-rdqpv-Cy7JvGRPQRcRdg",
+  "description": "I'm uncovering the real-life horror of internet scams.\n\nI do deep-dive commentary on the dark side of the internet! I'm all about dissecting a shady marketing campaign, exposing a scam, or analyzing controversy, and I look at the facts and behavior behind the drama.\n\nMostly, my focus is on author and publishing scams, but I will be sprinkling other topics throughout... possibly... in the future!\n\nSchedule: New videos weekly, every Sunday!\n\nI stream on Twitch every Monday and Thursday 5:30pm EST! https://www.twitch.tv/horror_heather/\n",
+  "entity": "channel",
+  "id": "UCX-rdqpv-Cy7JvGRPQRcRdg",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCX-rdqpv-Cy7JvGRPQRcRdg/channel__UCX-rdqpv-Cy7JvGRPQRcRdg.raw.json.gz",
+  "source_names": [
+    "Horror_Heather"
+  ],
+  "tags": [
+    "booktok drama",
+    "author advice",
+    "booktok",
+    "drama",
+    "books",
+    "book",
+    "book recommendations",
+    "horror_heather",
+    "dylan joseph",
+    "kayla says",
+    "reads with rachel"
+  ],
+  "uploader_id": "@horror_heather",
+  "url": "https://www.youtube.com/channel/UCX-rdqpv-Cy7JvGRPQRcRdg",
+  "vendor": "youtube",
+  "vendor_id": "UCX-rdqpv-Cy7JvGRPQRcRdg",
+  "view_count": null
+}

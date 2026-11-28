@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:25:36+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC9uRXMVtPLVVijfQBdqpOMg"
+  },
+  "channel": "Traffic Rights USA",
+  "channel_follower_count": 13700,
+  "channel_id": "UC9uRXMVtPLVVijfQBdqpOMg",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UC9uRXMVtPLVVijfQBdqpOMg",
+  "description": "Welcome to Traffic Rights USA 🇺🇸 — your source for practical information about traffic stops, driver rights, police encounters, and U.S. traffic law.\n\nWhat should you say when a police officer asks a question? Can you refuse a search? When can police ask for ID? What are your rights during a traffic stop?\n\nOn this channel, you’ll find videos about:\n\n• Traffic stops & police questions\n• Driver and passenger rights\n• Searches, consent & vehicle searches\n• DUI and roadside testing\n• Traffic laws & legal procedures\n• Police encounters\n\nOur goal is to help you understand the law before you need it.\nSubscribe to Traffic Rights USA and stay informed about your rights behind the wheel.\n\nEducational Disclaimer: This channel provides general legal information and education. It is not legal advice and does not create an attorney-client relationship. Laws vary by state and circumstances. For advice about your specific situation, consult a qualified attorney in your jurisdiction.\n",
+  "entity": "channel",
+  "id": "UC9uRXMVtPLVVijfQBdqpOMg",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UC9uRXMVtPLVVijfQBdqpOMg/channel__UC9uRXMVtPLVVijfQBdqpOMg.raw.json.gz",
+  "source_names": [
+    "Traffic Rights USA"
+  ],
+  "tags": [],
+  "uploader_id": "@Trafficrights",
+  "url": "https://www.youtube.com/channel/UC9uRXMVtPLVVijfQBdqpOMg",
+  "vendor": "youtube",
+  "vendor_id": "UC9uRXMVtPLVVijfQBdqpOMg",
+  "view_count": null
+}

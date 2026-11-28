@@ -1,0 +1,52 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:27:43+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCGe_v1bnmWI0QBoK1ArnLmg"
+  },
+  "channel": "Spencer Smith",
+  "channel_follower_count": 259000,
+  "channel_id": "UCGe_v1bnmWI0QBoK1ArnLmg",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCGe_v1bnmWI0QBoK1ArnLmg",
+  "description": "Just a guy with a Bible...\n\nContemporary Theological Issues\n\n",
+  "entity": "channel",
+  "id": "UCGe_v1bnmWI0QBoK1ArnLmg",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCGe_v1bnmWI0QBoK1ArnLmg/channel__UCGe_v1bnmWI0QBoK1ArnLmg.raw.json.gz",
+  "source_names": [
+    "Spencer Smith"
+  ],
+  "tags": [
+    "Christian",
+    "Baptist",
+    "KJV",
+    "Music",
+    "Worship"
+  ],
+  "uploader_id": "@spencersmith312",
+  "url": "https://www.youtube.com/channel/UCGe_v1bnmWI0QBoK1ArnLmg",
+  "vendor": "youtube",
+  "vendor_id": "UCGe_v1bnmWI0QBoK1ArnLmg",
+  "view_count": null
+}

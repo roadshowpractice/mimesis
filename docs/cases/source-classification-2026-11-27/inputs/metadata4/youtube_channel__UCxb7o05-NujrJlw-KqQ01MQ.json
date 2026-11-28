@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:37:51+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCxb7o05-NujrJlw-KqQ01MQ"
+  },
+  "channel": "VEIN Material",
+  "channel_follower_count": 18600,
+  "channel_id": "UCxb7o05-NujrJlw-KqQ01MQ",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCxb7o05-NujrJlw-KqQ01MQ",
+  "description": "The most useful things we ever made were usually the most dangerous. \nVEIN Materials is a documentary channel about substances — explosives, metals, poisons, medicines — and the century-long arguments they started. Why one compound built the railways and another emptied a city. Why the thing that saves you and the thing that kills you are so often the same molecule. Long-form, researched, and told properly.\n\nIf these documentaries was worth your time, consider buying me a coffee. Every coffee goes directly toward researching, writing, and producing the next story, so I can keep making documentaries like this. Thanks for watching, and for supporting independent storytelling.\nhttps://buymeacoffee.com/VEIN.Material\n",
+  "entity": "channel",
+  "id": "UCxb7o05-NujrJlw-KqQ01MQ",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCxb7o05-NujrJlw-KqQ01MQ/channel__UCxb7o05-NujrJlw-KqQ01MQ.raw.json.gz",
+  "source_names": [
+    "VEIN Material"
+  ],
+  "tags": [],
+  "uploader_id": "@VEIN.Materials",
+  "url": "https://www.youtube.com/channel/UCxb7o05-NujrJlw-KqQ01MQ",
+  "vendor": "youtube",
+  "vendor_id": "UCxb7o05-NujrJlw-KqQ01MQ",
+  "view_count": null
+}

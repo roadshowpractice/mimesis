@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:27:23+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCG4Hp1KbGw4e02N7FpPXDgQ"
+  },
+  "channel": "The Bulwark",
+  "channel_follower_count": 1840000,
+  "channel_id": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCG4Hp1KbGw4e02N7FpPXDgQ",
+  "description": "The Bulwark was founded to provide analysis and reporting in defense of America’s liberal democracy.\n\nThat’s it. That’s the mission.\n\nOn this page you will find news analysis, political hot takes, interviews with experts, and in-depth long-form discussions on the issues that matter from our team. Featuring: Sarah Longwell, Tim Miller, Bill Kristol, Jonathan V. Last, Sam Stein and Mona Charen. \n\nNo both sidesism. No BS. Just giving you the unvarnished truth as we see it - right into your veins.\n",
+  "entity": "channel",
+  "id": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCG4Hp1KbGw4e02N7FpPXDgQ/channel__UCG4Hp1KbGw4e02N7FpPXDgQ.raw.json.gz",
+  "source_names": [
+    "The Bulwark"
+  ],
+  "tags": [],
+  "uploader_id": "@bulwarkmedia",
+  "url": "https://www.youtube.com/channel/UCG4Hp1KbGw4e02N7FpPXDgQ",
+  "vendor": "youtube",
+  "vendor_id": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+  "view_count": null
+}

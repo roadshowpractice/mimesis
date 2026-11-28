@@ -1,0 +1,51 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:36:13+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCqjftOPTbM_uHHEE-x23AnQ"
+  },
+  "channel": "Heather Schott",
+  "channel_follower_count": 7870,
+  "channel_id": "UCqjftOPTbM_uHHEE-x23AnQ",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCqjftOPTbM_uHHEE-x23AnQ",
+  "description": "Heather Schott is wife to Landon Schott, mother to three kids, Senior Pastor of Mercy Culture Church, Author of Unscarred, and the Founder of The Justice Reform. The Justice Reform is an anti-human trafficking organization that exists to answer the cry for justice by bringing reformation from city to city. Pastor Heather also oversees organizations, including For Liberty and Justice, which is mobilizing the church, waking up the city, and taking a stand for liberty in justice. As well as Citizens for Life, that is reforming culture to a PRO-LIFE culture by education, legislation, and adoption. Needless to say, she is passionate about seeing revival and reformation take place in our day!\n",
+  "entity": "channel",
+  "id": "UCqjftOPTbM_uHHEE-x23AnQ",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCqjftOPTbM_uHHEE-x23AnQ/channel__UCqjftOPTbM_uHHEE-x23AnQ.raw.json.gz",
+  "source_names": [
+    "Heather Schott"
+  ],
+  "tags": [
+    "podcast",
+    "religion",
+    "woman preacher",
+    "christian podcast"
+  ],
+  "uploader_id": "@Heather_Schott",
+  "url": "https://www.youtube.com/channel/UCqjftOPTbM_uHHEE-x23AnQ",
+  "vendor": "youtube",
+  "vendor_id": "UCqjftOPTbM_uHHEE-x23AnQ",
+  "view_count": null
+}

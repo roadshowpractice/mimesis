@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:26:20+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCBz9elzOxv0UBm-BvbklWcA"
+  },
+  "channel": "Reformed Pastor ",
+  "channel_follower_count": 11100,
+  "channel_id": "UCBz9elzOxv0UBm-BvbklWcA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCBz9elzOxv0UBm-BvbklWcA",
+  "description": "My name is Daniel and I’m a pastor in the Reformed Christian tradition. Along with deep love for Tolkien and Lewis, I produce content from a historical, biblical, and theological perspective for gospel rest in Christ. Some satire, mostly serious. The goal is to retrieve and recover historical theology for the Protestant church. ",
+  "entity": "channel",
+  "id": "UCBz9elzOxv0UBm-BvbklWcA",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCBz9elzOxv0UBm-BvbklWcA/channel__UCBz9elzOxv0UBm-BvbklWcA.raw.json.gz",
+  "source_names": [
+    "Reformed Pastor"
+  ],
+  "tags": [],
+  "uploader_id": "@ReformedPastorclips",
+  "url": "https://www.youtube.com/channel/UCBz9elzOxv0UBm-BvbklWcA",
+  "vendor": "youtube",
+  "vendor_id": "UCBz9elzOxv0UBm-BvbklWcA",
+  "view_count": null
+}

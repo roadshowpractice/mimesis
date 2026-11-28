@@ -1,0 +1,60 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:30:57+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCUFsFeDOCE7n68ZY-lsHguQ"
+  },
+  "channel": "H.G.Roberts",
+  "channel_follower_count": 7430,
+  "channel_id": "UCUFsFeDOCE7n68ZY-lsHguQ",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCUFsFeDOCE7n68ZY-lsHguQ",
+  "description": "I’m H.G. Roberts, author of On Monsters and Phantoms, a memoir that recounts my journey through extreme religious trauma and deconversion from Christianity. You'll also see me featured in the documentary film \"Heathens,\" produced by Pale Blue Dot Films. Heathens, premiering later in 2026 or early 2027, is a hard-hitting documentary that explores why more and more Americans are leaving the Christian faith, and the tension that creates within families and communities. \n\nI explore what religious trauma is, how it forms, how Christianity, despite its beneficial claims, can rob us of our agency, self-esteem, self-worth and identity, which leads to trauma, how religious trauma ties into our personalities, mental temperaments and life experiences, and, more importantly, our adverse childhood experiences, and finally what you can do to overcome religious trauma if you’re suffering from it. #religioustraumahealing #religioustrauma #exchristian #deconstruction #deconversion \n\n\n",
+  "entity": "channel",
+  "id": "UCUFsFeDOCE7n68ZY-lsHguQ",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCUFsFeDOCE7n68ZY-lsHguQ/channel__UCUFsFeDOCE7n68ZY-lsHguQ.raw.json.gz",
+  "source_names": [
+    "H.G.Roberts"
+  ],
+  "tags": [
+    "Religious trauma",
+    "deconstruction",
+    "deconversion",
+    "Christianity",
+    "H.G. Roberts",
+    "cognitive dissonance",
+    "religious harm",
+    "ExChristian",
+    "Exvangelical",
+    "religious anxiety",
+    "atheist",
+    "atheist arguments",
+    "Bible problems"
+  ],
+  "uploader_id": "@H.G.Roberts",
+  "url": "https://www.youtube.com/channel/UCUFsFeDOCE7n68ZY-lsHguQ",
+  "vendor": "youtube",
+  "vendor_id": "UCUFsFeDOCE7n68ZY-lsHguQ",
+  "view_count": null
+}

@@ -1,0 +1,54 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:26:44+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCDDxLOfbgDJjip3yQFPx7Vg"
+  },
+  "channel": "Best of Danny Jones",
+  "channel_follower_count": 255000,
+  "channel_id": "UCDDxLOfbgDJjip3yQFPx7Vg",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCDDxLOfbgDJjip3yQFPx7Vg",
+  "description": "Best moments from the Danny Jones Podcast. ",
+  "entity": "channel",
+  "id": "UCDDxLOfbgDJjip3yQFPx7Vg",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCDDxLOfbgDJjip3yQFPx7Vg/channel__UCDDxLOfbgDJjip3yQFPx7Vg.raw.json.gz",
+  "source_names": [
+    "Best of Danny Jones"
+  ],
+  "tags": [
+    "danny jones",
+    "best of",
+    "podcast",
+    "tampa",
+    "koncrete",
+    "documentary",
+    "interview"
+  ],
+  "uploader_id": "@jonesdanny",
+  "url": "https://www.youtube.com/channel/UCDDxLOfbgDJjip3yQFPx7Vg",
+  "vendor": "youtube",
+  "vendor_id": "UCDDxLOfbgDJjip3yQFPx7Vg",
+  "view_count": null
+}

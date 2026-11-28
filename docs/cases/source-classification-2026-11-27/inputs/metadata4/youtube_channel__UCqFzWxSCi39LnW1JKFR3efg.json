@@ -1,0 +1,59 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:36:06+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCqFzWxSCi39LnW1JKFR3efg"
+  },
+  "channel": "Saturday Night Live",
+  "channel_follower_count": 17600000,
+  "channel_id": "UCqFzWxSCi39LnW1JKFR3efg",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCqFzWxSCi39LnW1JKFR3efg",
+  "description": "Welcome to the official Saturday Night Live YouTube channel! Here you will find sketches, musical performances, promos, and behind-the-scenes content featuring all your favorite cast members, hosts, and musical guests.\n\nAll seasons of Saturday Night Live are now available on Peacock! Stream now: https://bit.ly/3esVzIq\n",
+  "entity": "channel",
+  "id": "UCqFzWxSCi39LnW1JKFR3efg",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCqFzWxSCi39LnW1JKFR3efg/channel__UCqFzWxSCi39LnW1JKFR3efg.raw.json.gz",
+  "source_names": [
+    "Saturday Night Live"
+  ],
+  "tags": [
+    "snl",
+    "saturday night live",
+    "sketch",
+    "comedy",
+    "parody",
+    "satire",
+    "live from new york",
+    "impressions",
+    "amelia dimoldenberg",
+    "red carpet",
+    "livestream",
+    "snl50"
+  ],
+  "uploader_id": "@SaturdayNightLive",
+  "url": "https://www.youtube.com/channel/UCqFzWxSCi39LnW1JKFR3efg",
+  "vendor": "youtube",
+  "vendor_id": "UCqFzWxSCi39LnW1JKFR3efg",
+  "view_count": null
+}

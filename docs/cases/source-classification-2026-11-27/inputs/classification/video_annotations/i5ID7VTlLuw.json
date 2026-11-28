@@ -1,0 +1,28 @@
+{
+  "attached_at_utc": "2026-11-28T00:51:29+00:00",
+  "attached_by": "root",
+  "cards": [],
+  "channel_id": "UCAxM9mcT1A5kEMjF6Tf_spA",
+  "note": "John: home-team robot (our Perl); authentic, not counterfeit.",
+  "source": "Perl Gonzalez",
+  "source_priors": [
+    {
+      "basis": "John 2026-11-27: Perl Gonzalez is our perl — a home-team robot, not a counterfeit.",
+      "believer": "John",
+      "claim": "entity_representation",
+      "claim_value": "",
+      "confidence": "high",
+      "entity": "ai_synthetic",
+      "note": "Internal/authorised synthetic source; home team.",
+      "recorded_at": "2026-11-28T00:51:29+00:00",
+      "representation": "faithful",
+      "sha256": "5880f859a9419aedcb547f5d1786b62b03c0289af92aa3879bd03313f9609cde"
+    }
+  ],
+  "video_id": "i5ID7VTlLuw",
+  "video_metadata": {
+    "path": "/home/chromie/repos/yt-sources-metadata/data/export/dlwm/metadata4/youtube__i5ID7VTlLuw.json",
+    "sha256": "744d8ff8e55c16ae22d358ab734d52c5238d6502c9aa61e62e0ff4e98af4d07c"
+  },
+  "video_url": "https://www.youtube.com/watch?v=i5ID7VTlLuw"
+}

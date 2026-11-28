@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:29:36+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCNfDUcTGB1WWQlBEkxkGiNQ"
+  },
+  "channel": "Map & Sword",
+  "channel_follower_count": 1330,
+  "channel_id": "UCNfDUcTGB1WWQlBEkxkGiNQ",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCNfDUcTGB1WWQlBEkxkGiNQ",
+  "description": "Map & Sword tells the stories of the wars, invasions and empires that shaped our world — on animated maps.\n\nWatch armies march, borders shift and empires rise and fall: from the Mongol invasion of Europe and the Norman Conquest of England to Rome, the Crusades, Napoleon and the American Civil War.\n\nEvery episode is researched from historical sources and built around clear, original map animations, so you don't just hear history — you see how it happened.\n\n⚔️ Battles & military campaigns\n🗺️ Rise and fall of empires\n🏹 The steppe peoples who changed East and West\n📜 Turning points of world history\n\nNew documentaries regularly. Subscribe and see history move.\n\n",
+  "entity": "channel",
+  "id": "UCNfDUcTGB1WWQlBEkxkGiNQ",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCNfDUcTGB1WWQlBEkxkGiNQ/channel__UCNfDUcTGB1WWQlBEkxkGiNQ.raw.json.gz",
+  "source_names": [
+    "Map & Sword"
+  ],
+  "tags": [],
+  "uploader_id": "@MapandSword-i6i",
+  "url": "https://www.youtube.com/channel/UCNfDUcTGB1WWQlBEkxkGiNQ",
+  "vendor": "youtube",
+  "vendor_id": "UCNfDUcTGB1WWQlBEkxkGiNQ",
+  "view_count": null
+}

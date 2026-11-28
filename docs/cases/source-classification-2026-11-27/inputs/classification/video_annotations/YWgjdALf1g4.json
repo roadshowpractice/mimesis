@@ -1,0 +1,28 @@
+{
+  "attached_at_utc": "2026-11-28T00:30:24+00:00",
+  "attached_by": "root",
+  "cards": [],
+  "channel_id": "UCUI2O6cTTbstaVMUCtvGkxA",
+  "note": "Robot/treatment provider: the two antecedent observations (ai_synthetic entity; representation unassessed) attached to its representative watched video.",
+  "source": "The Imagination Podcast",
+  "source_priors": [
+    {
+      "basis": "John 2026-11-27: these are robots.",
+      "believer": "John",
+      "claim": "entity_representation",
+      "claim_value": "",
+      "confidence": "high",
+      "entity": "ai_synthetic",
+      "note": "Content provider named by John as a robot; treatment-set candidate.",
+      "recorded_at": "2026-11-28T00:25:48+00:00",
+      "representation": "unknown",
+      "sha256": "64746f9c168045a390ebf1ecb995bc86b4caddbc62fe6b238775c6192c71c837"
+    }
+  ],
+  "video_id": "YWgjdALf1g4",
+  "video_metadata": {
+    "path": "/home/chromie/repos/yt-sources-metadata/data/export/dlwm/metadata4/youtube__YWgjdALf1g4.json",
+    "sha256": "4243ec3872a390c44610f4f51d821779bcb31dae0bc5b269dc9a3e6b5da3c8ca"
+  },
+  "video_url": "https://www.youtube.com/watch?v=YWgjdALf1g4"
+}

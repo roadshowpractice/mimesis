@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:30:22+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCS-YUUeB6VNnj2PGvVB0I5Q"
+  },
+  "channel": "InCinematic",
+  "channel_follower_count": 77300,
+  "channel_id": "UCS-YUUeB6VNnj2PGvVB0I5Q",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCS-YUUeB6VNnj2PGvVB0I5Q",
+  "description": "I LOVE MOVIES! that is all\n\nContact me: lukecusterincinematic@gmail.com\n",
+  "entity": "channel",
+  "id": "UCS-YUUeB6VNnj2PGvVB0I5Q",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCS-YUUeB6VNnj2PGvVB0I5Q/channel__UCS-YUUeB6VNnj2PGvVB0I5Q.raw.json.gz",
+  "source_names": [
+    "InCinematic"
+  ],
+  "tags": [],
+  "uploader_id": "@InCinematic",
+  "url": "https://www.youtube.com/channel/UCS-YUUeB6VNnj2PGvVB0I5Q",
+  "vendor": "youtube",
+  "vendor_id": "UCS-YUUeB6VNnj2PGvVB0I5Q",
+  "view_count": null
+}

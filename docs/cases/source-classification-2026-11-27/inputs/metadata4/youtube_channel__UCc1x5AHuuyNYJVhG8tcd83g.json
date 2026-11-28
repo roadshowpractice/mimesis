@@ -1,0 +1,54 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:33:23+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCc1x5AHuuyNYJVhG8tcd83g"
+  },
+  "channel": "Ice Age Floods Institute",
+  "channel_follower_count": 1210,
+  "channel_id": "UCc1x5AHuuyNYJVhG8tcd83g",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCc1x5AHuuyNYJVhG8tcd83g",
+  "description": "During the ice-ages 17,000 to 12,000 years ago, massive floods transformed much of the Pacific NW landscape when water in a huge Glacial Lake  Missoula in western Montana collapsed an immense ice dam blocking the lake. The floods roared across western Montana, northern Idaho, central Washington, through the Columbia River Gorge and the Portland Oregon area, and finally flushed into the Pacific Ocean at Astoria, Oregon. As glacial ice from Canada continued to creep south it rebuilt the ice dam, and that cycle repeated up to 100+ times. \nExplore video stories of the Ice Age Floods through recorded informative lectures and field excursions with the Ice Age Floods Institute, an authoritative source for information, activities and materials about the Ice Age Floods.",
+  "entity": "channel",
+  "id": "UCc1x5AHuuyNYJVhG8tcd83g",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCc1x5AHuuyNYJVhG8tcd83g/channel__UCc1x5AHuuyNYJVhG8tcd83g.raw.json.gz",
+  "source_names": [
+    "Ice Age Floods Institute"
+  ],
+  "tags": [
+    "Ice Age Floods",
+    "Scablands",
+    "Coulee",
+    "Erratics",
+    "Megaripples",
+    "Catastrophic Floods",
+    "Ice Ages"
+  ],
+  "uploader_id": "@IceAgeFloods",
+  "url": "https://www.youtube.com/channel/UCc1x5AHuuyNYJVhG8tcd83g",
+  "vendor": "youtube",
+  "vendor_id": "UCc1x5AHuuyNYJVhG8tcd83g",
+  "view_count": null
+}

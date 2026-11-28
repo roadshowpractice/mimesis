@@ -1,0 +1,60 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:34:38+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCiIC-ZiXhI2qCsJc1eq2shA"
+  },
+  "channel": "KremlinFallout",
+  "channel_follower_count": 334,
+  "channel_id": "UCiIC-ZiXhI2qCsJc1eq2shA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCiIC-ZiXhI2qCsJc1eq2shA",
+  "description": "Kremlin Fallout breaks down every blow to Putin's war machine: Ukrainian strikes deep inside Russia, the collapse of Moscow's \"untouchable\" assets, Crimea, the Black Sea, NATO's response and what each hit really costs the Kremlin.\n\nRussia · Ukraine · NATO. A new in-depth video every day.\n\nSubscribe and turn on notifications so you never miss the next briefing.",
+  "entity": "channel",
+  "id": "UCiIC-ZiXhI2qCsJc1eq2shA",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCiIC-ZiXhI2qCsJc1eq2shA/channel__UCiIC-ZiXhI2qCsJc1eq2shA.raw.json.gz",
+  "source_names": [
+    "KremlinFallout"
+  ],
+  "tags": [
+    "Kremlin Fallout",
+    "Ukraine",
+    "Russia",
+    "Ukraine war",
+    "Russia Ukraine war",
+    "Putin",
+    "Kremlin",
+    "Crimea",
+    "NATO",
+    "war news",
+    "Black Sea",
+    "Ukraine news",
+    "Zelensky"
+  ],
+  "uploader_id": "@KremlinFallout",
+  "url": "https://www.youtube.com/channel/UCiIC-ZiXhI2qCsJc1eq2shA",
+  "vendor": "youtube",
+  "vendor_id": "UCiIC-ZiXhI2qCsJc1eq2shA",
+  "view_count": null
+}

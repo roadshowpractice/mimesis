@@ -1,0 +1,61 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:35:17+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UClnEMtKghVQWqw1tOX2NeMQ"
+  },
+  "channel": "Kyiv Post",
+  "channel_follower_count": 226000,
+  "channel_id": "UClnEMtKghVQWqw1tOX2NeMQ",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UClnEMtKghVQWqw1tOX2NeMQ",
+  "description": "Kyiv Post is Ukraine’s oldest English-language media. It has developed a sterling reputation for outstanding reporting, independent opinion, and world-class journalism.\n\nZhylianska,68 , Kyiv, Ukraine, 01033\n044 591 33 44\nnews@kyivpost.com\nOnline media registration number: R40-05383\n",
+  "entity": "channel",
+  "id": "UClnEMtKghVQWqw1tOX2NeMQ",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UClnEMtKghVQWqw1tOX2NeMQ/channel__UClnEMtKghVQWqw1tOX2NeMQ.raw.json.gz",
+  "source_names": [
+    "Kyiv Post"
+  ],
+  "tags": [
+    "Ukraine",
+    "Kyiv",
+    "volunteers",
+    "war in ukraine",
+    "ukraine russia war",
+    "interview",
+    "kyiv post",
+    "kiev",
+    "counteroffensive",
+    "zelensky",
+    "uaf",
+    "f16",
+    "himars",
+    "counteroffensive"
+  ],
+  "uploader_id": "@kyiv_post",
+  "url": "https://www.youtube.com/channel/UClnEMtKghVQWqw1tOX2NeMQ",
+  "vendor": "youtube",
+  "vendor_id": "UClnEMtKghVQWqw1tOX2NeMQ",
+  "view_count": null
+}

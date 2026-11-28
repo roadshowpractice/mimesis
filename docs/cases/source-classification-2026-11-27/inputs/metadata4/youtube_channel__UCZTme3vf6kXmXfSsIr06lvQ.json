@@ -1,0 +1,54 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:32:24+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCZTme3vf6kXmXfSsIr06lvQ"
+  },
+  "channel": "Swegle Studios",
+  "channel_follower_count": 556000,
+  "channel_id": "UCZTme3vf6kXmXfSsIr06lvQ",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCZTme3vf6kXmXfSsIr06lvQ",
+  "description": "Hey! Thanks for checking out the channel! At Swegle Studios, we explore all sorts of rare natural phenomena.. From severe weather like tornadoes and hurricanes. To the weird/strange side of nature, like ball lighting, nocturnal lights, and other unexplained natural events. If you're interested in rare weather, geophysics, and various anomalies, then you're in the right place.\n\nEmail for business inquiries: swegle@night.co\nEmail for everything else: jacobswegle@gmail.com\n",
+  "entity": "channel",
+  "id": "UCZTme3vf6kXmXfSsIr06lvQ",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCZTme3vf6kXmXfSsIr06lvQ/channel__UCZTme3vf6kXmXfSsIr06lvQ.raw.json.gz",
+  "source_names": [
+    "Swegle Studios"
+  ],
+  "tags": [
+    "mysteries",
+    "science",
+    "strange",
+    "phenomena",
+    "phenomenon",
+    "space",
+    "unknown"
+  ],
+  "uploader_id": "@SwegleStudios",
+  "url": "https://www.youtube.com/channel/UCZTme3vf6kXmXfSsIr06lvQ",
+  "vendor": "youtube",
+  "vendor_id": "UCZTme3vf6kXmXfSsIr06lvQ",
+  "view_count": null
+}

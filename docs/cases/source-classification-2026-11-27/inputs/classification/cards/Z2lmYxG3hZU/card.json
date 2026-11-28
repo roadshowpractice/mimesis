@@ -1,0 +1,43 @@
+{
+  "attempts": [
+    {
+      "bytes": 197898,
+      "candidate": "maxresdefault",
+      "content_type": "image/jpeg",
+      "height": 720,
+      "http_status": 200,
+      "sha256": "23b301a6e8526ff22c6d79b194ce980d5344090ee830b0620c00275e8ad34b5a",
+      "url": "https://i.ytimg.com/vi/Z2lmYxG3hZU/maxresdefault.jpg",
+      "width": 1280
+    }
+  ],
+  "files": [
+    {
+      "bytes": 197898,
+      "candidate": "maxresdefault",
+      "file": "23b301a6e8526ff22c6d79b194ce980d5344090ee830b0620c00275e8ad34b5a.jpg",
+      "height": 720,
+      "sha256": "23b301a6e8526ff22c6d79b194ce980d5344090ee830b0620c00275e8ad34b5a",
+      "url": "https://i.ytimg.com/vi/Z2lmYxG3hZU/maxresdefault.jpg",
+      "width": 1280
+    }
+  ],
+  "note": "public thumbnail/card; no cookies; image bytes stored by sha256",
+  "recorded_at_utc": "2026-11-28T00:43:53+00:00",
+  "selected": {
+    "bytes": 197898,
+    "candidate": "maxresdefault",
+    "content_type": "image/jpeg",
+    "fetched_at_utc": "2026-11-28T00:43:53+00:00",
+    "file": "23b301a6e8526ff22c6d79b194ce980d5344090ee830b0620c00275e8ad34b5a.jpg",
+    "height": 720,
+    "http_status": 200,
+    "sha256": "23b301a6e8526ff22c6d79b194ce980d5344090ee830b0620c00275e8ad34b5a",
+    "url": "https://i.ytimg.com/vi/Z2lmYxG3hZU/maxresdefault.jpg",
+    "width": 1280
+  },
+  "source": "Jack Cocchiarella",
+  "tool": "grab_card.py v1",
+  "video_id": "Z2lmYxG3hZU",
+  "video_url": "https://www.youtube.com/watch?v=Z2lmYxG3hZU"
+}

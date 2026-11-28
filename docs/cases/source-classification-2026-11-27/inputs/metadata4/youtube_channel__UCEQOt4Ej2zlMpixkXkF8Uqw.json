@@ -1,0 +1,62 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:27:04+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCEQOt4Ej2zlMpixkXkF8Uqw"
+  },
+  "channel": "Hidden Canada",
+  "channel_follower_count": 14100,
+  "channel_id": "UCEQOt4Ej2zlMpixkXkF8Uqw",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCEQOt4Ej2zlMpixkXkF8Uqw",
+  "description": "You know the map. You haven’t heard these stories.\n\nHidden Canada explores strange landscapes, forgotten history, ancient discoveries and extraordinary events across Canada. From abandoned places and underwater wrecks to geological mysteries and remarkable feats of engineering, each documentary follows the evidence to uncover what makes this country unexpected.\n\nReal places. Documented history. Mysteries with evidence and questions still unanswered.\n\nFamiliar Land. Unseen Stories.\n\nProudly Human Made\n\nFor Business Inquiries: ContactHiddenCanada@gmail.com",
+  "entity": "channel",
+  "id": "UCEQOt4Ej2zlMpixkXkF8Uqw",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCEQOt4Ej2zlMpixkXkF8Uqw/channel__UCEQOt4Ej2zlMpixkXkF8Uqw.raw.json.gz",
+  "source_names": [
+    "Hidden Canada"
+  ],
+  "tags": [
+    "ancient sites Canada",
+    "Canadian mysteries",
+    "unexplained Canada",
+    "Canadian history documentary",
+    "archaeology documentary",
+    "abandoned places Canada",
+    "Canadian ghost towns",
+    "petroglyphs",
+    "lost civilizations",
+    "unsolved mysteries",
+    "forbidden places",
+    "Great Lakes mysteries",
+    "Canadian shipwrecks",
+    "hidden history",
+    "long form documentary"
+  ],
+  "uploader_id": "@HiddenCanada",
+  "url": "https://www.youtube.com/channel/UCEQOt4Ej2zlMpixkXkF8Uqw",
+  "vendor": "youtube",
+  "vendor_id": "UCEQOt4Ej2zlMpixkXkF8Uqw",
+  "view_count": null
+}

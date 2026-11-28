@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:23:16+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC-3WFOCWkUFQcX_1W3NjqAQ"
+  },
+  "channel": "Thoughtful Faith",
+  "channel_follower_count": 83900,
+  "channel_id": "UC-3WFOCWkUFQcX_1W3NjqAQ",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UC-3WFOCWkUFQcX_1W3NjqAQ",
+  "description": "Thoughtful Faith is a YouTube channel where big questions about faith, reason, meaning, and spirituality are explored, discussed, and even debated. The channel is hosted by a Latter-day Saint named Jacob Hansen, who engages in worldview apologetics and philosophical discussions exploring everything from atheism to Islam. Whether discussing the existence of God, how religious ideas intersect with modern life, or how different faiths understand scripture and truth, the content is aimed at anyone who enjoys reasoned dialogue and thoughtful debate about the big questions facing both believers and non-believers. \n\nContact Me: ThoughtfulFaith2020@gmail.com \n",
+  "entity": "channel",
+  "id": "UC-3WFOCWkUFQcX_1W3NjqAQ",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UC-3WFOCWkUFQcX_1W3NjqAQ/channel__UC-3WFOCWkUFQcX_1W3NjqAQ.raw.json.gz",
+  "source_names": [
+    "Thoughtful Faith"
+  ],
+  "tags": [],
+  "uploader_id": "@thoughtfulfaith2020",
+  "url": "https://www.youtube.com/channel/UC-3WFOCWkUFQcX_1W3NjqAQ",
+  "vendor": "youtube",
+  "vendor_id": "UC-3WFOCWkUFQcX_1W3NjqAQ",
+  "view_count": null
+}

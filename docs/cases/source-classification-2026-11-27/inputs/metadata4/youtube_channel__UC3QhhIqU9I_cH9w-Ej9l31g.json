@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:24:04+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC3QhhIqU9I_cH9w-Ej9l31g"
+  },
+  "channel": "What Your Pastor Didn’t Tell You",
+  "channel_follower_count": 9450,
+  "channel_id": "UC3QhhIqU9I_cH9w-Ej9l31g",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UC3QhhIqU9I_cH9w-Ej9l31g",
+  "description": "🎥 Welcome to my channel, where we dive into Christian topics you don’t typically hear about on a Sunday morning! 🙌\n\n📖 Focus Areas:\n\nGenesis 1-11 🌍\nThe Ancient Near Eastern context of the Bible 🏺\nThe intersection of faith and science 🔬\n…and more!\n\n\n🎓 Formal Education:\n\nCompleted Hebrew I-IV at Kairos Classroom 📜\nMA student in Clinical Counseling at Liberty University 🧠\n\n💬 Note: I don't hold all the views presented here – there will be a variety of perspectives! Views shared in videos might not always agree with each other. 😌\n",
+  "entity": "channel",
+  "id": "UC3QhhIqU9I_cH9w-Ej9l31g",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UC3QhhIqU9I_cH9w-Ej9l31g/channel__UC3QhhIqU9I_cH9w-Ej9l31g.raw.json.gz",
+  "source_names": [
+    "What Your Pastor Didn’t Tell You"
+  ],
+  "tags": [],
+  "uploader_id": "@WhatYourPastorDidntTellYou",
+  "url": "https://www.youtube.com/channel/UC3QhhIqU9I_cH9w-Ej9l31g",
+  "vendor": "youtube",
+  "vendor_id": "UC3QhhIqU9I_cH9w-Ej9l31g",
+  "view_count": null
+}

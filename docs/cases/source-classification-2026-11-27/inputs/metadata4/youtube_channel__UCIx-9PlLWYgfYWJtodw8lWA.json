@@ -1,0 +1,52 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:28:10+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCIx-9PlLWYgfYWJtodw8lWA"
+  },
+  "channel": "Supremacy of Christ Studios",
+  "channel_follower_count": 11800,
+  "channel_id": "UCIx-9PlLWYgfYWJtodw8lWA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCIx-9PlLWYgfYWJtodw8lWA",
+  "description": "Supremacy of Christ Studios exists to proclaim the supremacy of Christ over all things!\n\nShop Supremacy of Christ Studios apparel and accessories at:\nhttps://supremacy-of-christ-studios.myspreadshop.com\n\nAlso, please prayerfully consider partnering with me. Your one time gift or monthly support is greatly appreciated. You can partner with me monthly through Patreon, Substack, or by becoming a YouTube channel member, or you can give a one time gift through Cash App, Venmo, or PayPal. Thank you for your support!\n\n_______\n*Peter Boland is the host of Supremacy of Christ Studios. Peter is a regular guy who is passionate about the Word of God, sound doctrine, presuppositional apologetics, genuine revival, the reformation of the church, and the advance of the gospel of Christ among the nations. Peter has been a Christian for over 25 years and holds to the 1689 Baptist Confession of Faith. Peter and his family enjoy living a simple and quiet life together in the Appalachian Mountains.\n",
+  "entity": "channel",
+  "id": "UCIx-9PlLWYgfYWJtodw8lWA",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCIx-9PlLWYgfYWJtodw8lWA/channel__UCIx-9PlLWYgfYWJtodw8lWA.raw.json.gz",
+  "source_names": [
+    "Supremacy of Christ Studios"
+  ],
+  "tags": [
+    "Supremacy of Christ Studios",
+    "Peter Boland",
+    "Podcast",
+    "Christianity",
+    "Reformed"
+  ],
+  "uploader_id": "@SupremacyofChristStudios",
+  "url": "https://www.youtube.com/channel/UCIx-9PlLWYgfYWJtodw8lWA",
+  "vendor": "youtube",
+  "vendor_id": "UCIx-9PlLWYgfYWJtodw8lWA",
+  "view_count": null
+}

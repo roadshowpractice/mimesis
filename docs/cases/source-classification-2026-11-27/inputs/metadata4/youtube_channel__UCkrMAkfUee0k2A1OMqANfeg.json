@@ -1,0 +1,60 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:34:57+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCkrMAkfUee0k2A1OMqANfeg"
+  },
+  "channel": "We Are The People Utah",
+  "channel_follower_count": 34800,
+  "channel_id": "UCkrMAkfUee0k2A1OMqANfeg",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCkrMAkfUee0k2A1OMqANfeg",
+  "description": "Local Utah Conservative News. Podcast focused on Utah politics and culture.",
+  "entity": "channel",
+  "id": "UCkrMAkfUee0k2A1OMqANfeg",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCkrMAkfUee0k2A1OMqANfeg/channel__UCkrMAkfUee0k2A1OMqANfeg.raw.json.gz",
+  "source_names": [
+    "We Are The People Utah"
+  ],
+  "tags": [
+    "We ARE the People",
+    "Utah news",
+    "Envision Utah",
+    "Smart Cities",
+    "Salt Lake",
+    "Utah County",
+    "Provo",
+    "politics",
+    "news",
+    "podcast",
+    "Jason Preston",
+    "Wearethepeopleut",
+    "utah"
+  ],
+  "uploader_id": "@WeAreThePeopleUtah",
+  "url": "https://www.youtube.com/channel/UCkrMAkfUee0k2A1OMqANfeg",
+  "vendor": "youtube",
+  "vendor_id": "UCkrMAkfUee0k2A1OMqANfeg",
+  "view_count": null
+}

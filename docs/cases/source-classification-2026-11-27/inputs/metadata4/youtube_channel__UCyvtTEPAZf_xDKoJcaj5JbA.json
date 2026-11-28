@@ -1,0 +1,52 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:38:22+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCyvtTEPAZf_xDKoJcaj5JbA"
+  },
+  "channel": "Wade on Boats",
+  "channel_follower_count": 2390,
+  "channel_id": "UCyvtTEPAZf_xDKoJcaj5JbA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCyvtTEPAZf_xDKoJcaj5JbA",
+  "description": "Wade on Boats is honest, practical boat advice for people who want to buy, build, and enjoy life on the water without getting burned.\n\nWhat we cover:\n- Honest boat buying guides, reliability breakdowns, and hidden ownership costs\n- Off-grid liveaboard setups and how to build a self-sufficient boat home\n- Deep dives into breaking news, trends, and shifts across the marine and shipping industries\n\nHow these videos are made:\nEvery episode is independently researched, scripted, and edited using owner feedback, marine specs, and industry reporting. \nReal research, no sales pitch — subscribe if you're planning your next boat, building a life on the water, or following the marine world.\n\nDisclaimer: Content is for informational and educational purposes. Always hire a certified marine surveyor and conduct a sea trial before buying any vessel.\n",
+  "entity": "channel",
+  "id": "UCyvtTEPAZf_xDKoJcaj5JbA",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCyvtTEPAZf_xDKoJcaj5JbA/channel__UCyvtTEPAZf_xDKoJcaj5JbA.raw.json.gz",
+  "source_names": [
+    "Wade on Boats"
+  ],
+  "tags": [
+    "boat buying tips",
+    "used boats",
+    "best boats to buy",
+    "boat ownership costs",
+    "boats to avoid"
+  ],
+  "uploader_id": "@Wade_On_Boats",
+  "url": "https://www.youtube.com/channel/UCyvtTEPAZf_xDKoJcaj5JbA",
+  "vendor": "youtube",
+  "vendor_id": "UCyvtTEPAZf_xDKoJcaj5JbA",
+  "view_count": null
+}

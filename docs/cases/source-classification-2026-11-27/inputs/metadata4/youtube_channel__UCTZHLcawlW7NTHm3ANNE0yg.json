@@ -1,0 +1,51 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:30:44+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCTZHLcawlW7NTHm3ANNE0yg"
+  },
+  "channel": "Canadian History Ehx",
+  "channel_follower_count": 10700,
+  "channel_id": "UCTZHLcawlW7NTHm3ANNE0yg",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCTZHLcawlW7NTHm3ANNE0yg",
+  "description": "Welcome to my channel! My goal is to showcase Canada's amazing history through on-location videos and other deep dives into our history from my studio.\nLong videos every Wednesday and Saturday, shorts almost daily.\nIf there is a story in Canada's history, I'm going to tell it.\n\nBusiness Inquiries: craig@canadaehx.com\nAll business opportunities include my social media (350,000+ followers)\n",
+  "entity": "channel",
+  "id": "UCTZHLcawlW7NTHm3ANNE0yg",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCTZHLcawlW7NTHm3ANNE0yg/channel__UCTZHLcawlW7NTHm3ANNE0yg.raw.json.gz",
+  "source_names": [
+    "Canadian History Ehx"
+  ],
+  "tags": [
+    "canada",
+    "canada history",
+    "history",
+    "canadian history"
+  ],
+  "uploader_id": "@CanadianHistoryEhx",
+  "url": "https://www.youtube.com/channel/UCTZHLcawlW7NTHm3ANNE0yg",
+  "vendor": "youtube",
+  "vendor_id": "UCTZHLcawlW7NTHm3ANNE0yg",
+  "view_count": null
+}

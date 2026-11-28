@@ -1,0 +1,60 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:26:10+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCBeZYVlqOeSSlrBSXl4aTig"
+  },
+  "channel": "Pilot Debrief",
+  "channel_follower_count": 1110000,
+  "channel_id": "UCBeZYVlqOeSSlrBSXl4aTig",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCBeZYVlqOeSSlrBSXl4aTig",
+  "description": "My name is \"Hoover\". I served 20 years in the Air Force where I flew the F-15E \"Strike Eagle\". I also participated in an exchange program with the USMC where I flew the F/A-18D for three years. After retiring from the military, I spent a short time flying the CE-560XL for a Part 135 operator, and now I fly for a major US airline.\n\nGet my FREE Aviation Mishap Newsletter:  👉 https://www.pilotdebrief.com\nWatch ad-free videos & get exclusive content on Patreon 👉 https://patreon.com/PilotDebrief\n\n\nBusiness Inquiries:  pilotdebrief@outloudtalent.com\n\nThis channel is for entertainment purposes only and represents solely my opinion and not the opinion, views, or position of anyone else.\n",
+  "entity": "channel",
+  "id": "UCBeZYVlqOeSSlrBSXl4aTig",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCBeZYVlqOeSSlrBSXl4aTig/channel__UCBeZYVlqOeSSlrBSXl4aTig.raw.json.gz",
+  "source_names": [
+    "Pilot Debrief"
+  ],
+  "tags": [
+    "aviation",
+    "pilot",
+    "flying",
+    "fighter pilot",
+    "airlines",
+    "USA aviation",
+    "US flying",
+    "USA flying",
+    "America",
+    "United States aviation",
+    "united states airlines",
+    "Hoover",
+    "Pilot Debrief"
+  ],
+  "uploader_id": "@pilot-debrief",
+  "url": "https://www.youtube.com/channel/UCBeZYVlqOeSSlrBSXl4aTig",
+  "vendor": "youtube",
+  "vendor_id": "UCBeZYVlqOeSSlrBSXl4aTig",
+  "view_count": null
+}

@@ -1,0 +1,56 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:28:56+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCLFgaQKVfxlyZlJIUo4s6JA"
+  },
+  "channel": "The Loren Piretra Show ",
+  "channel_follower_count": 179000,
+  "channel_id": "UCLFgaQKVfxlyZlJIUo4s6JA",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCLFgaQKVfxlyZlJIUo4s6JA",
+  "description": "CMO turned podcast bro with correct opinions & new episodes daily 🖤\n\n⭐ This channel and the ones linked below are my ONLY channels (please beware of imposters), and I'm FULLY people powered and self-funded. \n\nThis work is self-funed and without donors, investors or party backing. I research, write, clip, program, schedule, and promote every episode myself to spare you from AI slop.\n\nEvery piece of content you see here is made from start to finish by me, and your subscription, donations, watch time and support directly keeps this work alive and making it sustainable. \n\nIt takes ALL of us to fight back against the madness.\n\nNow available in podcast form whenever you listen 🎧",
+  "entity": "channel",
+  "id": "UCLFgaQKVfxlyZlJIUo4s6JA",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCLFgaQKVfxlyZlJIUo4s6JA/channel__UCLFgaQKVfxlyZlJIUo4s6JA.raw.json.gz",
+  "source_names": [
+    "The Loren Piretra Show"
+  ],
+  "tags": [
+    "politics",
+    "breakingnews",
+    "erikakirk",
+    "lorenpiretra",
+    "liberal",
+    "liberalpodcaster",
+    "democratic",
+    "leftist",
+    "activism"
+  ],
+  "uploader_id": "@iamlorenp",
+  "url": "https://www.youtube.com/channel/UCLFgaQKVfxlyZlJIUo4s6JA",
+  "vendor": "youtube",
+  "vendor_id": "UCLFgaQKVfxlyZlJIUo4s6JA",
+  "view_count": null
+}

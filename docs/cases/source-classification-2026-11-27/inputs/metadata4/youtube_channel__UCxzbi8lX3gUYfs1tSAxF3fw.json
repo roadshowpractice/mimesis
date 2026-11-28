@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:38:06+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCxzbi8lX3gUYfs1tSAxF3fw"
+  },
+  "channel": "Untold Stories Network",
+  "channel_follower_count": 9160,
+  "channel_id": "UCxzbi8lX3gUYfs1tSAxF3fw",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCxzbi8lX3gUYfs1tSAxF3fw",
+  "description": "The official channel of Untold Stories Network.\n\nWe uncover the stories history left behind. From forgotten lives and iconic celebrities to unsolved mysteries, discoveries, historical events, and the people who changed the world, every episode goes beyond the headlines.\n\nOur mission is simple: tell compact, well-researched stories with a twist of humor. \n\nIf you're fascinated by history, hidden truths, extraordinary people, and the stories you were never taught, you've found the right place.\n\nNew stories every week. Subscribe for free!\n\n",
+  "entity": "channel",
+  "id": "UCxzbi8lX3gUYfs1tSAxF3fw",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCxzbi8lX3gUYfs1tSAxF3fw/channel__UCxzbi8lX3gUYfs1tSAxF3fw.raw.json.gz",
+  "source_names": [
+    "Untold Stories Network"
+  ],
+  "tags": [],
+  "uploader_id": "@UntoldStoriesOfficialChannel",
+  "url": "https://www.youtube.com/channel/UCxzbi8lX3gUYfs1tSAxF3fw",
+  "vendor": "youtube",
+  "vendor_id": "UCxzbi8lX3gUYfs1tSAxF3fw",
+  "view_count": null
+}

@@ -1,0 +1,56 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T20:45:16+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCMYdyjyHjKMzltuatKxkudw"
+  },
+  "channel": "Combat Veteran News",
+  "channel_follower_count": 493000,
+  "channel_id": "UCMYdyjyHjKMzltuatKxkudw",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCMYdyjyHjKMzltuatKxkudw",
+  "description": "Business Inquiries: Sponsors@leviathangroupllc.com\n\nCombat Veteran News gives my take on military and national security news\n\n\n\n",
+  "entity": "channel",
+  "id": "UCMYdyjyHjKMzltuatKxkudw",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCMYdyjyHjKMzltuatKxkudw/channel__UCMYdyjyHjKMzltuatKxkudw.raw.json.gz",
+  "source_names": [
+    "Combat Veteran News"
+  ],
+  "tags": [
+    "news",
+    "Current events",
+    "meida",
+    "media",
+    "combatveteran",
+    "analyst",
+    "breakdowns",
+    "reacts",
+    "funny"
+  ],
+  "uploader_id": "@CombatVeteranNews",
+  "url": "https://www.youtube.com/channel/UCMYdyjyHjKMzltuatKxkudw",
+  "vendor": "youtube",
+  "vendor_id": "UCMYdyjyHjKMzltuatKxkudw",
+  "view_count": null
+}

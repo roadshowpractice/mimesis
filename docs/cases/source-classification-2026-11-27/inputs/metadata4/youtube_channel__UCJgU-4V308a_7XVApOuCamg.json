@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:28:23+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCJgU-4V308a_7XVApOuCamg"
+  },
+  "channel": "Casey Jones - Professional Engineer",
+  "channel_follower_count": 81500,
+  "channel_id": "UCJgU-4V308a_7XVApOuCamg",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCJgU-4V308a_7XVApOuCamg",
+  "description": "I cover exciting topics for bridges, buildings and other interesting civil engineering projects around the world.  I also cover topics that interest me in the areas of geology and space exploration.\n\nI am a geotechnical engineer who has been in practice since 1987.  I am a licensed professional engineer (Missouri, Kansas, Iowa, Arkansas, Oklahoma and Texas) and a licensed  professional geologist (Missouri and Kansas).  I have experience in foundation design, dam and levee design and construction and construction phase testing of bridge foundations.  The primary purpose of this channel is to cover interesting issues associated with design and construction of infrastructure projects.\n\nThe use of the information set forth in this YouTube video is at the viewer's own risk. Any information should be considered neither technical nor engineering advice. Users should consult with the relevant professionals for specific advice related to their situation.\n",
+  "entity": "channel",
+  "id": "UCJgU-4V308a_7XVApOuCamg",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCJgU-4V308a_7XVApOuCamg/channel__UCJgU-4V308a_7XVApOuCamg.raw.json.gz",
+  "source_names": [
+    "Casey Jones - Professional Engineer"
+  ],
+  "tags": [],
+  "uploader_id": "@CaseyJones-Engineer",
+  "url": "https://www.youtube.com/channel/UCJgU-4V308a_7XVApOuCamg",
+  "vendor": "youtube",
+  "vendor_id": "UCJgU-4V308a_7XVApOuCamg",
+  "view_count": null
+}

@@ -1,0 +1,48 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:35:07+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCl4bxY30_pQy_2x3NUubB3w"
+  },
+  "channel": "World Explained",
+  "channel_follower_count": 36,
+  "channel_id": "UCl4bxY30_pQy_2x3NUubB3w",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCl4bxY30_pQy_2x3NUubB3w",
+  "description": "Welcome to World Explained — Understanding the World Through Maps!\nWhy do countries fight over borders? How does geography determine the fate of nations? And what makes certain regions so important to global politics?\nAt World Explained, we uncover the geography, geopolitics, and strategic forces shaping our planet.\nThrough animated maps, engaging storytelling, and detailed analysis, we explain complex global events in a clear and visually compelling way.\nFrom international conflicts and shifting borders to military strategies, global trade routes, economic rivalries, and the hidden importance of geography — we explore why the world works the way it does.\nOur mission is simple: to help you understand not just what is happening in the world, but why it is happening.\nEvery border has a story. Every map reveals a bigger picture.\nSubscribe to World Explained and discover the geography behind global events!\n\n",
+  "entity": "channel",
+  "id": "UCl4bxY30_pQy_2x3NUubB3w",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCl4bxY30_pQy_2x3NUubB3w/channel__UCl4bxY30_pQy_2x3NUubB3w.raw.json.gz",
+  "source_names": [
+    "World Explained"
+  ],
+  "tags": [
+    "geo explained"
+  ],
+  "uploader_id": "@WorldExplained-y6c",
+  "url": "https://www.youtube.com/channel/UCl4bxY30_pQy_2x3NUubB3w",
+  "vendor": "youtube",
+  "vendor_id": "UCl4bxY30_pQy_2x3NUubB3w",
+  "view_count": null
+}

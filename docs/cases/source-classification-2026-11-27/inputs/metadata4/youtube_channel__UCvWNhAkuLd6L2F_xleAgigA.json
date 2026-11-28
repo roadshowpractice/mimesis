@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:37:11+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCvWNhAkuLd6L2F_xleAgigA"
+  },
+  "channel": "The History Archive",
+  "channel_follower_count": 22100,
+  "channel_id": "UCvWNhAkuLd6L2F_xleAgigA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCvWNhAkuLd6L2F_xleAgigA",
+  "description": "https://www.youtube.com/@HistoryArchiveVault?sub_confirmation=1\n\nThe History Archive is your gateway to the stories that shaped our world — from forgotten eras and cultural shifts to iconic moments, everyday life, and the people who defined generations. \n\nShort, fact-packed videos with rich context, rare details, and the human side of history. New uploads weekly — step into the Archive.\n",
+  "entity": "channel",
+  "id": "UCvWNhAkuLd6L2F_xleAgigA",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCvWNhAkuLd6L2F_xleAgigA/channel__UCvWNhAkuLd6L2F_xleAgigA.raw.json.gz",
+  "source_names": [
+    "The History Archive"
+  ],
+  "tags": [],
+  "uploader_id": "@HistoryArchiveVault",
+  "url": "https://www.youtube.com/channel/UCvWNhAkuLd6L2F_xleAgigA",
+  "vendor": "youtube",
+  "vendor_id": "UCvWNhAkuLd6L2F_xleAgigA",
+  "view_count": null
+}

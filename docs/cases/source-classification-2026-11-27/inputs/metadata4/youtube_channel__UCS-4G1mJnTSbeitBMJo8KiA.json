@@ -1,0 +1,61 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:30:19+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCS-4G1mJnTSbeitBMJo8KiA"
+  },
+  "channel": "VRP Rocks",
+  "channel_follower_count": 44900,
+  "channel_id": "UCS-4G1mJnTSbeitBMJo8KiA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCS-4G1mJnTSbeitBMJo8KiA",
+  "description": "VRP Rocks is a must-follow channel for anyone who appreciates real music, classic rock from the 60s, 70s and 80s! \n\nFeaturing hundreds of interviews with classic rock legends, including members and former members of groups like The Who, The Police, Deep Purple, Genesis, Black Sabbath, Dire Straits, Jefferson Airplane, Rainbow, ELO, The Scorpions, The Faces, Heart, Whitesnake and many, many more, VRP Rocks is a go-to place for the best stories from the biggest bands! \n\nHosted by UK Radio veteran Paul Stephenson, VRP Rocks also posts the infamous 'Daily Poll' which generates plenty of heated debate among the classic rock community. For over 3 years, each and every day, a new poll is posted for fans to argue over. \n\nCheck out the companion online radio station: https://live365.com/station/VRP-Rocks-Radio-a70025 \n\nIf you're a podcast fan, the podcast carries all the FULL INTERVIEWS with these legendary guests, just search for 'VRP Rocks' on Apple Podcasts, Spotify or your app of choice.\n",
+  "entity": "channel",
+  "id": "UCS-4G1mJnTSbeitBMJo8KiA",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCS-4G1mJnTSbeitBMJo8KiA/channel__UCS-4G1mJnTSbeitBMJo8KiA.raw.json.gz",
+  "source_names": [
+    "VRP Rocks"
+  ],
+  "tags": [
+    "classic rock",
+    "interviews",
+    "rock",
+    "podcast",
+    "vrp rocks",
+    "rock interviews",
+    "vintage rock",
+    "70s rock",
+    "rock star interview",
+    "rock news",
+    "classic rock interviews",
+    "rock polls",
+    "classic rock polls",
+    "music polls"
+  ],
+  "uploader_id": "@VRPRocks",
+  "url": "https://www.youtube.com/channel/UCS-4G1mJnTSbeitBMJo8KiA",
+  "vendor": "youtube",
+  "vendor_id": "UCS-4G1mJnTSbeitBMJo8KiA",
+  "view_count": null
+}

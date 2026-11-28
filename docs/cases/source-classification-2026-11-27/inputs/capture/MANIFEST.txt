@@ -1,0 +1,13 @@
+YouTube watch-history sources
+when: 2026-11-27T12:25:49
+url: https://www.youtube.com/feed/history
+method: live Chrome profile copy (keeps DBSC session) + CDP, read-only scroll
+cookie_source: /home/chromie/.config/google-chrome (profile copy; no cookie export) (values not copied)
+signed_in: yes (ytcfg LOGGED_IN, history visible)
+items: 573
+sources: 334
+rounds: 7
+oldest_header: 2026-08-03
+days_target: 90
+cutoff_reached: True
+— chromie

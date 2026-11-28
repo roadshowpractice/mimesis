@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:37:01+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCuf5aacUsG-7zCUfgrsitmA"
+  },
+  "channel": "2Loud",
+  "channel_follower_count": 5100,
+  "channel_id": "UCuf5aacUsG-7zCUfgrsitmA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCuf5aacUsG-7zCUfgrsitmA",
+  "description": "Subscribe to Make a Demon Sad\n\nIf your product or service isn't lame, I'll consider doing an ad read for it, but like, it better not be lame: jrstooloud@gmail.com\n",
+  "entity": "channel",
+  "id": "UCuf5aacUsG-7zCUfgrsitmA",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCuf5aacUsG-7zCUfgrsitmA/channel__UCuf5aacUsG-7zCUfgrsitmA.raw.json.gz",
+  "source_names": [
+    "2Loud"
+  ],
+  "tags": [],
+  "uploader_id": "@JRstooLoud",
+  "url": "https://www.youtube.com/channel/UCuf5aacUsG-7zCUfgrsitmA",
+  "vendor": "youtube",
+  "vendor_id": "UCuf5aacUsG-7zCUfgrsitmA",
+  "view_count": null
+}

@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:25:30+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC9p-SJg_6D_qnU4A--C6y1Q"
+  },
+  "channel": "Kennedy Steve",
+  "channel_follower_count": 77900,
+  "channel_id": "UC9p-SJg_6D_qnU4A--C6y1Q",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UC9p-SJg_6D_qnU4A--C6y1Q",
+  "description": "Welcome to Kennedy Steve.\n\nAfter decades behind the microphone as an air traffic controller—including years working some of the busiest airspace in the world around New York—Kennedy Steve is pulling back the curtain on what really happens from the controller's side of the frequency.\n\nOn this channel, you'll find real aviation incident breakdowns, ATC audio analysis, pilot/controller communication, close calls, runway incursions, operational mistakes, and the split-second decisions that keep the National Airspace System moving safely every day. Whether you're a pilot, controller, aviation enthusiast, or simply fascinated by how commercial aviation works, these videos provide a unique perspective that few people can offer.\n\nSubscribe and join us for weekly aviation breakdowns, expert ATC insight, and conversations about the stories making headlines across the aviation world.\n\nWelcome to the controller's side of the frequency.\n\n",
+  "entity": "channel",
+  "id": "UC9p-SJg_6D_qnU4A--C6y1Q",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UC9p-SJg_6D_qnU4A--C6y1Q/channel__UC9p-SJg_6D_qnU4A--C6y1Q.raw.json.gz",
+  "source_names": [
+    "Kennedy Steve"
+  ],
+  "tags": [],
+  "uploader_id": "@KennedySteve_ATC",
+  "url": "https://www.youtube.com/channel/UC9p-SJg_6D_qnU4A--C6y1Q",
+  "vendor": "youtube",
+  "vendor_id": "UC9p-SJg_6D_qnU4A--C6y1Q",
+  "view_count": null
+}

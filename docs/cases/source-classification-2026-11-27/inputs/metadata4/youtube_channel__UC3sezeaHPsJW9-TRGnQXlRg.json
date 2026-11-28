@@ -1,0 +1,49 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:24:15+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC3sezeaHPsJW9-TRGnQXlRg"
+  },
+  "channel": "JonJorgenson",
+  "channel_follower_count": 513000,
+  "channel_id": "UC3sezeaHPsJW9-TRGnQXlRg",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UC3sezeaHPsJW9-TRGnQXlRg",
+  "description": "Jon Jorgenson is passionate about helping people connect with God, others, and themselves. He serves at the Creative and Teaching Pastor at Soul City Church in Chicago, IL. Jon loves movies, books, running, basketball, Diet Dr. Pepper, nerding out about the Bible, and spending time with his wife and two children.\n\nSubscribe for videos that will help you grow in your faith and live with a greater sense of connection with God, with others, and with yourself.\n",
+  "entity": "channel",
+  "id": "UC3sezeaHPsJW9-TRGnQXlRg",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UC3sezeaHPsJW9-TRGnQXlRg/channel__UC3sezeaHPsJW9-TRGnQXlRg.raw.json.gz",
+  "source_names": [
+    "JonJorgenson"
+  ],
+  "tags": [
+    "Jon",
+    "Jorgenson"
+  ],
+  "uploader_id": "@JonJorgensonVideos",
+  "url": "https://www.youtube.com/channel/UC3sezeaHPsJW9-TRGnQXlRg",
+  "vendor": "youtube",
+  "vendor_id": "UC3sezeaHPsJW9-TRGnQXlRg",
+  "view_count": null
+}

@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:36:33+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCtGgE-neHNaKghJs9uJKqzw"
+  },
+  "channel": "Greg Terry Experience",
+  "channel_follower_count": 186000,
+  "channel_id": "UCtGgE-neHNaKghJs9uJKqzw",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCtGgE-neHNaKghJs9uJKqzw",
+  "description": "Welcome to The Experience.  Our attempt to support all that is good and right with the world.  Continual updates on the war in Ukraine, our hunt for the truth, and a little entertainment to boot!  Thank you for subscribing, and commenting, and for your support.",
+  "entity": "channel",
+  "id": "UCtGgE-neHNaKghJs9uJKqzw",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCtGgE-neHNaKghJs9uJKqzw/channel__UCtGgE-neHNaKghJs9uJKqzw.raw.json.gz",
+  "source_names": [
+    "Greg Terry Experience"
+  ],
+  "tags": [],
+  "uploader_id": "@GregTerryExperience",
+  "url": "https://www.youtube.com/channel/UCtGgE-neHNaKghJs9uJKqzw",
+  "vendor": "youtube",
+  "vendor_id": "UCtGgE-neHNaKghJs9uJKqzw",
+  "view_count": null
+}

@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:25:50+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCB1t-8MBhxyDVabeUcTj0Zw"
+  },
+  "channel": "Shawn Willsey: Geology Explained",
+  "channel_follower_count": 210000,
+  "channel_id": "UCB1t-8MBhxyDVabeUcTj0Zw",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCB1t-8MBhxyDVabeUcTj0Zw",
+  "description": "I am a geology professor, author of Geology Underfoot in Southern Idaho, co-author of Roadside Geology of Idaho, and a licensed professional geologist. I love exploring the Earth's rocks and landscapes and sharing these stories with others. On this channel, I post a variety of engaging videos to help folks understand geology from a variety of locations throughout the western US and beyond. Most of my videos are field-based, where geology is learned best, but I also have some longer lecture style videos as well as short lessons on rocks and other topics.  I treat my viewers as fellow learners as we explore Earth's wonders together as part of a collective \"team.\"  \n\nMy videos are authentically created by me (No AI)\n",
+  "entity": "channel",
+  "id": "UCB1t-8MBhxyDVabeUcTj0Zw",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCB1t-8MBhxyDVabeUcTj0Zw/channel__UCB1t-8MBhxyDVabeUcTj0Zw.raw.json.gz",
+  "source_names": [
+    "Shawn Willsey: Geology Explained"
+  ],
+  "tags": [],
+  "uploader_id": "@shawnwillsey",
+  "url": "https://www.youtube.com/channel/UCB1t-8MBhxyDVabeUcTj0Zw",
+  "vendor": "youtube",
+  "vendor_id": "UCB1t-8MBhxyDVabeUcTj0Zw",
+  "view_count": null
+}

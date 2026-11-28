@@ -1,0 +1,53 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:23:32+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC0R_E0Eq7GM4ByMhFkFAv3g"
+  },
+  "channel": "Exclave",
+  "channel_follower_count": 119,
+  "channel_id": "UC0R_E0Eq7GM4ByMhFkFAv3g",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UC0R_E0Eq7GM4ByMhFkFAv3g",
+  "description": "An Architect asking \"How did one forgotten thing shape the world I live in today?\"",
+  "entity": "channel",
+  "id": "UC0R_E0Eq7GM4ByMhFkFAv3g",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UC0R_E0Eq7GM4ByMhFkFAv3g/channel__UC0R_E0Eq7GM4ByMhFkFAv3g.raw.json.gz",
+  "source_names": [
+    "Exclave"
+  ],
+  "tags": [
+    "Architecture",
+    "architecture history",
+    "Geography",
+    "Urbanism",
+    "City Planning",
+    "video essay"
+  ],
+  "uploader_id": "@Exclavee",
+  "url": "https://www.youtube.com/channel/UC0R_E0Eq7GM4ByMhFkFAv3g",
+  "vendor": "youtube",
+  "vendor_id": "UC0R_E0Eq7GM4ByMhFkFAv3g",
+  "view_count": null
+}

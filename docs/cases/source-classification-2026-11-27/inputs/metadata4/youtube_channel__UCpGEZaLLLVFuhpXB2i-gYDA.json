@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:35:47+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCpGEZaLLLVFuhpXB2i-gYDA"
+  },
+  "channel": "BEST of JDP",
+  "channel_follower_count": 184000,
+  "channel_id": "UCpGEZaLLLVFuhpXB2i-gYDA",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCpGEZaLLLVFuhpXB2i-gYDA",
+  "description": "The official best moments channel for the Julian Dorey Podcast.\n\nEvery upload here is pulled from a full-length JDP episode and cut into something you can watch on its own.\n\nStandout moments and themed compilations that bring together the podcast’s best conversations on one subject.\n\nFull episodes live on the main channel go subscribe to @JulianDorey\n",
+  "entity": "channel",
+  "id": "UCpGEZaLLLVFuhpXB2i-gYDA",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCpGEZaLLLVFuhpXB2i-gYDA/channel__UCpGEZaLLLVFuhpXB2i-gYDA.raw.json.gz",
+  "source_names": [
+    "BEST of JDP"
+  ],
+  "tags": [],
+  "uploader_id": "@bestofJDP",
+  "url": "https://www.youtube.com/channel/UCpGEZaLLLVFuhpXB2i-gYDA",
+  "vendor": "youtube",
+  "vendor_id": "UCpGEZaLLLVFuhpXB2i-gYDA",
+  "view_count": null
+}

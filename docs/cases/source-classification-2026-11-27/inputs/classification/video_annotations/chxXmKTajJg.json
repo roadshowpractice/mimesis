@@ -1,0 +1,28 @@
+{
+  "attached_at_utc": "2026-11-28T00:48:23+00:00",
+  "attached_by": "root",
+  "cards": [],
+  "channel_id": "UCjYlG__EbP8GaYm8iBX8e_w",
+  "note": "John 2026-11-27: robot/counterfeit (row 2 of batch 4); hook integrity unknown.",
+  "source": "Scripture With Simon",
+  "source_priors": [
+    {
+      "basis": "John 2026-11-27: batch 4 row 2 is a robot and counterfeit; hook unknown.",
+      "believer": "John",
+      "claim": "entity_representation",
+      "claim_value": "",
+      "confidence": "high",
+      "entity": "ai_synthetic",
+      "note": "Counterfeit synthetic provider; treatment-set comparator.",
+      "recorded_at": "2026-11-28T00:48:22+00:00",
+      "representation": "impersonation",
+      "sha256": "5e4e0b1733dfce958a5c4a9d2b1460ab8158840b71a13cb397d8c8b9b099d6f2"
+    }
+  ],
+  "video_id": "chxXmKTajJg",
+  "video_metadata": {
+    "path": "/home/chromie/repos/yt-sources-metadata/data/export/dlwm/metadata4/youtube__chxXmKTajJg.json",
+    "sha256": "4b9d6f2467055f94c9ed06c8223dc0089f7e1a53a1bd9bb75daad18c35adc2f5"
+  },
+  "video_url": "https://www.youtube.com/watch?v=chxXmKTajJg"
+}

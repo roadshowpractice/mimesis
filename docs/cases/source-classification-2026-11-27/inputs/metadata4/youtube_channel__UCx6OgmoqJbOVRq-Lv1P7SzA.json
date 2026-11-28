@@ -1,0 +1,57 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:37:44+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCx6OgmoqJbOVRq-Lv1P7SzA"
+  },
+  "channel": "Mormon Stories Podcast",
+  "channel_follower_count": 315000,
+  "channel_id": "UCx6OgmoqJbOVRq-Lv1P7SzA",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCx6OgmoqJbOVRq-Lv1P7SzA",
+  "description": "Mormon Stories Podcast w/ Dr. John Dehlin is the longest-running and most successful podcast in Mormonism. At Mormon Stories we explore, celebrate, and challenge Mormon culture throughstories told by members and former members of The Church of Jesus Christ of Latter-day Saints. We occasionally interview scholars, authors, and LDS apologists.  Our overall mission is to: 1) Facilitate informed consent amongst LDS Church members, investigators, and non-members regarding Mormon history, doctrine, and theology, 2) Support Mormons (and members of other high-demand religions) who are experiencing religious faith crises, and 3) Promote healing, growth and community for those who leave the LDS Church or other high demand religions.\n\nMormon Stories is a product of the Open Stories Foundation - a 501c3 non-profit dedicated to supporting Mormons in religious transition.  Mormon Stories is not affiliated with, endorsed or sponsored by The Church of Jesus Christ of Latter-day Saints.\n",
+  "entity": "channel",
+  "id": "UCx6OgmoqJbOVRq-Lv1P7SzA",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCx6OgmoqJbOVRq-Lv1P7SzA/channel__UCx6OgmoqJbOVRq-Lv1P7SzA.raw.json.gz",
+  "source_names": [
+    "Mormon Stories Podcast"
+  ],
+  "tags": [
+    "lds",
+    "mormon",
+    "lds church",
+    "The Church of Jesus Christ of Latter-day Saints",
+    "ExMormon",
+    "Mental Health",
+    "Mormon Stories",
+    "cult",
+    "Temples",
+    "Polygamy"
+  ],
+  "uploader_id": "@mormonstories",
+  "url": "https://www.youtube.com/channel/UCx6OgmoqJbOVRq-Lv1P7SzA",
+  "vendor": "youtube",
+  "vendor_id": "UCx6OgmoqJbOVRq-Lv1P7SzA",
+  "view_count": null
+}

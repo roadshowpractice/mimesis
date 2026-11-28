@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:36:38+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCtMEpYpBm3YVo5ijQzUZdLg"
+  },
+  "channel": "Clip Empire",
+  "channel_follower_count": 404000,
+  "channel_id": "UCtMEpYpBm3YVo5ijQzUZdLg",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCtMEpYpBm3YVo5ijQzUZdLg",
+  "description": "Get ready for daily clips of popular franchises, cult classics, and award-winning titles. Whether an adrenaline pumping car chase or a spine-tingling scenario, we’ve got you covered with something for every taste.  Watch action thriller sequences, laugh along with comedies, follow the drama, and grip your phone watching horror scenes. \n\nSubscribe to know when we share the next scene from your favorite film and to relive those memorable moments on Clip Empire!\n\nClick this link to watch these movies and more! https://www.youtube.com/watch?v=j-MiQ7Jq97c\n\n\n",
+  "entity": "channel",
+  "id": "UCtMEpYpBm3YVo5ijQzUZdLg",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCtMEpYpBm3YVo5ijQzUZdLg/channel__UCtMEpYpBm3YVo5ijQzUZdLg.raw.json.gz",
+  "source_names": [
+    "Clip Empire"
+  ],
+  "tags": [],
+  "uploader_id": "@ClipEmpireChannel",
+  "url": "https://www.youtube.com/channel/UCtMEpYpBm3YVo5ijQzUZdLg",
+  "vendor": "youtube",
+  "vendor_id": "UCtMEpYpBm3YVo5ijQzUZdLg",
+  "view_count": null
+}

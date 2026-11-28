@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:28:43+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCKeWn24CCvSRYXTnN3yYqpA"
+  },
+  "channel": "Casual Geopolitics",
+  "channel_follower_count": 3400,
+  "channel_id": "UCKeWn24CCvSRYXTnN3yYqpA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCKeWn24CCvSRYXTnN3yYqpA",
+  "description": "Modern warfare is shaped not just by strategy on the battlefield, but by the accountability of those who command it. \n\nCasual Geopolitics provides rigorous, objective-driven commentary on the war in Ukraine, offering a steadfast pro-Ukraine perspective while tracking the geopolitical and military shifts of the conflict.\n\nIf you are looking for clear, unvarnished analysis of the fight for European security and Ukrainian sovereignty, subscribe and join the community.\n",
+  "entity": "channel",
+  "id": "UCKeWn24CCvSRYXTnN3yYqpA",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCKeWn24CCvSRYXTnN3yYqpA/channel__UCKeWn24CCvSRYXTnN3yYqpA.raw.json.gz",
+  "source_names": [
+    "Casual Geopolitics"
+  ],
+  "tags": [],
+  "uploader_id": "@CasualGP",
+  "url": "https://www.youtube.com/channel/UCKeWn24CCvSRYXTnN3yYqpA",
+  "vendor": "youtube",
+  "vendor_id": "UCKeWn24CCvSRYXTnN3yYqpA",
+  "view_count": null
+}

@@ -1,0 +1,51 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:37:54+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCxeBm4TKsWBpFQMJvmL1pIg"
+  },
+  "channel": "Veritas Belli",
+  "channel_follower_count": 373,
+  "channel_id": "UCxeBm4TKsWBpFQMJvmL1pIg",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCxeBm4TKsWBpFQMJvmL1pIg",
+  "description": "Veritas Belli — the truth of war.\n\nTrue stories of World War II and the Cold War: the generals, the soldiers, and the decisions that changed history. Every episode separates legend from the record. We work from memoirs, diaries, official reports and respected historians, and list our main sources in every video description. When a famous quote or story can't be verified, we say so.\n\nOur logo is a signal. In WWII the BBC broadcast \"· · · —\", the letter V in Morse code, to occupied Europe as a sign of hope. In our mark, one side spells V and the other spells B: Veritas Belli.\n\nIndependent history channel. We write, research and edit every video ourselves, using public-domain archival footage and original maps.\n\nNew documentary every week.\n",
+  "entity": "channel",
+  "id": "UCxeBm4TKsWBpFQMJvmL1pIg",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCxeBm4TKsWBpFQMJvmL1pIg/channel__UCxeBm4TKsWBpFQMJvmL1pIg.raw.json.gz",
+  "source_names": [
+    "Veritas Belli"
+  ],
+  "tags": [
+    "military history",
+    "history documentary",
+    "world war 2",
+    "us military history"
+  ],
+  "uploader_id": "@VeritasBelli",
+  "url": "https://www.youtube.com/channel/UCxeBm4TKsWBpFQMJvmL1pIg",
+  "vendor": "youtube",
+  "vendor_id": "UCxeBm4TKsWBpFQMJvmL1pIg",
+  "view_count": null
+}

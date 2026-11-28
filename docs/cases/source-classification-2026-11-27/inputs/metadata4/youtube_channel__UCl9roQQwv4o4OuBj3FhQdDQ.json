@@ -1,0 +1,61 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:35:09+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCl9roQQwv4o4OuBj3FhQdDQ"
+  },
+  "channel": "The Damage Report",
+  "channel_follower_count": 1390000,
+  "channel_id": "UCl9roQQwv4o4OuBj3FhQdDQ",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCl9roQQwv4o4OuBj3FhQdDQ",
+  "description": "Welcome to The Damage Report with John Iadarola. This is your daily breakdown of the true threats and challenges facing our country and world. It is an unflinching, no-holds-barred accounting of the damage done by the Trump administration. \n\nBecome a member of this channel and share your thoughts and opinions with the hosts live with Super Chats and Super Thanks! Just press the “Join” button to get started and gain access to custom badges and emojis.\n\nThe Damage Report airs every morning, live, from 1pm ET/10am PT\n\n",
+  "entity": "channel",
+  "id": "UCl9roQQwv4o4OuBj3FhQdDQ",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCl9roQQwv4o4OuBj3FhQdDQ/channel__UCl9roQQwv4o4OuBj3FhQdDQ.raw.json.gz",
+  "source_names": [
+    "The Damage Report"
+  ],
+  "tags": [
+    "News",
+    "Politics",
+    "breaking news",
+    "The Damage Report",
+    "TDR",
+    "John Iadarola",
+    "The Young Turks",
+    "tyt",
+    "progressive news",
+    "progressive media",
+    "progressives",
+    "political",
+    "political news",
+    "TYT Network"
+  ],
+  "uploader_id": "@TheDamageReport",
+  "url": "https://www.youtube.com/channel/UCl9roQQwv4o4OuBj3FhQdDQ",
+  "vendor": "youtube",
+  "vendor_id": "UCl9roQQwv4o4OuBj3FhQdDQ",
+  "view_count": null
+}

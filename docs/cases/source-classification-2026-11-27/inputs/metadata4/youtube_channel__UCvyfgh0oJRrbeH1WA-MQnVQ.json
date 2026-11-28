@@ -1,0 +1,57 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:37:28+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCvyfgh0oJRrbeH1WA-MQnVQ"
+  },
+  "channel": "GatheredIn One",
+  "channel_follower_count": 2000,
+  "channel_id": "UCvyfgh0oJRrbeH1WA-MQnVQ",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCvyfgh0oJRrbeH1WA-MQnVQ",
+  "description": "Building Christian faith by sharing fresh new perspectives on how LDS beliefs can mesh with mainstream history, science & religious pluralism.\n\nCan the future really be known? This section introduces readers to some unique new prophetic concepts based on LDS scripture and the works of a modern Jewish mystic named Jachanan Ben Kathryn. This Mormon-esqe Messianic Jew had a theophany experience in 1996 leading to the writing of the Book of Ben Kathryn.  A fascinating Jewish prophetic work with many topics that align surprisingly well with LDS thought and scripture. \n\nIn the debate among LDS members between Heartland and Mesoamerican Book of Mormon models, we present the Book of Mormon Continental-Mexican Highland Model, as the only model ever put forward which largely aligns with all of Joseph Smiths quotes concerning Book of Mormon geography, as well as matching most the continents largest and most influential ancient cultures to those of the Book of Mormon\n",
+  "entity": "channel",
+  "id": "UCvyfgh0oJRrbeH1WA-MQnVQ",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCvyfgh0oJRrbeH1WA-MQnVQ/channel__UCvyfgh0oJRrbeH1WA-MQnVQ.raw.json.gz",
+  "source_names": [
+    "GatheredIn One"
+  ],
+  "tags": [
+    "LDS",
+    "Mormon",
+    "Book of Mormon",
+    "Christian",
+    "Church of Jesus Christ",
+    "Archaeology",
+    "Last Days",
+    "Prophecy",
+    "The Church of Jesus Christ of Latter-day Saints",
+    "New Age"
+  ],
+  "uploader_id": "@GatheredInOne",
+  "url": "https://www.youtube.com/channel/UCvyfgh0oJRrbeH1WA-MQnVQ",
+  "vendor": "youtube",
+  "vendor_id": "UCvyfgh0oJRrbeH1WA-MQnVQ",
+  "view_count": null
+}

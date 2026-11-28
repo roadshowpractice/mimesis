@@ -1,0 +1,61 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:27:46+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCGutiiMqD6jEy6J9hNdNniA"
+  },
+  "channel": "Stefan Burns",
+  "channel_follower_count": 825000,
+  "channel_id": "UCGutiiMqD6jEy6J9hNdNniA",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCGutiiMqD6jEy6J9hNdNniA",
+  "description": "I cover solar activity/space weather, planetary alignments, and geophysical energetic events so we may all better understand the quality of the energies of the Solar System and the Earth. I believe this helps in the spiritual and consciousness evolution journey, and I also discuss health and wellness topics like Earthing and Grounding - and sell products - to help everyone to stay healthy, happy, aligned on their soul mission. It's all about resonance! \n\nNamaste,\nStefan Burns\n\nSubscriber Fibonacci Growth (start Jan. 2021: 44 subs):\n1k - 12/22/21\n2k - 05/10/22\n3k - 08/18/22\n5k - 02/03/23\n8k - 03/03/23\n13k - 03/05/23\n21k - 03/25/23\n34k - 06/17/23\n55k - 12/23/23\n89k - 08/16/24\n144k - 12/31/24\n233k - 04/25/25\n377k - 07/30/25\n610k - 11/27/25\n987k - loading 1 2 3\n\n#spaceweather #geophysics #spirituality #consciousness #astrology #earthquakes #volcanoes #geology #earthscience #schumannresonance\n",
+  "entity": "channel",
+  "id": "UCGutiiMqD6jEy6J9hNdNniA",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCGutiiMqD6jEy6J9hNdNniA/channel__UCGutiiMqD6jEy6J9hNdNniA.raw.json.gz",
+  "source_names": [
+    "Stefan Burns"
+  ],
+  "tags": [
+    "space weather",
+    "geophysics",
+    "schumann resonance",
+    "spirituality",
+    "consciousness",
+    "brainwaves",
+    "ascension",
+    "awakening",
+    "astrology",
+    "sun",
+    "coronal mass ejections",
+    "solar flares",
+    "geomagnetic storms",
+    "solar wind"
+  ],
+  "uploader_id": "@StefanBurns",
+  "url": "https://www.youtube.com/channel/UCGutiiMqD6jEy6J9hNdNniA",
+  "vendor": "youtube",
+  "vendor_id": "UCGutiiMqD6jEy6J9hNdNniA",
+  "view_count": null
+}

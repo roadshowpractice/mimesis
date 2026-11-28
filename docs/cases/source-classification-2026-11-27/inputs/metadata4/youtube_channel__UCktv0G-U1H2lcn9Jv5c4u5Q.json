@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:35:00+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCktv0G-U1H2lcn9Jv5c4u5Q"
+  },
+  "channel": "Lisa Mott",
+  "channel_follower_count": 748,
+  "channel_id": "UCktv0G-U1H2lcn9Jv5c4u5Q",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCktv0G-U1H2lcn9Jv5c4u5Q",
+  "description": "",
+  "entity": "channel",
+  "id": "UCktv0G-U1H2lcn9Jv5c4u5Q",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCktv0G-U1H2lcn9Jv5c4u5Q/channel__UCktv0G-U1H2lcn9Jv5c4u5Q.raw.json.gz",
+  "source_names": [
+    "Lisa Mott"
+  ],
+  "tags": [],
+  "uploader_id": "@lisa-mott",
+  "url": "https://www.youtube.com/channel/UCktv0G-U1H2lcn9Jv5c4u5Q",
+  "vendor": "youtube",
+  "vendor_id": "UCktv0G-U1H2lcn9Jv5c4u5Q",
+  "view_count": null
+}

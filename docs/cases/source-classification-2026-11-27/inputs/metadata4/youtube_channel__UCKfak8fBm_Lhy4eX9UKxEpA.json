@@ -1,0 +1,53 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:28:45+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCKfak8fBm_Lhy4eX9UKxEpA"
+  },
+  "channel": "The Military Show",
+  "channel_follower_count": 2350000,
+  "channel_id": "UCKfak8fBm_Lhy4eX9UKxEpA",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCKfak8fBm_Lhy4eX9UKxEpA",
+  "description": "Daily videos showcasing the latest of the United States military and the world!",
+  "entity": "channel",
+  "id": "UCKfak8fBm_Lhy4eX9UKxEpA",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCKfak8fBm_Lhy4eX9UKxEpA/channel__UCKfak8fBm_Lhy4eX9UKxEpA.raw.json.gz",
+  "source_names": [
+    "The Military Show"
+  ],
+  "tags": [
+    "military",
+    "navy",
+    "airforce",
+    "air force",
+    "us navy",
+    "united states military"
+  ],
+  "uploader_id": "@TheMilitaryShow",
+  "url": "https://www.youtube.com/channel/UCKfak8fBm_Lhy4eX9UKxEpA",
+  "vendor": "youtube",
+  "vendor_id": "UCKfak8fBm_Lhy4eX9UKxEpA",
+  "view_count": null
+}

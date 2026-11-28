@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:33:28+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCcT6w3xUyVshyR2_2vrMp1w"
+  },
+  "channel": "WUSA9",
+  "channel_follower_count": 642000,
+  "channel_id": "UCcT6w3xUyVshyR2_2vrMp1w",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCcT6w3xUyVshyR2_2vrMp1w",
+  "description": "WUSA9 (Washington, D.C.) is your source for breaking news, D.C. area weather, traffic, and live coverage in the nation’s capital and surrounding communities. Get the latest updates from the WUSA9 team — from major local headlines and investigations to severe weather, community stories, and the moments everyone’s talking about.\nWatch live newscasts, stream breaking coverage, and catch up on the top stories shaping Washington, D.C., Northern Virginia, and suburban Maryland.\n\nSubscribe for:\n• D.C. area breaking news + live updates\n• Weather forecasts and severe weather alerts\n• Investigations and accountability reporting\n• Community stories across the region\n• Major events, sports, and local explainers\n\nWUSA9 — Washington, D.C. news and weather, live and on demand.\n\n🔗 More: https://www.wusa9.com\n🔗 Stream on your TV: https://www.tv.wusa9.com\n",
+  "entity": "channel",
+  "id": "UCcT6w3xUyVshyR2_2vrMp1w",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCcT6w3xUyVshyR2_2vrMp1w/channel__UCcT6w3xUyVshyR2_2vrMp1w.raw.json.gz",
+  "source_names": [
+    "WUSA9"
+  ],
+  "tags": [],
+  "uploader_id": "@WUSA9news",
+  "url": "https://www.youtube.com/channel/UCcT6w3xUyVshyR2_2vrMp1w",
+  "vendor": "youtube",
+  "vendor_id": "UCcT6w3xUyVshyR2_2vrMp1w",
+  "view_count": null
+}

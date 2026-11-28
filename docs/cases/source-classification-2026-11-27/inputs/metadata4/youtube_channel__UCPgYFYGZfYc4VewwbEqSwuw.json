@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:29:52+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCPgYFYGZfYc4VewwbEqSwuw"
+  },
+  "channel": "Their First America",
+  "channel_follower_count": 178,
+  "channel_id": "UCPgYFYGZfYc4VewwbEqSwuw",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCPgYFYGZfYc4VewwbEqSwuw",
+  "description": "https://www.youtube.com/@TheirFirstAmerica?sub_confirmation=1\n\nTheir First America tells documented true stories of people who arrived in the United States believing something about it, and what they found when they got here. A Soviet pilot who was sure a supermarket had been staged for him.\n\nA Soviet leader shown an Iowa cornfield. Immigrants at Ellis Island who had heard the streets were paved with gold. War brides stepping off the boat into a country they knew only from letters and films.\n\nEvery episode is one real arrival from 1892 to 1991, told from memoirs, oral histories, newspapers and official records, with the sources named. New stories three times a week.\n\nSubscribe to see America the way they saw it first.\n\n",
+  "entity": "channel",
+  "id": "UCPgYFYGZfYc4VewwbEqSwuw",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCPgYFYGZfYc4VewwbEqSwuw/channel__UCPgYFYGZfYc4VewwbEqSwuw.raw.json.gz",
+  "source_names": [
+    "Their First America"
+  ],
+  "tags": [],
+  "uploader_id": "@TheirFirstAmerica",
+  "url": "https://www.youtube.com/channel/UCPgYFYGZfYc4VewwbEqSwuw",
+  "vendor": "youtube",
+  "vendor_id": "UCPgYFYGZfYc4VewwbEqSwuw",
+  "view_count": null
+}

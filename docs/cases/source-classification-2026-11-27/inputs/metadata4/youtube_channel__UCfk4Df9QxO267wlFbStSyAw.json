@@ -1,0 +1,55 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:34:10+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCfk4Df9QxO267wlFbStSyAw"
+  },
+  "channel": "Boxoffice Movie Scenes",
+  "channel_follower_count": 6230000,
+  "channel_id": "UCfk4Df9QxO267wlFbStSyAw",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCfk4Df9QxO267wlFbStSyAw",
+  "description": "Boxoffice Movie Scenes : your #1 destination for the best movie clips, scenes and cult moments! \n\nThe Boxoffice Company is a global media operation dedicated to generating awareness and excitement for theatrical, home-ent., and streaming titles.  We operate a global network of media brands, each market leader in their respective country. We also manage the largest multi-channel YouTube network in the world fully dedicated to promoting movies and trailers. Lastly, we run the leading business publication for the theatrical industry read by every executive in the business.\n\n",
+  "entity": "channel",
+  "id": "UCfk4Df9QxO267wlFbStSyAw",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCfk4Df9QxO267wlFbStSyAw/channel__UCfk4Df9QxO267wlFbStSyAw.raw.json.gz",
+  "source_names": [
+    "Boxoffice Movie Scenes"
+  ],
+  "tags": [
+    "boxoffice",
+    "box office",
+    "movieclips",
+    "movie clips",
+    "movie",
+    "clips",
+    "movie scenes",
+    "boxoffice movie scenes"
+  ],
+  "uploader_id": "@BoxofficeMoviesScenes",
+  "url": "https://www.youtube.com/channel/UCfk4Df9QxO267wlFbStSyAw",
+  "vendor": "youtube",
+  "vendor_id": "UCfk4Df9QxO267wlFbStSyAw",
+  "view_count": null
+}

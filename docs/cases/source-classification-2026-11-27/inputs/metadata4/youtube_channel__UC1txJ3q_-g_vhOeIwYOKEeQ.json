@@ -1,0 +1,57 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:23:49+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC1txJ3q_-g_vhOeIwYOKEeQ"
+  },
+  "channel": "Jason Jay Smart",
+  "channel_follower_count": 311000,
+  "channel_id": "UC1txJ3q_-g_vhOeIwYOKEeQ",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UC1txJ3q_-g_vhOeIwYOKEeQ",
+  "description": "Dr. Jason Jay Smart is a National Security Strategist who has worked in Ukraine, Moldova, Central Asia, Russia, and Latin America. In 2010, he was sanctioned by the Kremlin for supporting Russia's democratic opposition to Putin.\n\nThis channel connects war economics, energy, and supply chains to the political decisions that move markets and trigger global crises. Analysis covers:\n\nGEOECONOMICS: How sanctions, trade wars, and wartime budgets shape state behavior. Forecasting stability via currencies, industrial capacity, and investment risk.\n\nGRAND STRATEGY: Military logistics, defense production, and attrition warfare regarding the China-Russia axis and Indo-Pacific flashpoints.\n\nAUTHORITARIANISM: Analyzing the Kremlin, Iran, North Korea, and Venezuela through elite incentives to predict regime failure.\n\nDr. Smart (Jason Smart / Jason J Smart) holds a PhD in International Relations, conducting 1,000+ interviews on security, foreign policy, and political economy.\n",
+  "entity": "channel",
+  "id": "UC1txJ3q_-g_vhOeIwYOKEeQ",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UC1txJ3q_-g_vhOeIwYOKEeQ/channel__UC1txJ3q_-g_vhOeIwYOKEeQ.raw.json.gz",
+  "source_names": [
+    "Jason Jay Smart"
+  ],
+  "tags": [
+    "geopolitics",
+    "political analysis",
+    "war economy",
+    "Russia Ukraine war",
+    "Kremlin",
+    "national security",
+    "Russia military",
+    "global conflict",
+    "military podcast",
+    "iran war"
+  ],
+  "uploader_id": "@JasonJaySmart",
+  "url": "https://www.youtube.com/channel/UC1txJ3q_-g_vhOeIwYOKEeQ",
+  "vendor": "youtube",
+  "vendor_id": "UC1txJ3q_-g_vhOeIwYOKEeQ",
+  "view_count": null
+}

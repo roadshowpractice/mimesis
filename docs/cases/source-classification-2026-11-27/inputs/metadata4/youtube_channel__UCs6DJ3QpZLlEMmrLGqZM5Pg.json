@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:36:20+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCs6DJ3QpZLlEMmrLGqZM5Pg"
+  },
+  "channel": "Tim Ballard Official",
+  "channel_follower_count": 25600,
+  "channel_id": "UCs6DJ3QpZLlEMmrLGqZM5Pg",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCs6DJ3QpZLlEMmrLGqZM5Pg",
+  "description": "Husband. Father. Subject of film Sound of Freedom. Author. Former DHS: Special Agent/ Undercover Operator\nSenior Advisor-@thespearfund\n",
+  "entity": "channel",
+  "id": "UCs6DJ3QpZLlEMmrLGqZM5Pg",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCs6DJ3QpZLlEMmrLGqZM5Pg/channel__UCs6DJ3QpZLlEMmrLGqZM5Pg.raw.json.gz",
+  "source_names": [
+    "Tim Ballard Official"
+  ],
+  "tags": [],
+  "uploader_id": "@timballard7234",
+  "url": "https://www.youtube.com/channel/UCs6DJ3QpZLlEMmrLGqZM5Pg",
+  "vendor": "youtube",
+  "vendor_id": "UCs6DJ3QpZLlEMmrLGqZM5Pg",
+  "view_count": null
+}

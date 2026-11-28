@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:35:42+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCocFtIzP_6VWXgGWVRPzPeQ"
+  },
+  "channel": "Latter-day Live Wires",
+  "channel_follower_count": 780,
+  "channel_id": "UCocFtIzP_6VWXgGWVRPzPeQ",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCocFtIzP_6VWXgGWVRPzPeQ",
+  "description": "Consider this your LDS Livestream Library! This channel is dedicated to all the Saints who may not have access to the app, and still want to enjoy community and the \"Latter-Day Saint action\" defending the faith on-line. ❤️ \n\n📝 PLEASE NOTE: We don't tone-police here. We like to post real conversations, exactly as they happened. Some are more spiritual than others, some are more, shall we say, \"spirited.\" Enjoy the variety and appreciate those who put themselves out there, striving to defend the faith and educate people to the best of their abilities, and with their own style and personalities. It takes all kinds of Saints to engage with all kinds of people.\n\n✅️  If you would like a live added to our Latter-day Live Wires Library, feel free to submit them via Google Drive (due to large files) to our *new* channel e-mail address:\nLatterDayLiveWires@gmail.com. They will be reviewed for consideration. You will receive an e-mail if it is approved. Thank you for all the support!\n",
+  "entity": "channel",
+  "id": "UCocFtIzP_6VWXgGWVRPzPeQ",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCocFtIzP_6VWXgGWVRPzPeQ/channel__UCocFtIzP_6VWXgGWVRPzPeQ.raw.json.gz",
+  "source_names": [
+    "Latter-day Live Wires"
+  ],
+  "tags": [],
+  "uploader_id": "@LDlivewires",
+  "url": "https://www.youtube.com/channel/UCocFtIzP_6VWXgGWVRPzPeQ",
+  "vendor": "youtube",
+  "vendor_id": "UCocFtIzP_6VWXgGWVRPzPeQ",
+  "view_count": null
+}

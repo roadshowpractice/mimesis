@@ -1,0 +1,54 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:24:31+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC4vV6hVO83FLDmNzBiEiuPw"
+  },
+  "channel": "Ready to Harvest",
+  "channel_follower_count": 243000,
+  "channel_id": "UC4vV6hVO83FLDmNzBiEiuPw",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UC4vV6hVO83FLDmNzBiEiuPw",
+  "description": "Christian Denominations explained in a neutral and concise way.\n\nLet's look into what these denominations have in statements of faith, published position papers, magazines, and websites and provide a concise, unbiased, and accurate description of the denomination that allows evaluation and comparison.\n\nDenominations and churches tend to have certain things that they focus on, and when you want to simply find out what they believe on other areas, you have to do a lot of digging. At Ready to Harvest, we've done the digging so you can have a detailed and information-dense description of much of the most important things a denomination teaches in a clear and short video.\n",
+  "entity": "channel",
+  "id": "UC4vV6hVO83FLDmNzBiEiuPw",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UC4vV6hVO83FLDmNzBiEiuPw/channel__UC4vV6hVO83FLDmNzBiEiuPw.raw.json.gz",
+  "source_names": [
+    "Ready to Harvest"
+  ],
+  "tags": [
+    "Religions",
+    "christian denominations",
+    "independent baptist",
+    "christian churches",
+    "evangelical",
+    "christianity",
+    "beliefs"
+  ],
+  "uploader_id": "@ReadyToHarvest",
+  "url": "https://www.youtube.com/channel/UC4vV6hVO83FLDmNzBiEiuPw",
+  "vendor": "youtube",
+  "vendor_id": "UC4vV6hVO83FLDmNzBiEiuPw",
+  "view_count": null
+}

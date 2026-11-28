@@ -1,0 +1,54 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:31:24+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCWLQLj9TeClrbjMY0zXsHTA"
+  },
+  "channel": "The Untold by Tony",
+  "channel_follower_count": 105000,
+  "channel_id": "UCWLQLj9TeClrbjMY0zXsHTA",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCWLQLj9TeClrbjMY0zXsHTA",
+  "description": "If you’re curious about North Korea — the secrets, the politics, the real stories behind the headlines — you’re in the right place.\nI break down what happens inside the world’s most closed regime, with research, storytelling, and the things most people never hear.\n\nWho Am I?\nI’m Tony Liu, a Data Consultant Manager, specializing in AI, data analytics, and cloud solutions. With years of experience advising Fortune 500 organizations, I’ve helped businesses make data-driven decisions—and now I use that same mindset to explore the most fascinating, unexpected, and thought-provoking stories I come across.\n\nPlease subscribe! New videos every week.\n\nBusiness Inquiries & Sponsorships:\nFor instant booking & available ad slots: https://www.passionfroot.me/the-untold-by-tony\nFor custom proposals: liuyichun2025@gmail.com\n",
+  "entity": "channel",
+  "id": "UCWLQLj9TeClrbjMY0zXsHTA",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCWLQLj9TeClrbjMY0zXsHTA/channel__UCWLQLj9TeClrbjMY0zXsHTA.raw.json.gz",
+  "source_names": [
+    "The Untold by Tony"
+  ],
+  "tags": [
+    "Narrative documentary",
+    "Storytelling",
+    "Mini documentary",
+    "Dictator",
+    "North Korea",
+    "East Asia stories",
+    "china"
+  ],
+  "uploader_id": "@TheUntoldByTony",
+  "url": "https://www.youtube.com/channel/UCWLQLj9TeClrbjMY0zXsHTA",
+  "vendor": "youtube",
+  "vendor_id": "UCWLQLj9TeClrbjMY0zXsHTA",
+  "view_count": null
+}

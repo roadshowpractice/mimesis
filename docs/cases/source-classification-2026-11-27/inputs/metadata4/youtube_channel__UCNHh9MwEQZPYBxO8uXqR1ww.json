@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:29:25+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCNHh9MwEQZPYBxO8uXqR1ww"
+  },
+  "channel": "Power Faultlines",
+  "channel_follower_count": 38500,
+  "channel_id": "UCNHh9MwEQZPYBxO8uXqR1ww",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCNHh9MwEQZPYBxO8uXqR1ww",
+  "description": "Power Faultlines breaks down the conflicts, strategies and hidden pressure points reshaping the world.\n\nFrom Ukraine and Russia to China, Taiwan, NATO, the Middle East and the Indo-Pacific, we explore the military, economic and geopolitical forces behind the headlines, not just what happened, but why it matters and what comes next.\n\nExpect deeply researched videos on modern warfare, great-power competition, military technology, economic pressure, strategic chokepoints, energy security and the decisions that can shift the global balance of power.\n\nNo empty outrage. No recycled headlines. Just compelling geopolitical stories, explained clearly and grounded in evidence.\n\nPower Faultlines: Where global power collides.\n\nSubscribe for new geopolitical analysis, conflict breakdowns and strategic intelligence from around the world.\n\n\nEmail: powerfaultlines@gmail.com",
+  "entity": "channel",
+  "id": "UCNHh9MwEQZPYBxO8uXqR1ww",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCNHh9MwEQZPYBxO8uXqR1ww/channel__UCNHh9MwEQZPYBxO8uXqR1ww.raw.json.gz",
+  "source_names": [
+    "Power Faultlines"
+  ],
+  "tags": [],
+  "uploader_id": "@PowerFaultlines",
+  "url": "https://www.youtube.com/channel/UCNHh9MwEQZPYBxO8uXqR1ww",
+  "vendor": "youtube",
+  "vendor_id": "UCNHh9MwEQZPYBxO8uXqR1ww",
+  "view_count": null
+}

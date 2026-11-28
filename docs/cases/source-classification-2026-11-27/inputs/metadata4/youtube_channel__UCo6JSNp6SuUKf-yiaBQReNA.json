@@ -1,0 +1,60 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:35:36+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCo6JSNp6SuUKf-yiaBQReNA"
+  },
+  "channel": "Owen's Fireside Chat",
+  "channel_follower_count": 170000,
+  "channel_id": "UCo6JSNp6SuUKf-yiaBQReNA",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCo6JSNp6SuUKf-yiaBQReNA",
+  "description": "Current news stories pertaining to LGBT and religious issues.",
+  "entity": "channel",
+  "id": "UCo6JSNp6SuUKf-yiaBQReNA",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCo6JSNp6SuUKf-yiaBQReNA/channel__UCo6JSNp6SuUKf-yiaBQReNA.raw.json.gz",
+  "source_names": [
+    "Owen's Fireside Chat"
+  ],
+  "tags": [
+    "Telltale",
+    "evolution",
+    "science",
+    "gmo",
+    "genetic",
+    "psychology",
+    "psych",
+    "podcast",
+    "jehovahs witnesses",
+    "cult",
+    "bible",
+    "jesus",
+    "god"
+  ],
+  "uploader_id": "@owensfiresidechat",
+  "url": "https://www.youtube.com/channel/UCo6JSNp6SuUKf-yiaBQReNA",
+  "vendor": "youtube",
+  "vendor_id": "UCo6JSNp6SuUKf-yiaBQReNA",
+  "view_count": null
+}

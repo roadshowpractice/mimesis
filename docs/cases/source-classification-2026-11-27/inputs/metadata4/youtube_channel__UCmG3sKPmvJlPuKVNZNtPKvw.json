@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:35:26+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCmG3sKPmvJlPuKVNZNtPKvw"
+  },
+  "channel": "Sceptra",
+  "channel_follower_count": 2650,
+  "channel_id": "UCmG3sKPmvJlPuKVNZNtPKvw",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCmG3sKPmvJlPuKVNZNtPKvw",
+  "description": "Sceptra explores the private side of the British monarchy in the twentieth century, from the last years of Queen Victoria to the reign of Elizabeth II.\n\nThis is the era when the crown nearly broke: Edward VIII giving up the throne for Wallis Simpson, George VI forced into a role he never wanted, Queen Mary holding the family together through scandal and war, and Princess Margaret living under the weight of her sister’s crown.\n\nEach episode is a long-form, narrated documentary focused on one person or one turning point. We look at memoirs, letters, diaries and the accounts of courtiers and staff, and we’re clear about what is documented and what is rumour.\n\nNew episodes weekly. Subscribe for royal history with the polish taken off.\n",
+  "entity": "channel",
+  "id": "UCmG3sKPmvJlPuKVNZNtPKvw",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCmG3sKPmvJlPuKVNZNtPKvw/channel__UCmG3sKPmvJlPuKVNZNtPKvw.raw.json.gz",
+  "source_names": [
+    "Sceptra"
+  ],
+  "tags": [],
+  "uploader_id": "@Sceptra01",
+  "url": "https://www.youtube.com/channel/UCmG3sKPmvJlPuKVNZNtPKvw",
+  "vendor": "youtube",
+  "vendor_id": "UCmG3sKPmvJlPuKVNZNtPKvw",
+  "view_count": null
+}

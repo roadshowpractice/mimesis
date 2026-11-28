@@ -1,0 +1,63 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:33:17+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCbr3-ZKGR_k0rL8vYXDfOOA"
+  },
+  "channel": "Strata Unfolded",
+  "channel_follower_count": 436,
+  "channel_id": "UCbr3-ZKGR_k0rL8vYXDfOOA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCbr3-ZKGR_k0rL8vYXDfOOA",
+  "description": "Every layer of rock is a page in Earth's story. Strata Unfolded reads them, in cinematic Earth history documentaries.\n\nI'm Jonathan Hays. Each film takes one of our planet's great mysteries, from the first of the Big Five mass extinctions to the drowned canyons re-emerging from Lake Powell, and follows the evidence wherever it leads.\n\nFor anyone fascinated by deep time, geology and the evolution of Earth itself, you'll find:\n🌋 Mass extinctions and the forces that ended entire worlds\n🌊 Ancient oceans, vanishing lakes and what lies beneath them\n🧊 Ice ages, past climates and what they reveal about today\n🔬 New discoveries rewriting the history of Earth\n\nEvery documentary is built on published research and scientific data, with key sources linked in the video description. The real history of our planet is stranger than fiction.\n\nNew documentaries every week. Subscribe and start digging.\n",
+  "entity": "channel",
+  "id": "UCbr3-ZKGR_k0rL8vYXDfOOA",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCbr3-ZKGR_k0rL8vYXDfOOA/channel__UCbr3-ZKGR_k0rL8vYXDfOOA.raw.json.gz",
+  "source_names": [
+    "Strata Unfolded"
+  ],
+  "tags": [
+    "earth history",
+    "history of earth",
+    "earth documentary",
+    "earth history documentary",
+    "evolution of earth",
+    "mass extinction",
+    "big five mass extinctions",
+    "geology documentary",
+    "earth science documentary",
+    "prehistoric earth documentary",
+    "deep time",
+    "ancient oceans",
+    "astrum earth",
+    "Picture This",
+    "National Geographic",
+    "astrum"
+  ],
+  "uploader_id": "@StrataUnfolded",
+  "url": "https://www.youtube.com/channel/UCbr3-ZKGR_k0rL8vYXDfOOA",
+  "vendor": "youtube",
+  "vendor_id": "UCbr3-ZKGR_k0rL8vYXDfOOA",
+  "view_count": null
+}

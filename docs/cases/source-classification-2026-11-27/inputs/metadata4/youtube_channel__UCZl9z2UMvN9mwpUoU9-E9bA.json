@@ -1,0 +1,59 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:32:29+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCZl9z2UMvN9mwpUoU9-E9bA"
+  },
+  "channel": "Katie Phang",
+  "channel_follower_count": 864000,
+  "channel_id": "UCZl9z2UMvN9mwpUoU9-E9bA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCZl9z2UMvN9mwpUoU9-E9bA",
+  "description": "Welcome to the official Katie Phang YouTube Channel, powered by the MeidasTouch Network — your new destination for fearless, fact-based reporting that cuts through the spin and gets to the truth. Hosted by attorney, legal analyst, and former MSNBC anchor Katie Phang, this channel delivers sharp analysis, in-depth interviews, and must-see commentary on the legal and political stories shaping our democracy. Whether it’s breaking down major court cases, exposing corruption, or confronting disinformation head-on, Katie brings the clarity, courage, and credibility you’ve come to trust. Smart. Bold. No BS.\n\nSubscribe now and join the growing community that’s here to stay informed and stay empowered.\n",
+  "entity": "channel",
+  "id": "UCZl9z2UMvN9mwpUoU9-E9bA",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCZl9z2UMvN9mwpUoU9-E9bA/channel__UCZl9z2UMvN9mwpUoU9-E9bA.raw.json.gz",
+  "source_names": [
+    "Katie Phang"
+  ],
+  "tags": [
+    "True Crime",
+    "Law",
+    "Lawyer",
+    "Prosecutor",
+    "legal",
+    "legal news",
+    "politics",
+    "court",
+    "court cases",
+    "judge",
+    "federal judge",
+    "court authorities"
+  ],
+  "uploader_id": "@katiephangnews",
+  "url": "https://www.youtube.com/channel/UCZl9z2UMvN9mwpUoU9-E9bA",
+  "vendor": "youtube",
+  "vendor_id": "UCZl9z2UMvN9mwpUoU9-E9bA",
+  "view_count": null
+}

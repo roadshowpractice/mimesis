@@ -1,0 +1,48 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:30:02+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCQANb2YPwAtK-IQJrLaaUFw"
+  },
+  "channel": "Brian Tyler Cohen",
+  "channel_follower_count": 5350000,
+  "channel_id": "UCQANb2YPwAtK-IQJrLaaUFw",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCQANb2YPwAtK-IQJrLaaUFw",
+  "description": "Brian Tyler Cohen is one of the most viewed independent progressive political hosts on YouTube. Subscribe for daily breaking news clips followed by in-depth commentary; interviews with top figures (including President Obama & Biden, Kamala Harris, Bernie Sanders, AOC, Elizabeth Warren, Jamie Raskin, Mark Cuban, Rachel Maddow, and more); weekly video podcasts for a deep-dive into the week's most important stories; legal analysis on \"The Legal Breakdown\" with Glenn Kirschner and voting rights news on \"Democracy Watch\" with Marc Elias; and livestreams of major events, from debates to election results. \n\nIn just a few minutes a day, Brian's videos will keep you informed on what's going on, why it's important, and how it affects you-- always in a way that you can understand. The goal of this channel is to give a clear, concise, honest, and entertaining look at what's happening in the US right now, because politics should be accessible to everyone.\n",
+  "entity": "channel",
+  "id": "UCQANb2YPwAtK-IQJrLaaUFw",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCQANb2YPwAtK-IQJrLaaUFw/channel__UCQANb2YPwAtK-IQJrLaaUFw.raw.json.gz",
+  "source_names": [
+    "Brian Tyler Cohen"
+  ],
+  "tags": [
+    "Brian Tyler Cohen"
+  ],
+  "uploader_id": "@briantylercohen",
+  "url": "https://www.youtube.com/channel/UCQANb2YPwAtK-IQJrLaaUFw",
+  "vendor": "youtube",
+  "vendor_id": "UCQANb2YPwAtK-IQJrLaaUFw",
+  "view_count": null
+}

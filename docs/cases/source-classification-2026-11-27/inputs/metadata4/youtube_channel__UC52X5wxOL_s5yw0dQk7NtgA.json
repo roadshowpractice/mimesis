@@ -1,0 +1,60 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:24:40+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA"
+  },
+  "channel": "Associated Press",
+  "channel_follower_count": 4740000,
+  "channel_id": "UC52X5wxOL_s5yw0dQk7NtgA",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+  "description": "Since 1846, The Associated Press has done more than any organization in the world to expand the reach of factual reporting.\n\nFor the latest in-depth coverage on today's breaking news including top stories, international, politics, lifestyle, business, entertainment and more visit apnews.com.\n\nFor nearly 180 years, the Associated Press has provided trusted, independent journalism to more than half the world's population daily. Support free, unbiased reporting by donating today ► https://bit.ly/4j5Jc6d  \n\nFor licensable media please visit our archive at Newsroom.ap.org.\n",
+  "entity": "channel",
+  "id": "UC52X5wxOL_s5yw0dQk7NtgA",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UC52X5wxOL_s5yw0dQk7NtgA/channel__UC52X5wxOL_s5yw0dQk7NtgA.raw.json.gz",
+  "source_names": [
+    "Associated Press"
+  ],
+  "tags": [
+    "news",
+    "AP",
+    "world news",
+    "live news",
+    "news live",
+    "latest news",
+    "us news",
+    "entertainment news",
+    "sports news",
+    "politics",
+    "international news",
+    "fact check",
+    "associated press"
+  ],
+  "uploader_id": "@AssociatedPress",
+  "url": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+  "vendor": "youtube",
+  "vendor_id": "UC52X5wxOL_s5yw0dQk7NtgA",
+  "view_count": null
+}

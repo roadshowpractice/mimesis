@@ -1,0 +1,59 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:23:24+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC-cZlJS_kyKxOJlHIBj1uuw"
+  },
+  "channel": "Cool Classics",
+  "channel_follower_count": 166000,
+  "channel_id": "UC-cZlJS_kyKxOJlHIBj1uuw",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UC-cZlJS_kyKxOJlHIBj1uuw",
+  "description": "Hey everyone. I have been spending more time watching Classic Movie and TV shows, to help me relax and deal with my anxiety. As I watch some of these shows, I get curious about certain actors or the creation of the show. \nThis leads to me going down a rabbit hole, while looking up information.  I promise to share the Coolest or Freakiest of these facts. I also love music and Classic Cars, so expect some of that too :) Plus I may vlog from time to time, if I see something Retro, Rare or just plain Cool :)  Stay Safe and Stay Positive\n",
+  "entity": "channel",
+  "id": "UC-cZlJS_kyKxOJlHIBj1uuw",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UC-cZlJS_kyKxOJlHIBj1uuw/channel__UC-cZlJS_kyKxOJlHIBj1uuw.raw.json.gz",
+  "source_names": [
+    "Cool Classics"
+  ],
+  "tags": [
+    "Classic TV Shows",
+    "Cool Classics",
+    "Classic Movies",
+    "Hogan's Heroes",
+    "Donna Douglas",
+    "Beverly Hillbillies",
+    "Dawn Wells",
+    "Tina Louise",
+    "Wrangler Jane",
+    "Irene Ryan",
+    "The Munsters",
+    "Bewitched"
+  ],
+  "uploader_id": "@CoolClassics",
+  "url": "https://www.youtube.com/channel/UC-cZlJS_kyKxOJlHIBj1uuw",
+  "vendor": "youtube",
+  "vendor_id": "UC-cZlJS_kyKxOJlHIBj1uuw",
+  "view_count": null
+}

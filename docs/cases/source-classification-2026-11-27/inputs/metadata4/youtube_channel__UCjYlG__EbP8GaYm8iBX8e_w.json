@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:34:46+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCjYlG__EbP8GaYm8iBX8e_w"
+  },
+  "channel": "Scripture With Simon",
+  "channel_follower_count": 181,
+  "channel_id": "UCjYlG__EbP8GaYm8iBX8e_w",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCjYlG__EbP8GaYm8iBX8e_w",
+  "description": "Scripture with Simon explores the Bible through historical, cultural, literary, and theological analysis, bringing ancient texts into conversation with the questions, controversies, and beliefs shaping Christianity today.\n\nFrom biblical scholarship and ancient Near Eastern history to theology, prophecy, violence, morality, and the nature of God, this channel examines what Scripture actually says, and how its interpretation shapes our understanding of faith.\n\nWhether exploring controversial passages, challenging popular interpretations, or engaging contemporary Christian thinkers and biblical scholars, the goal is to move beyond simplistic answers and encourage thoughtful, informed, and intellectually honest engagement with Scripture.\n\nIf you're interested in biblical studies, theology, Christian apologetics, ancient history, or exploring difficult questions about the Bible, you're in the right place.\n\nRead the text. Understand its context. Question your assumptions.\n\n",
+  "entity": "channel",
+  "id": "UCjYlG__EbP8GaYm8iBX8e_w",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCjYlG__EbP8GaYm8iBX8e_w/channel__UCjYlG__EbP8GaYm8iBX8e_w.raw.json.gz",
+  "source_names": [
+    "Scripture With Simon"
+  ],
+  "tags": [],
+  "uploader_id": "@scripturewsimon",
+  "url": "https://www.youtube.com/channel/UCjYlG__EbP8GaYm8iBX8e_w",
+  "vendor": "youtube",
+  "vendor_id": "UCjYlG__EbP8GaYm8iBX8e_w",
+  "view_count": null
+}

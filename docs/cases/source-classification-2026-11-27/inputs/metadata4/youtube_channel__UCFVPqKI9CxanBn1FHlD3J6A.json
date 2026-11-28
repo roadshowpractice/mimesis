@@ -1,0 +1,53 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:27:18+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCFVPqKI9CxanBn1FHlD3J6A"
+  },
+  "channel": "Sam Shamoun Answers",
+  "channel_follower_count": 64700,
+  "channel_id": "UCFVPqKI9CxanBn1FHlD3J6A",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCFVPqKI9CxanBn1FHlD3J6A",
+  "description": "Welcome to Sam Shamoun Answers — an independent apologetics channel sharing curated excerpts from the teachings and responses of Sam Shamoun for educational, biblical, and historical discussion.\n\nWe engage topics such as Catholic and Protestant debates, Sacred Scripture and Church history, the Eucharist, salvation, and the Trinity, and responses to objections grounded in Scripture and apostolic tradition.\n\nOur mission is to help viewers grow in their understanding of the Word of God and the faith handed down by the Apostles. Whether you are exploring Christianity, wrestling with questions, or seeking solid answers, this channel offers clear, Scripture-based explanations rooted in historic Christianity.\n\nThis channel is independently operated and permitted to share these teachings. All original teachings remain the responsibility of their respective speakers.\n\n🙏 Support this work by becoming a channel member, using Super Thanks, and by liking, subscribing, and sharing our videos.\n",
+  "entity": "channel",
+  "id": "UCFVPqKI9CxanBn1FHlD3J6A",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCFVPqKI9CxanBn1FHlD3J6A/channel__UCFVPqKI9CxanBn1FHlD3J6A.raw.json.gz",
+  "source_names": [
+    "Sam Shamoun Answers"
+  ],
+  "tags": [
+    "Sam Shamoun Answers",
+    "Sam Shamoun debates",
+    "Sam Shamoun Explains",
+    "Sam Shamoun",
+    "Christ Over ALL",
+    "more sam shamoun"
+  ],
+  "uploader_id": "@SamShamounAnswers",
+  "url": "https://www.youtube.com/channel/UCFVPqKI9CxanBn1FHlD3J6A",
+  "vendor": "youtube",
+  "vendor_id": "UCFVPqKI9CxanBn1FHlD3J6A",
+  "view_count": null
+}

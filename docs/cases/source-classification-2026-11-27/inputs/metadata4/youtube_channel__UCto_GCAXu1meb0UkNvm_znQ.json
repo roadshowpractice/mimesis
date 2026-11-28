@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:36:50+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCto_GCAXu1meb0UkNvm_znQ"
+  },
+  "channel": "Rolf Jonsen",
+  "channel_follower_count": 10900,
+  "channel_id": "UCto_GCAXu1meb0UkNvm_znQ",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCto_GCAXu1meb0UkNvm_znQ",
+  "description": "Norwegian photographer and videographer based in Scotland. my two main photographic hobbies are aviation and maritime, which I would like to share on this channel.\n\nDo you like what you see? then you should subscribe to this channel.\n",
+  "entity": "channel",
+  "id": "UCto_GCAXu1meb0UkNvm_znQ",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCto_GCAXu1meb0UkNvm_znQ/channel__UCto_GCAXu1meb0UkNvm_znQ.raw.json.gz",
+  "source_names": [
+    "Rolf Jonsen"
+  ],
+  "tags": [],
+  "uploader_id": "@rjonsen",
+  "url": "https://www.youtube.com/channel/UCto_GCAXu1meb0UkNvm_znQ",
+  "vendor": "youtube",
+  "vendor_id": "UCto_GCAXu1meb0UkNvm_znQ",
+  "view_count": null
+}

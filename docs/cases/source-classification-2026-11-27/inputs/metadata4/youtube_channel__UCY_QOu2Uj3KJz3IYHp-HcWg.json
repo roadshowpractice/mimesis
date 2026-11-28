@@ -1,0 +1,56 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:32:02+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCY_QOu2Uj3KJz3IYHp-HcWg"
+  },
+  "channel": "Deep Frontier",
+  "channel_follower_count": 553,
+  "channel_id": "UCY_QOu2Uj3KJz3IYHp-HcWg",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCY_QOu2Uj3KJz3IYHp-HcWg",
+  "description": "Real footage from the deepest, strangest corners of our planet and beyond.\n\nDeep Frontier turns raw expedition footage from NASA, NOAA, ESO and other public science archives into short documentaries: shipwrecks that aren't shipwrecks, golden orbs on the seafloor, lava, black holes and the animals nobody has named yet. Every film is researched from the original mission records and every source is credited.\n\nNew films every week, plus Shorts.\n\nFootage is public domain or openly licensed and credited in each video. Deep Frontier is an independent channel, not affiliated with or endorsed by NASA, NOAA, ESO or any agency.",
+  "entity": "channel",
+  "id": "UCY_QOu2Uj3KJz3IYHp-HcWg",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCY_QOu2Uj3KJz3IYHp-HcWg/channel__UCY_QOu2Uj3KJz3IYHp-HcWg.raw.json.gz",
+  "source_names": [
+    "Deep Frontier"
+  ],
+  "tags": [
+    "deep sea",
+    "ocean exploration",
+    "space",
+    "NOAA",
+    "NASA",
+    "science documentary",
+    "deep ocean",
+    "mysteries",
+    "marine biology"
+  ],
+  "uploader_id": "@DeepFrontierX",
+  "url": "https://www.youtube.com/channel/UCY_QOu2Uj3KJz3IYHp-HcWg",
+  "vendor": "youtube",
+  "vendor_id": "UCY_QOu2Uj3KJz3IYHp-HcWg",
+  "view_count": null
+}

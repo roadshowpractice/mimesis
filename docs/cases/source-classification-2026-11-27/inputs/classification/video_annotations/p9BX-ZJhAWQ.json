@@ -1,0 +1,40 @@
+{
+  "attached_at_utc": "2026-11-28T00:22:25+00:00",
+  "attached_by": "root",
+  "cards": [],
+  "channel_id": "UC4szl4Ra1ZD3m80wJP40UBA",
+  "note": "Representative watched video used to resolve the source; carries both antecedent observations (human+faithful; sourcing impeccable).",
+  "source": "Nick Zentner",
+  "source_priors": [
+    {
+      "basis": "John 2026-11-27: I believe Nick Zentner is a human and that this source is a faithful representation of him.",
+      "believer": "John",
+      "claim": "entity_representation",
+      "claim_value": "",
+      "confidence": "high",
+      "entity": "human",
+      "note": "part of the control set for comparisons",
+      "recorded_at": "2026-11-28T00:19:57+00:00",
+      "representation": "faithful",
+      "sha256": "c5a1ca1ec86af486764234b7a219194fb2c7c85594662ff786478c12263b1641"
+    },
+    {
+      "basis": "John 2026-11-27: his sourcing is impeccable.",
+      "believer": "John",
+      "claim": "sourcing_quality",
+      "claim_value": "impeccable",
+      "confidence": "high",
+      "entity": null,
+      "note": "Antecedent belief supporting use as a control/comparator; separate from the entity/representation prior.",
+      "recorded_at": "2026-11-28T00:20:44+00:00",
+      "representation": null,
+      "sha256": "c6501cb3a51c0fe89fe09becb48f0498747f4849074a50be9b1b4ee14ff0e1fc"
+    }
+  ],
+  "video_id": "p9BX-ZJhAWQ",
+  "video_metadata": {
+    "path": "/home/chromie/repos/yt-sources-metadata/data/export/dlwm/metadata4/youtube__p9BX-ZJhAWQ.json",
+    "sha256": "b76a182384130cc692e54c4f5c86f105771ac97d915e673083d4a1f984b2e7f9"
+  },
+  "video_url": "https://www.youtube.com/watch?v=p9BX-ZJhAWQ"
+}

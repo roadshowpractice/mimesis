@@ -1,0 +1,53 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T20:45:19+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCU55CUD_8BUlG0wpvYQJa9w"
+  },
+  "channel": "The Church of Korihor",
+  "channel_follower_count": 4440,
+  "channel_id": "UCU55CUD_8BUlG0wpvYQJa9w",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCU55CUD_8BUlG0wpvYQJa9w",
+  "description": "Official Channel of The Church of Korihor.",
+  "entity": "channel",
+  "id": "UCU55CUD_8BUlG0wpvYQJa9w",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCU55CUD_8BUlG0wpvYQJa9w/channel__UCU55CUD_8BUlG0wpvYQJa9w.raw.json.gz",
+  "source_names": [
+    "The Church of Korihor"
+  ],
+  "tags": [
+    "Exvangelical",
+    "Exmormon",
+    "funny",
+    "snarky",
+    "atheist",
+    "exmojoe"
+  ],
+  "uploader_id": "@hellfireagency",
+  "url": "https://www.youtube.com/channel/UCU55CUD_8BUlG0wpvYQJa9w",
+  "vendor": "youtube",
+  "vendor_id": "UCU55CUD_8BUlG0wpvYQJa9w",
+  "view_count": null
+}

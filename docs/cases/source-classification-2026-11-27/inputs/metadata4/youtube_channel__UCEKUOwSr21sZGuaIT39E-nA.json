@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:27:00+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCEKUOwSr21sZGuaIT39E-nA"
+  },
+  "channel": "Blerd Ronner",
+  "channel_follower_count": 185,
+  "channel_id": "UCEKUOwSr21sZGuaIT39E-nA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCEKUOwSr21sZGuaIT39E-nA",
+  "description": "The snarky, smart-aleck cinephile, satirist, and cynic critically commenting on culture and Christianity. Author of the satirical memoir \"Dungeons 'n' Durags\" and host/producer of the podcast of the same name. Ex-Christian turned agnostic atheist and kinda Buddhist. Opinions my own and (mostly) correct. \"But I'm tryin' Ringo. I'm tryin' real hard to be the shepherd.\"\n",
+  "entity": "channel",
+  "id": "UCEKUOwSr21sZGuaIT39E-nA",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCEKUOwSr21sZGuaIT39E-nA/channel__UCEKUOwSr21sZGuaIT39E-nA.raw.json.gz",
+  "source_names": [
+    "Blerd Ronner"
+  ],
+  "tags": [],
+  "uploader_id": "@blerdronner",
+  "url": "https://www.youtube.com/channel/UCEKUOwSr21sZGuaIT39E-nA",
+  "vendor": "youtube",
+  "vendor_id": "UCEKUOwSr21sZGuaIT39E-nA",
+  "view_count": null
+}

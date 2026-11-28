@@ -1,0 +1,59 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:28:31+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCK2NxJ-aNtyZRZgHLKyDRsw"
+  },
+  "channel": "Benjamin Park, Historian",
+  "channel_follower_count": 20100,
+  "channel_id": "UCK2NxJ-aNtyZRZgHLKyDRsw",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCK2NxJ-aNtyZRZgHLKyDRsw",
+  "description": "Welcome to the channel! I’m Dr. Benjamin Park—historian, author, and unapologetic history geek. Also the current President of the Mormon History Association and yes, I have a seer stone 🔮\n\nIf you're tired of hearing that everything is unprecedented or nothing like this has ever happened before in our historical timeline, you're in the right place. This channel dives into the complex (and fascinating) intersections of American religion, politics, and culture. I bring history out of the ivory tower, making it relevant, accessible, and even a little fun. Expect weekly deep dives, quick takes on current events, book recommendations, and sharp insights from the past to help us understand our present. From Mormon history to the abolitionist movement and beyond, let’s unpack how we got here and where we might be going. Subscribe and geek out with me on the power of the past.\n\nViews expressed on this page reflect those of the presenter and not necessarily his employer.\n",
+  "entity": "channel",
+  "id": "UCK2NxJ-aNtyZRZgHLKyDRsw",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCK2NxJ-aNtyZRZgHLKyDRsw/channel__UCK2NxJ-aNtyZRZgHLKyDRsw.raw.json.gz",
+  "source_names": [
+    "Benjamin Park, Historian"
+  ],
+  "tags": [
+    "Benjamin Park",
+    "American History",
+    "Religious History",
+    "Mormon History",
+    "Mormonism",
+    "Mormon Church History",
+    "History Explained",
+    "US Politics",
+    "LDS History",
+    "American Religion",
+    "American Zion",
+    "Kingdom of Nauvoo"
+  ],
+  "uploader_id": "@BenjaminParkHistorian",
+  "url": "https://www.youtube.com/channel/UCK2NxJ-aNtyZRZgHLKyDRsw",
+  "vendor": "youtube",
+  "vendor_id": "UCK2NxJ-aNtyZRZgHLKyDRsw",
+  "view_count": null
+}

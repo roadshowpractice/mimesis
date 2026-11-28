@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:31:37+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCX5L4Ds24oKGHxJtvY1IO2g"
+  },
+  "channel": "Mayday Blueprint",
+  "channel_follower_count": 202,
+  "channel_id": "UCX5L4Ds24oKGHxJtvY1IO2g",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCX5L4Ds24oKGHxJtvY1IO2g",
+  "description": "Mayday is the call you make when everything is going wrong. Mayday Blueprint is where those moments get broken down.\n\nThis channel covers the Russia–Ukraine war and the power struggle around it: the strikes, the missiles, the leaks, the deals, and the countries quietly choosing sides. Every video takes one headline and lays out the full picture. What happened, why it matters, and what it means next for Putin, Ukraine, NATO and Europe.\n\nClear maps, real numbers, and straight analysis you can follow from start to finish. When a major disaster makes headlines, we break that down too.\n\nIf you want to understand the war beyond the headlines, subscribe and turn on notifications.\n",
+  "entity": "channel",
+  "id": "UCX5L4Ds24oKGHxJtvY1IO2g",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCX5L4Ds24oKGHxJtvY1IO2g/channel__UCX5L4Ds24oKGHxJtvY1IO2g.raw.json.gz",
+  "source_names": [
+    "Mayday Blueprint"
+  ],
+  "tags": [],
+  "uploader_id": "@maydayblueprint",
+  "url": "https://www.youtube.com/channel/UCX5L4Ds24oKGHxJtvY1IO2g",
+  "vendor": "youtube",
+  "vendor_id": "UCX5L4Ds24oKGHxJtvY1IO2g",
+  "view_count": null
+}

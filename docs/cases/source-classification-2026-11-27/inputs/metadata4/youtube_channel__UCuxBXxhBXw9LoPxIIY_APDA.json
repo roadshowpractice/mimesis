@@ -1,0 +1,54 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:37:03+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCuxBXxhBXw9LoPxIIY_APDA"
+  },
+  "channel": "OctoLab",
+  "channel_follower_count": 88700,
+  "channel_id": "UCuxBXxhBXw9LoPxIIY_APDA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCuxBXxhBXw9LoPxIIY_APDA",
+  "description": "OctoLab - Science Beneath Every Tentacle, OctoLab is a documentary channel driven by scientific curiosity and a deep fascination with the natural world.\n\nAt OctoLab, we explore science, animals, and the hidden intelligence of nature — from extraordinary animal behavior to the biological systems that shape life on Earth. Complex scientific ideas are presented through clear, engaging storytelling designed to inform, inspire, and spark curiosity.\n\nGuided by Dr. Octopus, OctoLab invites you to look beyond appearances and understand how the natural world truly functions.\n\nDisclaimer:\nThis channel is intended for educational, informational, and documentary purposes only. Content is based on scientific research and reputable sources; however, some explanations may be simplified for clarity. Visual reconstructions and animations are used to support understanding and should not be interpreted as exact representations of real-world events.\n",
+  "entity": "channel",
+  "id": "UCuxBXxhBXw9LoPxIIY_APDA",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCuxBXxhBXw9LoPxIIY_APDA/channel__UCuxBXxhBXw9LoPxIIY_APDA.raw.json.gz",
+  "source_names": [
+    "OctoLab"
+  ],
+  "tags": [
+    "documentary",
+    "science",
+    "deep ocean",
+    "deep sea documentary",
+    "deep sea creature",
+    "animals documentary",
+    "octolab"
+  ],
+  "uploader_id": "@OctoLabYT",
+  "url": "https://www.youtube.com/channel/UCuxBXxhBXw9LoPxIIY_APDA",
+  "vendor": "youtube",
+  "vendor_id": "UCuxBXxhBXw9LoPxIIY_APDA",
+  "view_count": null
+}

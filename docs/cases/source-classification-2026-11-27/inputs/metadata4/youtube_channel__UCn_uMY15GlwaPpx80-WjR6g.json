@@ -1,0 +1,54 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:35:30+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCn_uMY15GlwaPpx80-WjR6g"
+  },
+  "channel": "Occupy Democrats",
+  "channel_follower_count": 1940000,
+  "channel_id": "UCn_uMY15GlwaPpx80-WjR6g",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCn_uMY15GlwaPpx80-WjR6g",
+  "description": "Occupy Democrats is the largest and most influential social media organization(16 million+ members) advocating in support of the Democratic Party. The New York Times determined that we “beat Donald Trump” on Facebook before he got banned — and were instrumental in making sure that he lost in 2020. \n\nSubscribe to our channel to get the latest breaking political news, videos, memes, and more! ",
+  "entity": "channel",
+  "id": "UCn_uMY15GlwaPpx80-WjR6g",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCn_uMY15GlwaPpx80-WjR6g/channel__UCn_uMY15GlwaPpx80-WjR6g.raw.json.gz",
+  "source_names": [
+    "Occupy Democrats"
+  ],
+  "tags": [
+    "politics",
+    "Democrats",
+    "liberals",
+    "trump",
+    "republicans",
+    "congress",
+    "senate"
+  ],
+  "uploader_id": "@occupydemocratsyoutube",
+  "url": "https://www.youtube.com/channel/UCn_uMY15GlwaPpx80-WjR6g",
+  "vendor": "youtube",
+  "vendor_id": "UCn_uMY15GlwaPpx80-WjR6g",
+  "view_count": null
+}

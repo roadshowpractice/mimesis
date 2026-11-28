@@ -1,0 +1,60 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:23:47+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC1Zm16hQTOaT5xmgLnYMAsg"
+  },
+  "channel": "Lets Speak The Truth In Love-With David Alexander",
+  "channel_follower_count": 26100,
+  "channel_id": "UC1Zm16hQTOaT5xmgLnYMAsg",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UC1Zm16hQTOaT5xmgLnYMAsg",
+  "description": "I am David. Raised Catholic, after jumping into the hippy thing during my teenage years and trashing myself,  I became a devout Evangelical Christian at the age of 21, and was for many years. My Evangelical Christian experience was frustrating & often disheartening. I have now become a Latter Day Saint. My Evangelical friends have deluged me with anti-Mormon YouTube Videos, which I have watched. They think I should find them convincing but are shocked to find that I think much of what these videos say to be pretty shallow and simply untrue to a careful consideration of the Bible.  To me it seems the Bible clearly supports Latter Day Saints teaching! \n  \nTo contact me: davidmalvinalexander@gmail.com\n",
+  "entity": "channel",
+  "id": "UC1Zm16hQTOaT5xmgLnYMAsg",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UC1Zm16hQTOaT5xmgLnYMAsg/channel__UC1Zm16hQTOaT5xmgLnYMAsg.raw.json.gz",
+  "source_names": [
+    "Lets Speak The Truth In Love-With David Alexander"
+  ],
+  "tags": [
+    "Latter Day Saints",
+    "apologetics",
+    "Evangelicals",
+    "Baptists",
+    "Mormons",
+    "cults",
+    "Jesus",
+    "God",
+    "Heavenly Father",
+    "Catholics",
+    "Protestants",
+    "apostasy",
+    "Mormon stories"
+  ],
+  "uploader_id": "@LetsSpeakTheTruthInLove",
+  "url": "https://www.youtube.com/channel/UC1Zm16hQTOaT5xmgLnYMAsg",
+  "vendor": "youtube",
+  "vendor_id": "UC1Zm16hQTOaT5xmgLnYMAsg",
+  "view_count": null
+}

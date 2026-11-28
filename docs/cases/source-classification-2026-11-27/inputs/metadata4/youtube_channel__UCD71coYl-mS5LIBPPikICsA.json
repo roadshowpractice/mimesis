@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:26:41+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCD71coYl-mS5LIBPPikICsA"
+  },
+  "channel": "Mormonish Podcast",
+  "channel_follower_count": 15000,
+  "channel_id": "UCD71coYl-mS5LIBPPikICsA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCD71coYl-mS5LIBPPikICsA",
+  "description": "A podcast for post and nuanced Mormons seeking a joyful life as they navigate their faith journey outside of orthodox Mormonism. Our podcast features interviews with other post and nuanced Mormons, commentary on current events, scholarly reviews of important historical and doctrinal issues, and more. We appreciate our viewers and listeners so much and look forward to taking this journey with all of you.\n\n***How to DONATE to Mormonish Podcast:\n \nIf you would like to help financially support our podcast, you can DONATE to support Mormonish Podcast here: Mormonish Podcast is a 501(c) (3)\n \nhttps://donorbox.org/mormonish-podcast\n \n \n****WE HAVE MERCH! **** If you’d like to purchase Mormonish Merch, you can visit our Merch store here: https://www.etsy.com/shop/mormonishmerch\n \nWe appreciate our Mormonish viewers and listeners so much!\n \nDon't forget to LIKE and SUBSCRIBE to Mormonish Podcast!\n \nContact Mormonish Podcast: mormonishpodcast@gmail.com\n",
+  "entity": "channel",
+  "id": "UCD71coYl-mS5LIBPPikICsA",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCD71coYl-mS5LIBPPikICsA/channel__UCD71coYl-mS5LIBPPikICsA.raw.json.gz",
+  "source_names": [
+    "Mormonish Podcast"
+  ],
+  "tags": [],
+  "uploader_id": "@mormonishpodcast1036",
+  "url": "https://www.youtube.com/channel/UCD71coYl-mS5LIBPPikICsA",
+  "vendor": "youtube",
+  "vendor_id": "UCD71coYl-mS5LIBPPikICsA",
+  "view_count": null
+}

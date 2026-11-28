@@ -1,0 +1,331 @@
+source	rank	items	singleton	channel_id	set	entity	representation	hook_integrity	ethics	confidence	status
+Nick Zentner	1	38	False	UC4szl4Ra1ZD3m80wJP40UBA	control	human	faithful	unknown	unknown	high	confirmed
+The Imagination Podcast	2	17	False	UCUI2O6cTTbstaVMUCtvGkxA	treatment	ai_synthetic	unknown	unknown	unknown	high	confirmed
+Zion Media	3	14	False	UC9tj6EzVctD9DzI_sA4Uxkg	treatment	ai_synthetic	unknown	unknown	unknown	high	confirmed
+Gospel Tangents	4	13	False	UC4clkuJcpGygxprWuwa5SVA	treatment	ai_synthetic	unknown	unknown	unknown	high	confirmed
+The Church of Korihor	5	2	False	UCU55CUD_8BUlG0wpvYQJa9w	unassigned	human	unknown	unknown	unknown	low	confirmed
+MS NOW	6	8	False	UCaXkIU1QidjPwiAYu6GcHjg	unassigned	organization	faithful	unknown	unknown	high	confirmed
+Combat Veteran News	7	7	False	UCMYdyjyHjKMzltuatKxkudw	control	human	faithful	unknown	unknown	medium	confirmed
+Professor Gerdes Explains 🇺🇦	8	7	False	UCjf_Tw9PA9QIZ6R6aLukBaA	control	human	faithful	unknown	unknown	high	confirmed
+Geography By Geoff	9	6	False	UC7-Z34pbJ0ZAOJRmUCEz0Cg	control	human	faithful	unknown	unknown	high	confirmed
+Jack Cocchiarella	10	6	False	UC7ddSzBrkukSCJzMIXfGEdg	unassigned	human	faithful	gen_ai_disinfo	challenged	high	confirmed
+Paulogia	11	6	False	UCIS4cWaXgWpznjwovFYQBJQ	unassigned	human	faithful	unknown	unknown	high	proposed
+Central Washington University	12	5	False	UCCreGha0P8WvoMSJ2i09qHQ	unassigned	organization	faithful	unknown	unknown	high	proposed
+CNN-News18	13	5	False	UCef1-8eOpJgud7szVPlZQAQ	unassigned	organization	faithful	unknown	unknown	high	proposed
+Generally Unquotable	14	5	False	UC85XrFXOO0zR6gpXG0XPL0w	unassigned	unknown	unknown	unknown	unknown	low	proposed
+GEO GIRL	15	5	False	UC5uH43CVzGWg9XGYGuLwI_w	unassigned	human	faithful	unknown	unknown	high	proposed
+Hook Global	16	5	False	UCyri-PL3l4Dn9IooWXQAqfA	unassigned	organization	unknown	unknown	unknown	low	proposed
+Scripture With Simon	17	5	False	UCjYlG__EbP8GaYm8iBX8e_w	treatment	ai_synthetic	impersonation	unknown	unknown	high	confirmed
+Shaun Attwood	18	5	False	UC0pdktx9M6EcOsRg5LdLlXg	treatment	ai_synthetic	impersonation	unknown	unknown	high	confirmed
+Bart D. Ehrman	19	4	False	UCm9O8xILJQAs9LxaM4HiMOQ	unassigned	human	faithful	unknown	unknown	high	proposed
+Denys Davydov	20	4	False	UCpr-NNORb2UQYDD3k-w-OFg	unassigned	human	faithful	unknown	unknown	high	proposed
+Myron Cook Geology	21	4	False	UC4gs8rXqG5G15QYhtNeM0EQ	unassigned	human	faithful	unknown	unknown	high	proposed
+MythVision Podcast	22	4	False	UCWVCimOe67LOfyi9PjUeGgA	unassigned	human	faithful	unknown	unknown	high	proposed
+Perl Gonzalez	23	4	False	UCAxM9mcT1A5kEMjF6Tf_spA	home_team	ai_synthetic	faithful	unknown	unknown	high	confirmed
+The Space Race	24	4	False	UCeMcDx6-rOq_RlKSPehk2tQ	unassigned	organization	unknown	unknown	unknown	medium	proposed
+Astrum Earth	25	3	False	UCWBtLCE-BnzZx3DneqDiXWQ	unassigned	organization	faithful	unknown	unknown	medium	proposed
+Ben Vereen - Topic	26	3	False	UCauf-5V8lnXMv4OR4A6VBXg	unassigned	organization	faithful	unknown	unknown	medium	proposed
+C. J. Cornthwaite	27	3	False	UCBEFxgMsltqWS9bF6OUT6dA	unassigned	human	faithful	unknown	unknown	high	proposed
+Dan McClellan	28	3	False	UCAAJCQ0FCqRmAEv95SyTfNg	unassigned	human	faithful	unknown	unknown	high	proposed
+Danny Tommo	29	1	True	UCe_NpqhP5Y2_25OoXcmNsGA	unassigned	unknown	unknown	unknown	unknown	high	confirmed
+Dr. Blythe's Lost Library	30	3	False	UCamanbyoscF7bKArqwtUpBw	unassigned	human	faithful	unknown	unknown	high	proposed
+History Valley	31	3	False	UC4yzcsaYuPJfPymf2arGCng	unassigned	human	faithful	unknown	unknown	medium	proposed
+John Daystrom	32	3	False	UChegwtpRbBGlABsojOQBgHA	home_team	human	faithful	unknown	unknown	high	proposed
+Luke Beasley	33	3	False	UCM05jgFNwoeXvWfO9GuExzA	unassigned	human	faithful	unknown	unknown	high	proposed
+MeidasTouch	34	3	False	UC9r9HYFxEQOBXSopFS61ZWg	unassigned	organization	faithful	unknown	unknown	high	proposed
+Pondering Politics	35	3	False	UCbU6Rve0XMNZ2a2yaYgjlTA	unassigned	human	faithful	unknown	unknown	high	proposed
+Preston Stewart	36	3	False	UC75suCpChvMVC_9ij7rUpxw	unassigned	human	faithful	unknown	unknown	high	proposed
+Raul Villacis	37	3	False	UCd8tdZQIpiEgloKUia10VHg	unassigned	human	faithful	unknown	unknown	high	proposed
+The Loren Piretra Show	38	3	False	UCLFgaQKVfxlyZlJIUo4s6JA	unassigned	human	faithful	unknown	unknown	high	proposed
+The Sun	39	3	False	UCIzXayRP7-P0ANpq-nD-h5g	unassigned	organization	faithful	unknown	unknown	high	proposed
+The Young Turks	40	3	False	UC1yBKRuGpC1tSM73A0ZjYjQ	unassigned	organization	faithful	unknown	unknown	high	proposed
+We Are The People Utah	41	3	False	UCkrMAkfUee0k2A1OMqANfeg	unassigned	human	faithful	unknown	unknown	medium	proposed
+12 News	43	2	False	UC4xYcejEglOusOraL07nzdg	unassigned	organization	faithful	unknown	unknown	high	proposed
+Adam Green Fan Page	44	2	False	UCcOmAY6q0yhEC-jfSpllx4w	unassigned	human	parody	unknown	unknown	high	proposed
+Ant Merrill	45	2	False	UCHyt2Wb32PecOC6b2Y5SjXQ	home_team	human	faithful	unknown	unknown	high	proposed
+Benjamin Park, Historian	46	2	False	UCK2NxJ-aNtyZRZgHLKyDRsw	unassigned	human	faithful	unknown	unknown	high	proposed
+Brian Tyler Cohen	47	2	False	UCQANb2YPwAtK-IQJrLaaUFw	unassigned	human	faithful	unknown	unknown	high	proposed
+Candace Owens	48	2	False	UCL0u5uz7KZ9q-pe-VC8TY-w	unassigned	human	faithful	unknown	unknown	high	proposed
+Casual Geopolitics	49	2	False	UCKeWn24CCvSRYXTnN3yYqpA	unassigned	organization	unknown	unknown	unknown	medium	proposed
+Connor Boyack	50	2	False	UCbwyMfNeCgJDaYLQkhRhLzg	unassigned	human	faithful	unknown	unknown	high	proposed
+Dave Aronberg / Florida LawMan	51	2	False	UCLgq7JPi2W8XhDSpZjHDPkg	unassigned	human	faithful	unknown	unknown	high	proposed
+Dwarkesh Clips	52	2	False	UCZa18YV7qayTh-MRIrBhDpA	unassigned	human	faithful	unknown	unknown	medium	proposed
+Dyer Apologetics	53	2	False	UCoyTyNnGcpN1nB8JqODauMw	unassigned	human	parody	unknown	unknown	high	proposed
+Fatally Curious	54	2	False	UCU3iXP0MOnytE7OOzOPdvtw	unassigned	human	faithful	unknown	unknown	medium	proposed
+Healing Rain	55	2	False	UCful2Lq84H6xM6LT0ZxpckA	unassigned	organization	unknown	unknown	unknown	medium	proposed
+Hidden Canada	56	2	False	UCEQOt4Ej2zlMpixkXkF8Uqw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+INSIDE RUSSIA	57	2	False	UC9HHZMXng9reLBQmNc1Y8iA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Keith Edwards	58	2	False	UCagO3YGMBqDjrWBhw7wKuGA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Late Night with Seth Meyers	59	2	False	UCVTyTA7-g9nopHeHbeuvpRA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Legal AF	60	2	False	UCJgZJZZbnLFPr5GJdCuIwpA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Main Effort HQ	61	2	False	UC8T83RXBVi4Sqe-bTyzqfHg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Neil Diamond	62	2	False	UCihbPSHOwrepGHQrRFsUj4A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Nephilim Death Squad	63	2	False	UCy2h4kXTL5STCsbUkp5wqxA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Official Tim Ballard	64	2	False	UCwHfSdvOVtH80genrFl9dvA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Paul Warburg	65	2	False	UC0TivKVOs7FmXn-y_VOdD2g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Raw News And Politics	66	2	False	UC_dYHajf7LqgxsK5XBYujOg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Ready to Harvest	67	2	False	UC4vV6hVO83FLDmNzBiEiuPw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Really American	68	2	False	UCpJ7ZS8hK-IOeciv952Xhug	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Spark	69	2	False	UCMV3aTOwUtG5vwfH9_rzb2w	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Square One Chess	70	2	False	UCpUUMhWg5GPD5ynP_vhnMJg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Tablet Zero	71	2	False	UCDe-RC8kqSQzg1LYL_W_hTA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Bulwark	72	2	False	UCG4Hp1KbGw4e02N7FpPXDgQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Counsel of Trent	74	2	False	UCvySGkfy1W8fda287KMj2CA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Domino Effect	75	2	False	UCM7EjjwsshQzCe0c_HsHmaQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The History Archive	76	2	False	UCvWNhAkuLd6L2F_xleAgigA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Raven's Eye	77	2	False	UCvbdscGfp1_KTWHu0tZhxRw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+UATV English	78	2	False	UCOmfcmDrWs7iJrXx7V5Cnwg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+WARD RADIO	79	2	False	UCnmsAFGrFuGe0obW6tkEY6w	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+2Loud	80	1	True	UCuf5aacUsG-7zCUfgrsitmA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+9NEWS	81	1	True	UC72nbKQLSDyiSARhg0Ywj4w	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+A History of Peoples	82	1	True	UCBHuxx_ja3oQPHcTXHRCwOw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Actualidad con Soledad	83	1	True	UCdVCJjRYDdBaWhaWBA45s3Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Al Jazeera English	84	1	True	UCNye-wNBqNL5ZzHSJj3l8Bg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Amanda Marcotte	85	1	True	UCzGPSd76_ba-ptbPFna46IA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Andy Miller	86	1	True	UCMljuMSaBk9Uhv0xP-go1pw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Artur Rehi	87	1	True	UC3boa9w_mMa41DJ70sOtRMQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Associated Press	88	1	True	UC52X5wxOL_s5yw0dQk7NtgA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Atlanta News First	89	1	True	UCWElIIlFx2JiyI9UVrbrEcw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Battle Tales	90	1	True	UCZz0hoRnxtTxPtaHQsa1mCQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+BBC Timestamp	91	1	True	UCZEPItn2Nb62Zso5eohHAAA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Beat-Club	92	1	True	UCYyFEZ-3Hy4pdLFctDtRu3w	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Best of Danny Jones	93	1	True	UCDDxLOfbgDJjip3yQFPx7Vg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+BEST of JDP	94	1	True	UCpGEZaLLLVFuhpXB2i-gYDA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+BeyondTheGreen	95	1	True	UCKjRbFbTtetc-bQ5sztC4aA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Blerd Ronner	96	1	True	UCEKUOwSr21sZGuaIT39E-nA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Bless God Studios	97	1	True	UCAir8kj7mB29apKZ53ryKKw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+BLUFOR	98	1	True	UCV1KCqUnD-sJQEjUq0zxbvQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Boxoffice Movie Scenes	99	1	True	UCfk4Df9QxO267wlFbStSyAw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Breaking Points	100	1	True	UCDRIjKy6eZOvKtOELtTdeUA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Brian J. Wright	101	1	True	UC_eq11uUbQvUb4Q3Pt_5Q8A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Brian Tyler Cohen News	102	1	True	UCpQ_q9AwSgzepjnVElVY0ag	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+C-SPAN	103	1	True	UCb--64Gl51jIEVE-GLDAVTg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Canadian History Ehx	104	1	True	UCTZHLcawlW7NTHm3ANNE0yg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Candace Clips	105	1	True	UC2CK9-skcZEucfJGz6n1gCQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Captain Steeeve	106	1	True	UCx8Thl4BbkOwslTGXzPJx0A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Capturing Catholicism	107	1	True	UCfT_PJPR2vuqqKcCgEf3scA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Casey Jones - Professional Engineer	108	1	True	UCJgU-4V308a_7XVApOuCamg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Catholic Christian	109	1	True	UCt_k-c5uTIiI6bDcD3HVZIA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+CB Media Travel	110	1	True	UClerGNAQs_kKyD12ZVkj-Xw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+CBN News	111	1	True	UCYI_ychRnL7sJrG6PUSBpQA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+CBS LA	112	1	True	UCkH1uDkyuO9sVjSqdqBygOg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+CBS New York	113	1	True	UCNZyLULUQBp5e9Q1cKtvk6Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+CFproductions	114	1	True	UCvIqVAaqpx1Q_e9DzIxgk1A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Chilling Scares	115	1	True	UCGAmpBtWveYp0-3v9npnhvQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Chris Cillizza	116	1	True	UCuLsa8LcaKXcg6OPVGDr6DA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Chubbyemu	117	1	True	UCKOvOaJv4GK-oDqx-sj7VVg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Church of the Eternal Logos	118	1	True	UCH8JwgaHCkhdfERVkGbLl2g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Church Under a Rock	119	1	True	UCTGYxFFuqOZ-mNOdxG3Zwzg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Clip Empire	120	1	True	UCtMEpYpBm3YVo5ijQzUZdLg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Clipping Candace	121	1	True	UCQ3DbVJfVU9irfdVFaZxEBw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Cool Classics	122	1	True	UC-cZlJS_kyKxOJlHIBj1uuw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Critical Latitude	124	1	True	UC-B_N99g4MMJbv4xQ4sJYxg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Cults to Consciousness	125	1	True	UCdruRz-kWtIBIzgURq05lzw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+David Pakman	127	1	True	UCvixJtaXuNdMPUGdOPcY8Ag	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Deep Frontier	128	1	True	UCY_QOu2Uj3KJz3IYHp-HcWg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Deep Purple Official	129	1	True	UC3SF_Sa_dVWQ09m88nvsXrg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Democracy Watch	130	1	True	UCw6MzR_Q-sIZ6XX5SHNc4Yw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Desert Rat Explorations	131	1	True	UCptwbdHwpl5cXlOTWlDA3lg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Dig.	132	1	True	UCIcW12i3fdyCN32NjD3dAuA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Donna Howell Show	133	1	True	UCsSbVNKImQ_uGMdqWgo97Rg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Dr Hugh Thomas	134	1	True	UCm6YNuApADIdEgmW6Vdaesg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Dr. Felicity Roelofse	135	1	True	UCWQv89Xtb_K2dOsWKmAnyJA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Dr. Footnote	136	1	True	UCcy6qRthb2X1XdM2T04HWrg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Earthlore	137	1	True	UCmJToL4hpzJ35vZxwQ29i2g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Econimated	138	1	True	UCJJMJYooe68GiEDQdYRmCgw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Elvis Presley	139	1	True	UCSEmH1YyFWltSBYkfLMtkcg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Everything Is Influence	140	1	True	UCWVJeJKLH0Rq_7xQWk7IUPw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Evolving Stars	141	1	True	UCYeR5ArZZ80OAKp1HR1HHHA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Exclave	142	1	True	UC0R_E0Eq7GM4ByMhFkFAv3g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Eyes In The Rockies	143	1	True	UCCspwg_1KWsDEW39mb6RiNQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Faith On Fire	144	1	True	UC3wsxSsl_nHWX-N5UV81C-Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Fame Scope Tv	145	1	True	UCMX6lDOLv1Mur3r4iOlKw1g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Flight Investigator	146	1	True	UCDQOwbP5rS3vRzOPmt0k35A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Flying for Money	147	1	True	UCKSeyRvWndecj7oGZ6jr6jA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Forbes Breaking News	148	1	True	UCg40OxZ1GYh3u3jBntB6DLg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+FOX 13 News Utah	149	1	True	UCxjC_VVez3w8Uyh7LWPnkXA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Fox News	150	1	True	UCXIJgqnII2ZOINSWNOGFThA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Freewheeling	151	1	True	UCwh5oR5hjX_RPdSAdUsIcNw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Fresh Tech	152	1	True	UCkuYl6b8QqBeQkd1MuiyKNw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Frontline	153	1	True	UCIru8BAyLNNFzh4Mi_T2Plw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+G.I. Joe 39	154	1	True	UCxwx8T-CB69k9Bnd4tp-SAA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Gabbi Choong	155	1	True	UCPydiBvgocB0I3rJGbEd8Aw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+GatheredIn One	156	1	True	UCvyfgh0oJRrbeH1WA-MQnVQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Geography King	157	1	True	UCZ6Qas2nqiX98L0NwqfVT7A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Geologically Speaking	158	1	True	UCsoWl3LpT8NJTjR7UAr3ImA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Glen Scrivener (Speak Life)	159	1	True	UCJjwJMzkkVyXg3BNGUMcT0g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+GoPro	160	1	True	UCqhnX4jA0A5paNd1v-zEysw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Gorilla Tech	161	1	True	UCEuZQGz45jObhKUkUqVFU7Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Gospel Truth Media	162	1	True	UCS3HmBML7xgMZVtPidxxjXA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Greg Terry Experience	163	1	True	UCtGgE-neHNaKghJs9uJKqzw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Grilled on the Hill	164	1	True	UCFZBSl3aHQG9LRhmtqvQ7IA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Guitars & Hearts	165	1	True	UCr_FJfuHPghgZufDh8rT6Cw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+H.G.Roberts	166	1	True	UCUFsFeDOCE7n68ZY-lsHguQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Heather Schott	167	1	True	UCqjftOPTbM_uHHEE-x23AnQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Henry Calvin - Topic	168	1	True	UCEXyNVRNDbkpeg_c_XqF_RA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+History Hustle	169	1	True	UCYLJ8hULBTjTTmJZGL-dq-A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Horror_Heather	170	1	True	UCX-rdqpv-Cy7JvGRPQRcRdg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Ian Walsh	171	1	True	UCvxhFJYjjPNDTDN21CB7XDg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Ice Age Floods Institute	172	1	True	UCc1x5AHuuyNYJVhG8tcd83g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Il Fatto Quotidiano	173	1	True	UCPfFXhCgc6cciu3aYm-9AdA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+InCinematic	174	1	True	UCS-YUUeB6VNnj2PGvVB0I5Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Intelligence Squared	175	1	True	UCaqcvH8EvUtePORpN03jLMg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Iron front Battles	176	1	True	UCU5BwGQzEyJHPurWQDN138Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Jake Broe	177	1	True	UCYHosdETLPp6dpJEsgIUTmw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Jason Jay Smart	178	1	True	UC1txJ3q_-g_vhOeIwYOKEeQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Jerome (SIIIG)	179	1	True	UCEHRG9MdViM85Fvrf232fqg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Jimmy Kimmel Live	180	1	True	UCa6vGFO9ty8v5KZJXQxdhaw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Joel Reads Bible	181	1	True	UCZOCqr_TwxlN7qdNw8OIhug	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+JonJorgenson	182	1	True	UC3sezeaHPsJW9-TRGnQXlRg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Josie Noelle	183	1	True	UCTTITCArO9W_mmcDloyDhag	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Judge Napolitano - Judging Freedom	184	1	True	UCDkEYb-TXJVWLvOokshtlsw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+JULIAN DOREY Clips	185	1	True	UChs-BsSX71a_leuqUk7vtDg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Kanal13	186	1	True	UC_TneqvSfh-KsIyZMlJjVsQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Katie Phang	187	1	True	UCZl9z2UMvN9mwpUoU9-E9bA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+KayPodgee	188	1	True	UC6K8RiSkgpIVnxowr9pZCUA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Kennedy Steve	189	1	True	UC9p-SJg_6D_qnU4A--C6y1Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+King Takes King	190	1	True	UC7IEptNlhZYS79J3-pgyaRA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Kipp Davis	191	1	True	UCBTO34CZcIYGK6Qm2vQ-SMA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Knitting Cult Lady	192	1	True	UCuFRBZ2w3QsYs7Km69keHsg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+KPassionate	193	1	True	UCUvSqEH92Fqn9uw1kmCfLGA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+KremlinFallout	194	1	True	UCiIC-ZiXhI2qCsJc1eq2shA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+KTVN 2 News Nevada	195	1	True	UCaLjq8bBXAA7lLlHaGHvI8w	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Kyiv Post	196	1	True	UClnEMtKghVQWqw1tOX2NeMQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+LAREX	197	1	True	UCMym3S6rcaY09VxCZQrG0Mg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+LateNight	198	1	True	UCtigaIj5c7OKX3TFb1_2S_w	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Latter-Day Chad	199	1	True	UCf6ahFhkcYIzpBIqBkGDjRw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Latter-day Live Wires	200	1	True	UCocFtIzP_6VWXgGWVRPzPeQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Let's Get Real with Stephen Jones	201	1	True	UC0zJ_9NzLAqlyf-QRim05DA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Let's Go Geo	202	1	True	UCpedoae6u4wrBe5HFiQBVWw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Let's Talk Elections	203	1	True	UCZ0H9_lidl67AqiC9-RxfvA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Let's Talk w/ Hayden Carroll	204	1	True	UCwJySRiyFIE2w99_bHvfmRA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Lets Speak The Truth In Love-With David Alexander	205	1	True	UC1Zm16hQTOaT5xmgLnYMAsg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Lex Clips	206	1	True	UCJIfeSCssxSC_Dhc5s7woww	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Liberty University	207	1	True	UCzibtqE6MFp4Z2gxi2_Acjw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Life, take two!	208	1	True	UCXxyynFIIszB0pSQfbAOkmA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Lisa Mott	209	1	True	UCktv0G-U1H2lcn9Jv5c4u5Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Live Life Official	210	1	True	UCHJ-EOiX42QKJ5Oa1iEsIrw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Looking 4	211	1	True	UCKipICKHTWUR9nmkGFUiFgg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Luisa - Scottish Geologist	212	1	True	UCNY4Lo4wPIJfaazYCV4gikA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Manicule	213	1	True	UCC4g8vS4FYCAELLK3AimTgQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Map & Sword	214	1	True	UCNfDUcTGB1WWQlBEkxkGiNQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Marczell Klein	215	1	True	UCvaZvwOlhDa-nbSNWDYE00A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Mayday Blueprint	216	1	True	UCX5L4Ds24oKGHxJtvY1IO2g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Michael Girdley	217	1	True	UC-mfn4ibOC5ewLcpmgl0C4g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Military Valen	218	1	True	UCwC68CcfhN5dT0JvZ-wRRCw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+More Alex O'Connor	219	1	True	UC-WIym34xBTuFVRyd-5zVQg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Mormon Stories Podcast	220	1	True	UCx6OgmoqJbOVRq-Lv1P7SzA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Mormonish Podcast	221	1	True	UCD71coYl-mS5LIBPPikICsA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+MormonNewsRoundup	222	1	True	UCSI97UEpfnr80eWZLOcGJlA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+mr. mixan	223	1	True	UCBja15aaWPvhCYnqUNCyMbg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Musixita	224	1	True	UC9NRYQAPrtqv5pMES2j5Awg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+nature video	225	1	True	UC7c8mE90qCtu11z47U0KErg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+New York Post	226	1	True	UCrvhNP_lWuPIP6QZzJmM-bw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+NEWS CENTER Maine	227	1	True	UCQAUoXXSGHSntpTPvWwvXbg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Next 9NEWS	228	1	True	UC00SLi9yOR6iJXX-_cU2APg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+NFL Darkkk	229	1	True	UCLoSaunKPqDOlwkYbLGlQMw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Occupy Democrats	230	1	True	UCn_uMY15GlwaPpx80-WjR6g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+OctoLab	231	1	True	UCuxBXxhBXw9LoPxIIY_APDA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+OPFOR	232	1	True	UCzcFAIHcJw2j-DbJBaUrX8Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Owen Jones	233	1	True	UCSYCo8uRGF39qDCxF870K5Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Owen Morgan (Telltale)	234	1	True	UCgIi12EA6BQ8HKL8QUccsOQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Owen's Fireside Chat	235	1	True	UCo6JSNp6SuUKf-yiaBQReNA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Pastor Michael Grant	236	1	True	UCxnrznAB-jK__A6vEM6MwzQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+PBS NewsHour	237	1	True	UC6ZFN9Tx6xh-skXCuRHCDpQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Pierre-Emmanuel Zufferey	238	1	True	UCMFhWy-351DyMu470LMT2KQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Pilot Debrief	239	1	True	UCBeZYVlqOeSSlrBSXl4aTig	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Power Faultlines	240	1	True	UCNHh9MwEQZPYBxO8uXqR1ww	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+PPR GLOBAL	241	1	True	UC10yfIUlMsr_m3YSHbDp9zQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Promise Backlund	242	1	True	UCyLypzvFzQz4MYDoWUbuJnA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Pure Sleeping Vibes	243	1	True	UCa6DBGeztqfXOwcpUnk0Ccg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Pyotr Kurzin | Geopolitics	244	1	True	UC7-TPqKMViddKZeo4K2P2jg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Randal Rauser - The Tentative Apologist	245	1	True	UC8NnvruxTXY75eZ3ub6UTTA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Reformed Pastor	246	1	True	UCBz9elzOxv0UBm-BvbklWcA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Restful	247	1	True	UCPDyymIxPoQzggi9FvtyOgQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+RevoReport	248	1	True	UC3v8PXZgmf2CUxxNjCIuLcQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+RewatchClub	249	1	True	UCV9Ul95JKwegl6MVjlRYC-Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Rise Pattern	250	1	True	UCOCNDXFq7PJRekIiApIH90g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Rolf Jonsen	251	1	True	UCto_GCAXu1meb0UkNvm_znQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Sam Shamoun Answers	252	1	True	UCFVPqKI9CxanBn1FHlD3J6A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Saturday Night Live	253	1	True	UCqFzWxSCi39LnW1JKFR3efg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Sceptra	254	1	True	UCmG3sKPmvJlPuKVNZNtPKvw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+SHARK BYTES	255	1	True	UC4O9LhULkvWqrek88tB52Yg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Shawn Willsey: Geology Explained	256	1	True	UCB1t-8MBhxyDVabeUcTj0Zw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Sips with Serra	257	1	True	UCMuj9XGr4GTFRmhaksoSFhA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Skepticus	258	1	True	UCQaz7qLD-NmPF0f5LCDBmkw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+SLICE Full Doc	259	1	True	UCGDXj3vSgJ8MCbzbb_C9thA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Slope Thesis	260	1	True	UCyZcFqjq5Yk0gqaDP4dA12w	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Snoozy Science	261	1	True	UCBiX-9z92SIkMerxZnqXHzQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Soft White Underbelly	262	1	True	UCCvcd0FYi58LwyTQP9LITpA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Soul Power	263	1	True	UC5dgtztGCMehkYCMFtvyr_g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Spencer Smith	264	1	True	UCGe_v1bnmWI0QBoK1ArnLmg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Stefan Burns	265	1	True	UCGutiiMqD6jEy6J9hNdNniA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Strata Unfolded	266	1	True	UCbr3-ZKGR_k0rL8vYXDfOOA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Subsurface	267	1	True	UCVVQlXckfEXyhSNvqjW74Tg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Suchomimus	268	1	True	UCXZs3e_VSlYgrUuTqm3GgVA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Suits Official	269	1	True	UCoSwRgn1R8fPBNI-c4yjWUw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Supremacy of Christ Studios	270	1	True	UCIx-9PlLWYgfYWJtodw8lWA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Surfing Lore	271	1	True	UCl0qNwwlc0h6SdsT3r-z_vA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Swegle Studios	272	1	True	UCZTme3vf6kXmXfSsIr06lvQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Tactical Genius	273	1	True	UCElMKzapdJqiKvRBO-Aterg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Testimony Mountain	274	1	True	UCcVOhypkk_tf9CFf9hXPI5A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The 5th Kind	275	1	True	UCBSURWtaqrVyYNxaw8E90sQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Archaeologist's Notebook	276	1	True	UCCJyzOQzeHJfZJMZ9-r_h3A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Capitol Brief	277	1	True	UCtOy8_ZWQx9_kP0UgEly_ag	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+THE CONFLICT ARCHIVES	278	1	True	UClJmReQoXPmSnmFckI5oJ5A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Damage Report	279	1	True	UCl9roQQwv4o4OuBj3FhQdDQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The David Reddish Show	280	1	True	UCQiAsSLSOXCRiIRMpkIRYdw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Electronic Intifada	281	1	True	UC9jY5IcAA99wX8MZQ9K9r-Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Friendly Evangelist	282	1	True	UCbUlMZKh3gVWPvQSrtBqorw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Helix Report	283	1	True	UCSIY635D06diBmhOWd-0c8A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Hydraulic Record	284	1	True	UCGZx4eW6KrESA0ggubrPB6A	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Logical Leftist	285	1	True	UCIAXaU6LIcZyoHYWqVLM4wg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Meridian Desk	286	1	True	UC4405NOEK8uO7H9XeqQ73ng	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Military Show	287	1	True	UCKfak8fBm_Lhy4eX9UKxEpA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Record Dork	288	1	True	UCcTWV6U7z7ZprWGmqNKBozQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Resistance Report	289	1	True	UCvJWRKaJfJie72wskYoLYkw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Russian Dude	290	1	True	UCGKWysw6DSANAVC-hHUaspg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Silent Ruins	291	1	True	UCbEyUOPiOvMn8IhSKOyxvwg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The State Archive	292	1	True	UCF1a91UyGafSZpU_bujAF3w	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Untold by Tony	293	1	True	UCWLQLj9TeClrbjMY0zXsHTA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The War Report	294	1	True	UC30rNlBDYmBszmMyTLmwuKA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+The Weekly Show with Jon Stewart	295	1	True	UCQlJ7XpBtiMLKNSd4RAJmRQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Their First America	296	1	True	UCPgYFYGZfYc4VewwbEqSwuw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+TheScottishAntiapologist	297	1	True	UCiI60w9q9A6-sNMU_NkM4kA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Thou Shalt Check	298	1	True	UCXtS48JsAyrHDeAFUM8n1lA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Thoughtful Faith	299	1	True	UC-3WFOCWkUFQcX_1W3NjqAQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Tim Ballard Official	300	1	True	UCs6DJ3QpZLlEMmrLGqZM5Pg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Tin Foil Hat Podcast Clips	301	1	True	UCsX_p1TXcnfMzV6uI-fNzPw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Tin Foil Hat Youtube	302	1	True	UCkGnMFMh5KXAEsgjV3pPhXw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Today I Learned Science	303	1	True	UCG9dpvZGXwH3juUUHykvR-Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Traffic Rights USA	304	1	True	UC9uRXMVtPLVVijfQBdqpOMg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Tree of Liberty Society	305	1	True	UCBTb2DThKMk5vaLUE5eyO7Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+TUNE - Musical Moments	306	1	True	UCcqcAJ62tsyye-HbXm5GDHA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+TVP WORLD	307	1	True	UCBjUPsHj7bXt24SUWNoZ0zA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Type Ashton	308	1	True	UCh39lN7FQ3vG3EtPyvBf91w	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+UB TV	309	1	True	UC7QLYJht9OUYIwZI_TTyjiA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+UKRAINE TODAY	310	1	True	UCjX58COleIWwvc0_e9r_oMA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Underworld	311	1	True	UCu6H0owNo5Cm_J2znpYBjGA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Unspoken	312	1	True	UCCdbj2CDNhjmkVou3SpsL4Q	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Untold Stories Network	313	1	True	UCxzbi8lX3gUYfs1tSAxF3fw	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Valhalla VFT	314	1	True	UCPibkYslKyJFp30ocgPryCA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+VEIN Material	315	1	True	UCxb7o05-NujrJlw-KqQ01MQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Veritas Belli	316	1	True	UCxeBm4TKsWBpFQMJvmL1pIg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Vibe with Mike ⚓️	317	1	True	UC5UwWocd9b4F-GdEyJ4SKxA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Visual America	318	1	True	UCVPdUYqmivfPK0MV1d_TkQg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+VRP Rocks	319	1	True	UCS-4G1mJnTSbeitBMJo8KiA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Wade on Boats	320	1	True	UCyvtTEPAZf_xDKoJcaj5JbA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+War Day Digest	321	1	True	UCXliLv86EK4B0fJoSlCURsg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Watcher Palmer	322	1	True	UCjpKHnpeLhkp9YpOJbXwg1g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+WatchlistTYT	323	1	True	UCdUdP5BeOsua_j3u-0ZbL5w	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Wes Huff	324	1	True	UCJX2EazMKUqBQV048px2aoA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+What Your Pastor Didn’t Tell You	325	1	True	UC3QhhIqU9I_cH9w-Ej9l31g	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+What's Going on With Shipping?	326	1	True	UCT_yBgKSiwb3WP4ACPnF5nA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+World Explained	327	1	True	UCl4bxY30_pQy_2x3NUubB3w	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+World History	328	1	True	UCKKy_pNKZBX4KcCct8505HA	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+WPLG Local 10	329	1	True	UCgVZ0mrM3liHNhRYC5Mchgg	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+WUSA9	330	1	True	UCcT6w3xUyVshyR2_2vrMp1w	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+WW2 Legends	331	1	True	UCF7n8tsPXUS1WdZFWy9H-CQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Zelph on the Shelf	332	1	True	UC3Y4j05DDAXv7vCedrOQ9FQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+Zion Blueprint	333	1	True	UCAat5wJX0no-kLootoGEWMQ	unassigned	unknown	unknown	unknown	unknown	low	confirmed
+玫瑰五月花瓣	334	1	True	UCCymS8jwpWLx58yWp4k1xxg	unassigned	unknown	unknown	unknown	unknown	low	confirmed

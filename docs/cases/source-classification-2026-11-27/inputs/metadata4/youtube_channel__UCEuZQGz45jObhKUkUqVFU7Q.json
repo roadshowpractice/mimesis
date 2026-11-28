@@ -1,0 +1,58 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:27:11+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCEuZQGz45jObhKUkUqVFU7Q"
+  },
+  "channel": "Gorilla Tech ",
+  "channel_follower_count": 300000,
+  "channel_id": "UCEuZQGz45jObhKUkUqVFU7Q",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCEuZQGz45jObhKUkUqVFU7Q",
+  "description": "Tecnología Militar\nGorilla Tech  es un proyecto informativo y de entretenimiento. Aquí encontrarás los mejores Tops, curiosidades y ultimas tecnologías y avances en el mundo militar.\n\nGracias a ti, por tu apoyo. ¡Te mandamos un fuerte abrazo!\n",
+  "entity": "channel",
+  "id": "UCEuZQGz45jObhKUkUqVFU7Q",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCEuZQGz45jObhKUkUqVFU7Q/channel__UCEuZQGz45jObhKUkUqVFU7Q.raw.json.gz",
+  "source_names": [
+    "Gorilla Tech"
+  ],
+  "tags": [
+    "tecnología",
+    "ingeniería",
+    "eficiencia",
+    "gorila tech",
+    "gorilla tech",
+    "tecnologia militar",
+    "armamento militar",
+    "ucrania",
+    "Ukraine",
+    "ukraine war",
+    "ukraine news"
+  ],
+  "uploader_id": "@gorillatechofficial",
+  "url": "https://www.youtube.com/channel/UCEuZQGz45jObhKUkUqVFU7Q",
+  "vendor": "youtube",
+  "vendor_id": "UCEuZQGz45jObhKUkUqVFU7Q",
+  "view_count": null
+}

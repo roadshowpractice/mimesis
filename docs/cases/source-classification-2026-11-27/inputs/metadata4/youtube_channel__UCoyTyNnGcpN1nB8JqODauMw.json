@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:35:45+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCoyTyNnGcpN1nB8JqODauMw"
+  },
+  "channel": "Dyer Apologetics",
+  "channel_follower_count": 1820,
+  "channel_id": "UCoyTyNnGcpN1nB8JqODauMw",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCoyTyNnGcpN1nB8JqODauMw",
+  "description": "We all know that Jay yaps a lot, so I've gone through his streams. I've pulled out the bits that answer questions that people might have and turned them into videos that are easy and understandable, and that actually answer the questions that people have about God, Christianity, and the Church.\n\nI've made them so they don't just chop him up randomly. There are pop-ups for big words, for definitions, and for references about things, so people that maybe don't have context can follow along.\n\nIn the description, I put the chapters, the summary, and sources for everything he references. Jay's cool with this. He gives full permission, and everything links back to his stream because that's what he allows.\n\nJay's post: https://x.com/JayDyer/status/2118161238756639027\nJay's channel: https://www.youtube.com/@JayDyer\n\n",
+  "entity": "channel",
+  "id": "UCoyTyNnGcpN1nB8JqODauMw",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCoyTyNnGcpN1nB8JqODauMw/channel__UCoyTyNnGcpN1nB8JqODauMw.raw.json.gz",
+  "source_names": [
+    "Dyer Apologetics"
+  ],
+  "tags": [],
+  "uploader_id": "@DyerApologetics",
+  "url": "https://www.youtube.com/channel/UCoyTyNnGcpN1nB8JqODauMw",
+  "vendor": "youtube",
+  "vendor_id": "UCoyTyNnGcpN1nB8JqODauMw",
+  "view_count": null
+}

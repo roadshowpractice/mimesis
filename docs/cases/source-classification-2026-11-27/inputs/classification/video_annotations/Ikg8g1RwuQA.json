@@ -1,0 +1,28 @@
+{
+  "attached_at_utc": "2026-11-28T00:48:23+00:00",
+  "attached_by": "root",
+  "cards": [],
+  "channel_id": "UC0pdktx9M6EcOsRg5LdLlXg",
+  "note": "John 2026-11-27: robot/counterfeit (row 3 of batch 4); hook integrity unknown.",
+  "source": "Shaun Attwood",
+  "source_priors": [
+    {
+      "basis": "John 2026-11-27: batch 4 row 3 is a robot and counterfeit; hook unknown.",
+      "believer": "John",
+      "claim": "entity_representation",
+      "claim_value": "",
+      "confidence": "high",
+      "entity": "ai_synthetic",
+      "note": "Counterfeit synthetic provider; treatment-set comparator.",
+      "recorded_at": "2026-11-28T00:48:23+00:00",
+      "representation": "impersonation",
+      "sha256": "729550919895d6bc4c60de8393d91d822a4c8497e652bc9c0d49e066bdaeb164"
+    }
+  ],
+  "video_id": "Ikg8g1RwuQA",
+  "video_metadata": {
+    "path": "/home/chromie/repos/yt-sources-metadata/data/export/dlwm/metadata4/youtube__Ikg8g1RwuQA.json",
+    "sha256": "f364078c14e5808e66af40708dc02e045bc45c5e71e76776ad216fecb2252134"
+  },
+  "video_url": "https://www.youtube.com/watch?v=Ikg8g1RwuQA"
+}

@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:26:26+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCCJyzOQzeHJfZJMZ9-r_h3A"
+  },
+  "channel": "The Archaeologist's Notebook",
+  "channel_follower_count": 41400,
+  "channel_id": "UCCJyzOQzeHJfZJMZ9-r_h3A",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCCJyzOQzeHJfZJMZ9-r_h3A",
+  "description": "Ever dreamed of unearthing an ancient artefact buried in the ground? Or looked at a skeleton and wondered, \"What’s your story?\" Well wonder no more. Welcome to The Archaeologist's Notebook! With videos twice a week, we bring the past back to life (metaphorically, of course).\n\nHosted by professional archaeologist Giselle Király, our channel digs deep into thousands of years of archaeology. You know there’s more to archaeology than Stonehenge, cave paintings, and the pyramids, but HOW much more? From the Romans, to the Vikings to the Ancient people who first roamed the earth, we uncover it all.\n\nIf it was found in the ground, we’ll be excited about it!\n\nSubscribe so you don’t miss out!\n",
+  "entity": "channel",
+  "id": "UCCJyzOQzeHJfZJMZ9-r_h3A",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCCJyzOQzeHJfZJMZ9-r_h3A/channel__UCCJyzOQzeHJfZJMZ9-r_h3A.raw.json.gz",
+  "source_names": [
+    "The Archaeologist's Notebook"
+  ],
+  "tags": [],
+  "uploader_id": "@ArchaeologistsNotebook",
+  "url": "https://www.youtube.com/channel/UCCJyzOQzeHJfZJMZ9-r_h3A",
+  "vendor": "youtube",
+  "vendor_id": "UCCJyzOQzeHJfZJMZ9-r_h3A",
+  "view_count": null
+}

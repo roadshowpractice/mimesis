@@ -1,0 +1,57 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:37:56+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCxjC_VVez3w8Uyh7LWPnkXA"
+  },
+  "channel": "FOX 13 News Utah",
+  "channel_follower_count": 342000,
+  "channel_id": "UCxjC_VVez3w8Uyh7LWPnkXA",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCxjC_VVez3w8Uyh7LWPnkXA",
+  "description": "Covering Utah with a focus on the communities that make it unique. From snowpack and air quality to growth, outdoor recreation, public safety, and local culture, we bring you reporting designed to inform and connect. Subscribe for timely updates, expert coverage, and conversations that matter across the Wasatch Front.",
+  "entity": "channel",
+  "id": "UCxjC_VVez3w8Uyh7LWPnkXA",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCxjC_VVez3w8Uyh7LWPnkXA/channel__UCxjC_VVez3w8Uyh7LWPnkXA.raw.json.gz",
+  "source_names": [
+    "FOX 13 News Utah"
+  ],
+  "tags": [
+    "fox 13",
+    "fox13",
+    "utah",
+    "salt lake city",
+    "weather",
+    "news",
+    "ogden",
+    "provo",
+    "st. george",
+    "cedar city"
+  ],
+  "uploader_id": "@Fox13now",
+  "url": "https://www.youtube.com/channel/UCxjC_VVez3w8Uyh7LWPnkXA",
+  "vendor": "youtube",
+  "vendor_id": "UCxjC_VVez3w8Uyh7LWPnkXA",
+  "view_count": null
+}

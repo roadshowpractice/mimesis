@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T20:45:22+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCUI2O6cTTbstaVMUCtvGkxA"
+  },
+  "channel": "The Imagination Podcast",
+  "channel_follower_count": 34200,
+  "channel_id": "UCUI2O6cTTbstaVMUCtvGkxA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCUI2O6cTTbstaVMUCtvGkxA",
+  "description": "A safe space for RAMCOA (Ritual Abuse, Mind Control, and Organized Abuse) survivors, whistleblowers, advocates, educators and researchers of all walks of life can share their testimonies, experiences, research, ideas, disclosures and HOPE with the world. The most censored information in the world brought to you by the most censored voices in all of history where we expose the worst crimes against humanity in all of human history. A podcast unlike any other with the most long-form interview testimonies of survivors in the world. \n\nA place where we can come together and \"Imagine a Better World\" - a world without child trafficking, human experimentation, governmental mind control and a world where we, instead, expose wrongdoing and heal as a culture. \n\nWelcome to 'The Imagination'...\n",
+  "entity": "channel",
+  "id": "UCUI2O6cTTbstaVMUCtvGkxA",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCUI2O6cTTbstaVMUCtvGkxA/channel__UCUI2O6cTTbstaVMUCtvGkxA.raw.json.gz",
+  "source_names": [
+    "The Imagination Podcast"
+  ],
+  "tags": [],
+  "uploader_id": "@imaginationpodcastofficial",
+  "url": "https://www.youtube.com/channel/UCUI2O6cTTbstaVMUCtvGkxA",
+  "vendor": "youtube",
+  "vendor_id": "UCUI2O6cTTbstaVMUCtvGkxA",
+  "view_count": null
+}

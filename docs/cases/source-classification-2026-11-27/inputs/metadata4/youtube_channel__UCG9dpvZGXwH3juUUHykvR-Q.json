@@ -1,0 +1,57 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:27:28+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCG9dpvZGXwH3juUUHykvR-Q"
+  },
+  "channel": "Today I Learned Science",
+  "channel_follower_count": 1050000,
+  "channel_id": "UCG9dpvZGXwH3juUUHykvR-Q",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCG9dpvZGXwH3juUUHykvR-Q",
+  "description": "Today I Learned Science is a digital show that does deep dive science and history episodes from an investigative storytelling lens. At its core: science worth sharing.\n\nAbout:\nDr. Harini Bhat is a pharmacist turned science storyteller. She explores the answers to questions you didn’t even know you had through compelling stories you'll actually remember and want to share. Whether she's uncovering ancient Egyptian secrets or explaining why vampire legends might have scientific roots, every episode maps the invisible string that connects us all through science and history. You’ll find no jargon or boring lectures here, just captivating expeditions into the countless discoveries, inventions, and mysteries that make you want to go down the proverbial rabbit hole. Dr. Bhat is also the host of Hidden History, a weekly podcast that does deep dives into the most famous mysteries in history.\n\nSubscribe to Today I Learned Science (@tilscience) on YouTube, TikTok, Instagram and Substack. I\n",
+  "entity": "channel",
+  "id": "UCG9dpvZGXwH3juUUHykvR-Q",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCG9dpvZGXwH3juUUHykvR-Q/channel__UCG9dpvZGXwH3juUUHykvR-Q.raw.json.gz",
+  "source_names": [
+    "Today I Learned Science"
+  ],
+  "tags": [
+    "Science",
+    "Documentary",
+    "News",
+    "Technology",
+    "History",
+    "TILSCIENCE",
+    "tilscience",
+    "Today I Learned Science",
+    "Today I Learned",
+    "unsolved mysteries"
+  ],
+  "uploader_id": "@tilscience",
+  "url": "https://www.youtube.com/channel/UCG9dpvZGXwH3juUUHykvR-Q",
+  "vendor": "youtube",
+  "vendor_id": "UCG9dpvZGXwH3juUUHykvR-Q",
+  "view_count": null
+}

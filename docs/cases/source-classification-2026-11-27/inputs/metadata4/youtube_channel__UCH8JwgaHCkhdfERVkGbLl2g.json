@@ -1,0 +1,52 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:27:49+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCH8JwgaHCkhdfERVkGbLl2g"
+  },
+  "channel": "Church of the Eternal Logos",
+  "channel_follower_count": 58700,
+  "channel_id": "UCH8JwgaHCkhdfERVkGbLl2g",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCH8JwgaHCkhdfERVkGbLl2g",
+  "description": "Welcome to Church of the Eternal Logos, the long-form educational channel of Dr. David Patrick Harry, PhD in Religious Studies. This channel explores the intersection of Orthodox Christian theology, Intellectual History, and Comparative World Religions, while offering thoughtful cultural commentary and philosophical analysis for today’s world.\n\nHere, you’ll find in-depth lectures, discussions, and analyses designed to challenge your thinking, expand your understanding, and deepen your appreciation of theology, history, and culture. Whether you’re a scholar, student, or curious seeker, Church of the Eternal Logos provides rigorous yet accessible content to illuminate the timeless truths shaping humanity.\n\nSubscribe to join a community of thoughtful learners engaging with the ideas, stories, and spiritual insights that define our civilization. New videos posted regularly.\n\n\n\n",
+  "entity": "channel",
+  "id": "UCH8JwgaHCkhdfERVkGbLl2g",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCH8JwgaHCkhdfERVkGbLl2g/channel__UCH8JwgaHCkhdfERVkGbLl2g.raw.json.gz",
+  "source_names": [
+    "Church of the Eternal Logos"
+  ],
+  "tags": [
+    "Logos",
+    "David Patrick Harry",
+    "COTEL",
+    "Orthodox Christianity",
+    "Orthodoxy"
+  ],
+  "uploader_id": "@ChurchoftheEternalLogos",
+  "url": "https://www.youtube.com/channel/UCH8JwgaHCkhdfERVkGbLl2g",
+  "vendor": "youtube",
+  "vendor_id": "UCH8JwgaHCkhdfERVkGbLl2g",
+  "view_count": null
+}

@@ -1,0 +1,58 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:32:49+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCaLjq8bBXAA7lLlHaGHvI8w"
+  },
+  "channel": "KTVN 2 News Nevada",
+  "channel_follower_count": 51400,
+  "channel_id": "UCaLjq8bBXAA7lLlHaGHvI8w",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCaLjq8bBXAA7lLlHaGHvI8w",
+  "description": "2 News Nevada is part of KTVN-Reno, and is the the local CBS Affiliate based in Reno, Nevada.\n\nThe local news leader in Nevada. We are constantly updated source of information on-air and online. \n\nWe strive to keep our community members safe in all aspects of their lives. \nWe tell all sides of the story – straight, without spin or bias. \nWe dig deeper to provide more context and details in the local news. \nSo you learn not only what happens, but why. \nWATCH LIVE @ 4:30 a.m. – 7 a.m., 4 p.m. – 6:00 p.m., 6:30 p.m., 7:00 p.m. & 11:00 p.m.\n\nIf you have a story to share contact the newsroom at 775-858-2222 or email producers@ktvn.com\n",
+  "entity": "channel",
+  "id": "UCaLjq8bBXAA7lLlHaGHvI8w",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCaLjq8bBXAA7lLlHaGHvI8w/channel__UCaLjq8bBXAA7lLlHaGHvI8w.raw.json.gz",
+  "source_names": [
+    "KTVN 2 News Nevada"
+  ],
+  "tags": [
+    "KTVN",
+    "Channel",
+    "News",
+    "Reno",
+    "2",
+    "news",
+    "local",
+    "northern nevada",
+    "nevada",
+    "sierra",
+    "channel 2"
+  ],
+  "uploader_id": "@KTVN2NewsNevada",
+  "url": "https://www.youtube.com/channel/UCaLjq8bBXAA7lLlHaGHvI8w",
+  "vendor": "youtube",
+  "vendor_id": "UCaLjq8bBXAA7lLlHaGHvI8w",
+  "view_count": null
+}

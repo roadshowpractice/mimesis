@@ -1,0 +1,36 @@
+{
+  "derived_at_utc": "2026-11-28T01:00:50+00:00",
+  "sources": 330,
+  "priors": 11,
+  "assignments": 330,
+  "attachments": 7,
+  "video_annotations": 7,
+  "unassigned": 318,
+  "by_set": {
+    "control": 4,
+    "treatment": 5,
+    "unassigned": 318,
+    "home_team": 3
+  },
+  "by_entity": {
+    "human": 33,
+    "ai_synthetic": 6,
+    "organization": 13,
+    "unknown": 278
+  },
+  "by_representation": {
+    "faithful": 40,
+    "unknown": 286,
+    "impersonation": 2,
+    "parody": 2
+  },
+  "by_hook_integrity": {
+    "unknown": 329,
+    "gen_ai_disinfo": 1
+  },
+  "by_ethics": {
+    "unknown": 329,
+    "challenged": 1
+  },
+  "singletons": 254
+}

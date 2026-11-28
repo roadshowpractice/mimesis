@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:32:05+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCYeR5ArZZ80OAKp1HR1HHHA"
+  },
+  "channel": "Evolving Stars",
+  "channel_follower_count": 40900,
+  "channel_id": "UCYeR5ArZZ80OAKp1HR1HHHA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCYeR5ArZZ80OAKp1HR1HHHA",
+  "description": "Dive into the captivating journeys of your favorite celebrities! From red carpet glow-ups to iconic movie roles, we take you through a visual timeline of stars' careers, transformations, and milestones.\n\n📸 Watch stunning slideshows featuring:\n\nThen vs. Now celebrity comparisons\n\nBehind-the-scenes movie looks\n\nCareer highlights & evolution\n\nFamous roles that defined stars\n\nRare and vintage photos\n\nWhether you're a pop culture lover, movie buff, or just curious about how fame evolves, this is your front-row seat to stardom over time.\n\n✨ Subscribe and relive the rise of the world’s biggest stars — frame by frame\n",
+  "entity": "channel",
+  "id": "UCYeR5ArZZ80OAKp1HR1HHHA",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCYeR5ArZZ80OAKp1HR1HHHA/channel__UCYeR5ArZZ80OAKp1HR1HHHA.raw.json.gz",
+  "source_names": [
+    "Evolving Stars"
+  ],
+  "tags": [],
+  "uploader_id": "@EvolvingStars101",
+  "url": "https://www.youtube.com/channel/UCYeR5ArZZ80OAKp1HR1HHHA",
+  "vendor": "youtube",
+  "vendor_id": "UCYeR5ArZZ80OAKp1HR1HHHA",
+  "view_count": null
+}

@@ -1,0 +1,52 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:33:41+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCd8tdZQIpiEgloKUia10VHg"
+  },
+  "channel": "Raul Villacis",
+  "channel_follower_count": 7540,
+  "channel_id": "UCd8tdZQIpiEgloKUia10VHg",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCd8tdZQIpiEgloKUia10VHg",
+  "description": "Raul Villacis is an entrepreneur, investor, author and speaker. He’s the CEO of Next Level Experience an Entrepreneurs Mastermind Coaching and Mindset Program. (Personal Development and Mindset Coaching and consulting) Over the years Raul worked with some of the biggest names in personal development coaching, marketing, and real estate.\n\nRaul Villacis has started a global wave of male re-empowerment. As an entrepreneur and a man who believes in the power of family, Raul knows the difficulties men face as they try to find balance in being business leaders, family men and role models. He knows what it’s like to pursue balance while trying to find strategies to boost life to the next level. His determination and drive are fueled by an overwhelming desire to bring about tangible change.\n",
+  "entity": "channel",
+  "id": "UCd8tdZQIpiEgloKUia10VHg",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCd8tdZQIpiEgloKUia10VHg/channel__UCd8tdZQIpiEgloKUia10VHg.raw.json.gz",
+  "source_names": [
+    "Raul Villacis"
+  ],
+  "tags": [
+    "Motivation",
+    "nextlevel",
+    "Raul Villacis",
+    "Emotional Intelligence",
+    "Emotional Intelligence Podcast"
+  ],
+  "uploader_id": "@RaulTheEDGE",
+  "url": "https://www.youtube.com/channel/UCd8tdZQIpiEgloKUia10VHg",
+  "vendor": "youtube",
+  "vendor_id": "UCd8tdZQIpiEgloKUia10VHg",
+  "view_count": null
+}

@@ -1,0 +1,56 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:23:41+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC0zJ_9NzLAqlyf-QRim05DA"
+  },
+  "channel": "Let's Get Real with Stephen Jones",
+  "channel_follower_count": 68000,
+  "channel_id": "UC0zJ_9NzLAqlyf-QRim05DA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UC0zJ_9NzLAqlyf-QRim05DA",
+  "description": "Get help answering some of life's most challenging questions with Let’s Get Real with Stephen Jones. This @scripturecentralofficial original series offers practical insights and ways to navigate life's challenges and heaviest questions. ",
+  "entity": "channel",
+  "id": "UC0zJ_9NzLAqlyf-QRim05DA",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UC0zJ_9NzLAqlyf-QRim05DA/channel__UC0zJ_9NzLAqlyf-QRim05DA.raw.json.gz",
+  "source_names": [
+    "Let's Get Real with Stephen Jones"
+  ],
+  "tags": [
+    "stephen jones",
+    "steven jones",
+    "comedy",
+    "humor u",
+    "new spice",
+    "On",
+    "your",
+    "feet",
+    "BYU"
+  ],
+  "uploader_id": "@LetsGetRealSJ",
+  "url": "https://www.youtube.com/channel/UC0zJ_9NzLAqlyf-QRim05DA",
+  "vendor": "youtube",
+  "vendor_id": "UC0zJ_9NzLAqlyf-QRim05DA",
+  "view_count": null
+}

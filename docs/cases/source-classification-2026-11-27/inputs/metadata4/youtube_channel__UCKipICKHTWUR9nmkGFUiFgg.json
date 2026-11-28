@@ -1,0 +1,54 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:28:48+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCKipICKHTWUR9nmkGFUiFgg"
+  },
+  "channel": "Looking 4 ",
+  "channel_follower_count": 116000,
+  "channel_id": "UCKipICKHTWUR9nmkGFUiFgg",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCKipICKHTWUR9nmkGFUiFgg",
+  "description": "Welcome to Looking 4, the news channel for megaprojects! \nFollow me on 👉 Facebook : Looking 4\n\nFor business inquiries, please contact me on 👉 channel.looking.4@gmail.com\n\n\n",
+  "entity": "channel",
+  "id": "UCKipICKHTWUR9nmkGFUiFgg",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCKipICKHTWUR9nmkGFUiFgg/channel__UCKipICKHTWUR9nmkGFUiFgg.raw.json.gz",
+  "source_names": [
+    "Looking 4"
+  ],
+  "tags": [
+    "skyscraper",
+    "construction",
+    "building",
+    "megaprojects",
+    "city",
+    "megacity",
+    "architecture"
+  ],
+  "uploader_id": "@Looking4onYouTube",
+  "url": "https://www.youtube.com/channel/UCKipICKHTWUR9nmkGFUiFgg",
+  "vendor": "youtube",
+  "vendor_id": "UCKipICKHTWUR9nmkGFUiFgg",
+  "view_count": null
+}

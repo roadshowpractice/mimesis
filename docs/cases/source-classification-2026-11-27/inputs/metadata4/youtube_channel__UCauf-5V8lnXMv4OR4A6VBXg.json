@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:33:03+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCauf-5V8lnXMv4OR4A6VBXg"
+  },
+  "channel": "Ben Vereen - Topic",
+  "channel_follower_count": 607,
+  "channel_id": "UCauf-5V8lnXMv4OR4A6VBXg",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCauf-5V8lnXMv4OR4A6VBXg",
+  "description": "Benjamin Augustus Vereen is an American actor, dancer, and singer. He gained prominence for his performances in the original Broadway productions of the musicals Jesus Christ Superstar, for which he received a Tony Award nomination, and Pippin, for which he won the 1973 Tony Award for Best Actor in a Musical.",
+  "entity": "channel",
+  "id": "UCauf-5V8lnXMv4OR4A6VBXg",
+  "modified_date": null,
+  "playlist_count": 0,
+  "raw_metadata_path": "raw/channel__UCauf-5V8lnXMv4OR4A6VBXg/channel__UCauf-5V8lnXMv4OR4A6VBXg.raw.json.gz",
+  "source_names": [
+    "Ben Vereen - Topic"
+  ],
+  "tags": [],
+  "uploader_id": null,
+  "url": "https://www.youtube.com/channel/UCauf-5V8lnXMv4OR4A6VBXg",
+  "vendor": "youtube",
+  "vendor_id": "UCauf-5V8lnXMv4OR4A6VBXg",
+  "view_count": null
+}

@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:31:32+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCWVJeJKLH0Rq_7xQWk7IUPw"
+  },
+  "channel": "Everything Is Influence",
+  "channel_follower_count": 63100,
+  "channel_id": "UCWVJeJKLH0Rq_7xQWk7IUPw",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCWVJeJKLH0Rq_7xQWk7IUPw",
+  "description": "Master the hidden psychology of influence. Every week, we break down iconic scenes and characters from your favorite movies, TV shows, and real life to reveal the communication secrets that determine who wins, who loses, and why.\n\nWhether you want to understand respect, negotiate better, or just understand human behavior, you’ll learn the exact tactics that effect peoples influence. Subscribe to decode the world around you and level up your influence.\n\nTopics Covered: psychology of influence, communication skills, social dynamics, persuasion tactics, movie analysis, body language, self improvement.\n",
+  "entity": "channel",
+  "id": "UCWVJeJKLH0Rq_7xQWk7IUPw",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCWVJeJKLH0Rq_7xQWk7IUPw/channel__UCWVJeJKLH0Rq_7xQWk7IUPw.raw.json.gz",
+  "source_names": [
+    "Everything Is Influence"
+  ],
+  "tags": [],
+  "uploader_id": "@EverythingIsInfluence",
+  "url": "https://www.youtube.com/channel/UCWVJeJKLH0Rq_7xQWk7IUPw",
+  "vendor": "youtube",
+  "vendor_id": "UCWVJeJKLH0Rq_7xQWk7IUPw",
+  "view_count": null
+}

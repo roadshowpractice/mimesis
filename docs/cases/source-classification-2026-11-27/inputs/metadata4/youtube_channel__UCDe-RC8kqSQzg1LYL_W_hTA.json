@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:26:52+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCDe-RC8kqSQzg1LYL_W_hTA"
+  },
+  "channel": "Tablet Zero",
+  "channel_follower_count": 3180,
+  "channel_id": "UCDe-RC8kqSQzg1LYL_W_hTA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCDe-RC8kqSQzg1LYL_W_hTA",
+  "description": "I’m Chris, and Tablet Zero is my corner of YouTube for the oldest stories ever written down.\n\nSumer, Babylon, Akkad, Assyria: their tablets are still turning up in museum drawers, auction houses and excavation pits, and many have never been fully read. Each video takes one of them, whether it’s a flood story older than Noah, a list of kings who ruled for thousands of years, or a prayer about a temple cat. I look at what it actually says, what people claim it says, and what we still don’t know.\n\nThe videos are long and calm. Watch them closely, put them on while you work, or fall asleep to them. Plenty of you do.\n\nNew episodes every week. If there’s a tablet, a myth or a mystery you want covered, tell me in the comments. I read them all.\n",
+  "entity": "channel",
+  "id": "UCDe-RC8kqSQzg1LYL_W_hTA",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCDe-RC8kqSQzg1LYL_W_hTA/channel__UCDe-RC8kqSQzg1LYL_W_hTA.raw.json.gz",
+  "source_names": [
+    "Tablet Zero"
+  ],
+  "tags": [],
+  "uploader_id": "@TabletZero1",
+  "url": "https://www.youtube.com/channel/UCDe-RC8kqSQzg1LYL_W_hTA",
+  "vendor": "youtube",
+  "vendor_id": "UCDe-RC8kqSQzg1LYL_W_hTA",
+  "view_count": null
+}

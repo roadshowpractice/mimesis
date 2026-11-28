@@ -1,0 +1,58 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:30:42+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCTTITCArO9W_mmcDloyDhag"
+  },
+  "channel": "Josie Noelle",
+  "channel_follower_count": 18900,
+  "channel_id": "UCTTITCArO9W_mmcDloyDhag",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCTTITCArO9W_mmcDloyDhag",
+  "description": "TAX THE CHURCH.\n\n1st channel: https://www.youtube.com/@notthegoodgirl \n📩 Business Inquiries: josie@josienaikoi.com\n\n",
+  "entity": "channel",
+  "id": "UCTTITCArO9W_mmcDloyDhag",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCTTITCArO9W_mmcDloyDhag/channel__UCTTITCArO9W_mmcDloyDhag.raw.json.gz",
+  "source_names": [
+    "Josie Noelle"
+  ],
+  "tags": [
+    "finance",
+    "money",
+    "wealth",
+    "credit",
+    "investing",
+    "income",
+    "credit card",
+    "debt",
+    "saving",
+    "american",
+    "united states"
+  ],
+  "uploader_id": "@josienoelle-youtube",
+  "url": "https://www.youtube.com/channel/UCTTITCArO9W_mmcDloyDhag",
+  "vendor": "youtube",
+  "vendor_id": "UCTTITCArO9W_mmcDloyDhag",
+  "view_count": null
+}

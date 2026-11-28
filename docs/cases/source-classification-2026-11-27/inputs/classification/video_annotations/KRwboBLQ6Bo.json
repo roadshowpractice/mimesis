@@ -1,0 +1,28 @@
+{
+  "attached_at_utc": "2026-11-28T00:52:32+00:00",
+  "attached_by": "root",
+  "cards": [],
+  "channel_id": "UCe_NpqhP5Y2_25OoXcmNsGA",
+  "note": "John: Tommo is unknown (no entity/representation call).",
+  "source": "Danny Tommo",
+  "source_priors": [
+    {
+      "basis": "John 2026-11-27: Tommo is unknown.",
+      "believer": "John",
+      "claim": "entity_representation",
+      "claim_value": "",
+      "confidence": "high",
+      "entity": "unknown",
+      "note": "Operator/identity not established in the capture; no human or synthetic call.",
+      "recorded_at": "2026-11-28T00:52:32+00:00",
+      "representation": "unknown",
+      "sha256": "a9d12dd06f8960d2ac4535466e641f7911ea37370962e2526ea025079a6e4265"
+    }
+  ],
+  "video_id": "KRwboBLQ6Bo",
+  "video_metadata": {
+    "path": "/home/chromie/repos/yt-sources-metadata/data/export/dlwm/metadata4/youtube__KRwboBLQ6Bo.json",
+    "sha256": "a3271e3807944993ae53b126f748bcde8d0ac64ccb03abd7a10cceebf260abdd"
+  },
+  "video_url": "https://www.youtube.com/watch?v=KRwboBLQ6Bo"
+}

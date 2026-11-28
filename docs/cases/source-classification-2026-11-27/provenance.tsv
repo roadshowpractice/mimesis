@@ -1,0 +1,6 @@
+component	source_repo	source_commit	path	sha256_manifest	notes
+classification	source-classification	7a6fed6	inputs/classification	inputs/classification/SHA256SUMS	Append-only hash-chained ledger + derived tables (sources, priors, assignments, sets, singletons, video annotations, cards manifest).
+capture	yt-sources-metadata	de33c45	inputs/capture	inputs/capture/SHA256SUMS	Frozen 90-day watch-history capture (sources.tsv, history_raw.jsonl, report, FREEZE.json).
+metadata	yt-sources-metadata	de33c45	inputs/metadata4	inputs/metadata4/SHA256SUMS	dl_wm-shaped video+channel metadata for the 330 resolved sources (compact + raw), staged export.
+code	source-classification	7a6fed6	inputs/code	inputs/code/SHA256SUMS	classify.py, CODEBOOK, grab_card.py, CARD_CAPTURE.md (the tools that produced and can re-check the inputs).
+cards	source-classification	7a6fed6	inputs/classification/cards	inputs/classification/cards/SHA256SUMS	Captured card/thumbnail evidence (Jack Cocchiarella), image bytes named by sha256.

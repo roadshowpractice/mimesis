@@ -1,0 +1,60 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:26:23+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCC4g8vS4FYCAELLK3AimTgQ"
+  },
+  "channel": "Manicule",
+  "channel_follower_count": 11300,
+  "channel_id": "UCC4g8vS4FYCAELLK3AimTgQ",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCC4g8vS4FYCAELLK3AimTgQ",
+  "description": "Animated deep dives into the questions hiding in plain sight: the hidden logic behind flights, maps, borders and the ordinary things around you.\n\nManicule is the little pointing hand ☞ that old readers drew in the margins to say: look closer.\n\n☞ Maps & Numbers: the world, measured strangely\n☞ How It Works: the hidden mechanics of ordinary things\n☞ Weird History: true stories textbooks skipped\n\nEvery map, chart and animation is made from scratch for its story.\nEvery fact is checked against at least two reliable sources, listed in each video's description.\nSpot a mistake? Tell us in the comments and we will correct it.\n\nNew deep dives every week.\n",
+  "entity": "channel",
+  "id": "UCC4g8vS4FYCAELLK3AimTgQ",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCC4g8vS4FYCAELLK3AimTgQ/channel__UCC4g8vS4FYCAELLK3AimTgQ.raw.json.gz",
+  "source_names": [
+    "Manicule"
+  ],
+  "tags": [
+    "animated explainer",
+    "deep dive",
+    "aviation",
+    "flights",
+    "geography explained",
+    "maps",
+    "map facts",
+    "how it works",
+    "science explained",
+    "weird history",
+    "history facts",
+    "documentary",
+    "motion graphics"
+  ],
+  "uploader_id": "@maniculetv",
+  "url": "https://www.youtube.com/channel/UCC4g8vS4FYCAELLK3AimTgQ",
+  "vendor": "youtube",
+  "vendor_id": "UCC4g8vS4FYCAELLK3AimTgQ",
+  "view_count": null
+}

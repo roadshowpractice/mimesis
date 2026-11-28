@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:26:38+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCCymS8jwpWLx58yWp4k1xxg"
+  },
+  "channel": "玫瑰五月花瓣",
+  "channel_follower_count": 2300,
+  "channel_id": "UCCymS8jwpWLx58yWp4k1xxg",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCCymS8jwpWLx58yWp4k1xxg",
+  "description": "Your Highness there's a party at the door",
+  "entity": "channel",
+  "id": "UCCymS8jwpWLx58yWp4k1xxg",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCCymS8jwpWLx58yWp4k1xxg/channel__UCCymS8jwpWLx58yWp4k1xxg.raw.json.gz",
+  "source_names": [
+    "玫瑰五月花瓣"
+  ],
+  "tags": [],
+  "uploader_id": "@玫瑰五月花瓣",
+  "url": "https://www.youtube.com/channel/UCCymS8jwpWLx58yWp4k1xxg",
+  "vendor": "youtube",
+  "vendor_id": "UCCymS8jwpWLx58yWp4k1xxg",
+  "view_count": null
+}

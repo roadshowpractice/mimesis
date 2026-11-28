@@ -1,0 +1,62 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:37:33+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCwC68CcfhN5dT0JvZ-wRRCw"
+  },
+  "channel": "Military Valen",
+  "channel_follower_count": 5780,
+  "channel_id": "UCwC68CcfhN5dT0JvZ-wRRCw",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCwC68CcfhN5dT0JvZ-wRRCw",
+  "description": "MILITARY VALEN – Decoding Modern Warfare & Tactics\nWelcome to Military Valen, your ultimate source for deep-dive military analysis,\nbattlefield storytelling, and combat tactics.\nWarfare has evolved. It’s about precision strikes, drone supremacy, and high-stakes\ndecisions that change history in seconds. We break down modern conflicts and bring\nyou right into the action.\nWhat to expect:\n🎯 Tactical Breakdowns: How ambushes and strategic strikes are executed.\n🚁 Drone & Tech Warfare: The devastating impact of FPV drones, stealth UAVs, and\nnext-gen weapons.\n🔥 Battlefield Stories: Gripping narratives of critical frontlines and crucial moments\nwhere one side outsmarts the other.\nWe analyze the HOW and the WHY behind every explosion and victory.\n🔔 SUBSCRIBE NOW to never miss a strategic update!\nV for Valor. V for Victory.\nDisclaimer: Content is strictly for educational & documentary purposes. We do not\npromote violence.\n",
+  "entity": "channel",
+  "id": "UCwC68CcfhN5dT0JvZ-wRRCw",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UCwC68CcfhN5dT0JvZ-wRRCw/channel__UCwC68CcfhN5dT0JvZ-wRRCw.raw.json.gz",
+  "source_names": [
+    "Military Valen"
+  ],
+  "tags": [
+    "military",
+    "army",
+    "nato",
+    "defence",
+    "ukraine",
+    "soldiers",
+    "air force",
+    "ukraine war",
+    "ukrainian drones",
+    "russia-ukraine war",
+    "ukrainian drone strike",
+    "ukrainian drones struck",
+    "ukrainian drone attack",
+    "ukrainian drone strike russia",
+    "Military Valen"
+  ],
+  "uploader_id": "@MilitaryValen",
+  "url": "https://www.youtube.com/channel/UCwC68CcfhN5dT0JvZ-wRRCw",
+  "vendor": "youtube",
+  "vendor_id": "UCwC68CcfhN5dT0JvZ-wRRCw",
+  "view_count": null
+}

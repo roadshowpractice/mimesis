@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:36:28+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCsX_p1TXcnfMzV6uI-fNzPw"
+  },
+  "channel": "Tin Foil Hat Podcast Clips",
+  "channel_follower_count": 8950,
+  "channel_id": "UCsX_p1TXcnfMzV6uI-fNzPw",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCsX_p1TXcnfMzV6uI-fNzPw",
+  "description": "NOT MEDICAL ADVICE\n\nThis channel may contain content that discusses sensitive or controversial topics. The content is intended for informational and educational purposes only. It does not constitute professional advice or endorsement of any specific viewpoint. Views and opinions expressed do not necessarily reflect those of the channel owner. Please use your discretion when viewing and do not engage in any harmful or illegal activities as a result of the content. The channel owner is not responsible for any actions taken based on the information provided.\n\nInteresting short and long clips from the Tin Foil Hat podcast with Sam Tripoli, they are also uploaded to rumble, link below.\n\n \n\n\n\n\n#tinfoilhat #samtripoli #Conspiracy #Conspiracies #comedy #podcast #podcastclips \n",
+  "entity": "channel",
+  "id": "UCsX_p1TXcnfMzV6uI-fNzPw",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCsX_p1TXcnfMzV6uI-fNzPw/channel__UCsX_p1TXcnfMzV6uI-fNzPw.raw.json.gz",
+  "source_names": [
+    "Tin Foil Hat Podcast Clips"
+  ],
+  "tags": [],
+  "uploader_id": "@TinFoilHatPodcastClips",
+  "url": "https://www.youtube.com/channel/UCsX_p1TXcnfMzV6uI-fNzPw",
+  "vendor": "youtube",
+  "vendor_id": "UCsX_p1TXcnfMzV6uI-fNzPw",
+  "view_count": null
+}

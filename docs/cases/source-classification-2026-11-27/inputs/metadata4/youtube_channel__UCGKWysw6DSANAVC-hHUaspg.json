@@ -1,0 +1,53 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:27:36+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCGKWysw6DSANAVC-hHUaspg"
+  },
+  "channel": "The Russian Dude",
+  "channel_follower_count": 275000,
+  "channel_id": "UCGKWysw6DSANAVC-hHUaspg",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCGKWysw6DSANAVC-hHUaspg",
+  "description": "What's up investors, it's the Russian Dude.\n\nI make daily updates on Russia Ukraine. Videos are 12-15 minute summaries of all the major events that happened that day, including footage from Ukraine.\n\nThis video format is PERFECT for those, who do not have much free time to scroll through hundreds of news, but want to stay up to date. Just wear your headphones, start one of my news summaries, and listen to several carefully selected articles.\n\nCheck out my second channel The Russian Dude Investing for investing related news updates.\n\nThank you so much for your attention, stay safe, and see you tomorrow!\n",
+  "entity": "channel",
+  "id": "UCGKWysw6DSANAVC-hHUaspg",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCGKWysw6DSANAVC-hHUaspg/channel__UCGKWysw6DSANAVC-hHUaspg.raw.json.gz",
+  "source_names": [
+    "The Russian Dude"
+  ],
+  "tags": [
+    "russia",
+    "ukraine",
+    "russia ukraine war",
+    "russia ukraine news",
+    "russia ukraine updates",
+    "the russian dude"
+  ],
+  "uploader_id": "@TheRussianDude",
+  "url": "https://www.youtube.com/channel/UCGKWysw6DSANAVC-hHUaspg",
+  "vendor": "youtube",
+  "vendor_id": "UCGKWysw6DSANAVC-hHUaspg",
+  "view_count": null
+}

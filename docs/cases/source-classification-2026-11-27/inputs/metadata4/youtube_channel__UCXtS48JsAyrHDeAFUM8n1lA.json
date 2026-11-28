@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:31:47+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCXtS48JsAyrHDeAFUM8n1lA"
+  },
+  "channel": "Thou Shalt Check",
+  "channel_follower_count": 1370,
+  "channel_id": "UCXtS48JsAyrHDeAFUM8n1lA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCXtS48JsAyrHDeAFUM8n1lA",
+  "description": "The Bible and the Quran, fact-checked.\n\nHere we take the big stories of the Bible and the Quran and work them like a case, from the very beginning.\n\nThe method never changes, and you can check it. We go to the primary sources: the Hebrew or Greek text, Josephus, Tacitus, the Quran, the manuscripts, the excavation reports. Every time you get the exact reference, so you can read it yourself and tell me I'm wrong. We separate what is proven, what is probable and what is still a guess. And where the sources say nothing, so do we.\n\nThe reading list is in the pinned comment.\n\n📖 Every investigation is in one book, \"The Bible and the Quran, Fact-Checked\", which grows with every new edition: https://cycylight31.gumroad.com/l/thoushaltcheckgumroadcomlfact-checked\n\nDon't take my word for it. Check.\n\nThou Shalt Check.\n",
+  "entity": "channel",
+  "id": "UCXtS48JsAyrHDeAFUM8n1lA",
+  "modified_date": null,
+  "playlist_count": null,
+  "raw_metadata_path": "raw/channel__UCXtS48JsAyrHDeAFUM8n1lA/channel__UCXtS48JsAyrHDeAFUM8n1lA.raw.json.gz",
+  "source_names": [
+    "Thou Shalt Check"
+  ],
+  "tags": [],
+  "uploader_id": "@ThouShaltCheck",
+  "url": "https://www.youtube.com/channel/UCXtS48JsAyrHDeAFUM8n1lA",
+  "vendor": "youtube",
+  "vendor_id": "UCXtS48JsAyrHDeAFUM8n1lA",
+  "view_count": null
+}

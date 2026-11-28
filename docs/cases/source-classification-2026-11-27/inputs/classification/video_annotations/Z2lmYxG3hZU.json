@@ -1,0 +1,51 @@
+{
+  "attached_at_utc": "2026-11-28T00:38:34+00:00",
+  "attached_by": "root",
+  "cards": [
+    {
+      "candidate": "maxresdefault",
+      "card_manifest": "cards/Z2lmYxG3hZU/card.json",
+      "fetched_at_utc": "2026-11-28T00:43:53+00:00",
+      "file": "cards/Z2lmYxG3hZU/23b301a6e8526ff22c6d79b194ce980d5344090ee830b0620c00275e8ad34b5a.jpg",
+      "height": 720,
+      "sha256": "23b301a6e8526ff22c6d79b194ce980d5344090ee830b0620c00275e8ad34b5a",
+      "url": "https://i.ytimg.com/vi/Z2lmYxG3hZU/maxresdefault.jpg",
+      "width": 1280
+    }
+  ],
+  "channel_id": "UC7ddSzBrkukSCJzMIXfGEdg",
+  "note": "John's observations: human operator (faithful) plus gen-AI-disinfo card hook and ethics=challenged.",
+  "source": "Jack Cocchiarella",
+  "source_priors": [
+    {
+      "basis": "John 2026-11-27: one of the worst in terms of putting gen-AI disinfo on the card as a hook.",
+      "believer": "John",
+      "claim": "hook_integrity",
+      "claim_value": "gen_ai_disinfo",
+      "confidence": "high",
+      "entity": null,
+      "note": "Card/thumbnail hook uses generative-AI disinformation.",
+      "recorded_at": "2026-11-28T00:38:33+00:00",
+      "representation": null,
+      "sha256": "2bc915799e01c4c9d96810b2f1065ccdbf0d86d2245797e40a8fd4b2b7844f97"
+    },
+    {
+      "basis": "John 2026-11-27: ethically challenged in my book.",
+      "believer": "John",
+      "claim": "ethics",
+      "claim_value": "challenged",
+      "confidence": "high",
+      "entity": null,
+      "note": "Ethics assessment; separate from entity/representation.",
+      "recorded_at": "2026-11-28T00:38:33+00:00",
+      "representation": null,
+      "sha256": "ff223a78d7a2db4452c7dbbc60a1ce4efaf04af3b200232d75569a0a6e1da76d"
+    }
+  ],
+  "video_id": "Z2lmYxG3hZU",
+  "video_metadata": {
+    "path": "/home/chromie/repos/yt-sources-metadata/data/export/dlwm/metadata4/youtube__Z2lmYxG3hZU.json",
+    "sha256": "4146bde6b67cc0e50d5217abec0be7f256d4a132d5614e79f6ad73a7699bd8bd"
+  },
+  "video_url": "https://www.youtube.com/watch?v=Z2lmYxG3hZU"
+}

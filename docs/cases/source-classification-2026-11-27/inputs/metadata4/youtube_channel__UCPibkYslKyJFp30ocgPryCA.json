@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:29:54+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCPibkYslKyJFp30ocgPryCA"
+  },
+  "channel": "Valhalla VFT",
+  "channel_follower_count": 574000,
+  "channel_id": "UCPibkYslKyJFp30ocgPryCA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UCPibkYslKyJFp30ocgPryCA",
+  "description": "My name is Nate Cornacchia and I am a retired green beret out of 1st SFG. I spent 10 years in Army Special Forces and my military combat honors include the Army Commendation Medal w/ Valor, Army Commendation medal with C device, and AAM with C device, all from operations in Afghanistan. \n\nMaster's Degree in Business Administration\n\nClick Here to Book A sponsorship with me:\n\nValhalla@leviathangroupllc.com\n\nBusiness and Media Inquiries\n\nMedia@ValhallaVFT.com\n\n",
+  "entity": "channel",
+  "id": "UCPibkYslKyJFp30ocgPryCA",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCPibkYslKyJFp30ocgPryCA/channel__UCPibkYslKyJFp30ocgPryCA.raw.json.gz",
+  "source_names": [
+    "Valhalla VFT"
+  ],
+  "tags": [],
+  "uploader_id": "@ValhallaVFT",
+  "url": "https://www.youtube.com/channel/UCPibkYslKyJFp30ocgPryCA",
+  "vendor": "youtube",
+  "vendor_id": "UCPibkYslKyJFp30ocgPryCA",
+  "view_count": null
+}

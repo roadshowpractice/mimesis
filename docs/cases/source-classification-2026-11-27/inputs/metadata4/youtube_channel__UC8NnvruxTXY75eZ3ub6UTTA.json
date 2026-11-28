@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:25:16+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UC8NnvruxTXY75eZ3ub6UTTA"
+  },
+  "channel": "Randal Rauser - The Tentative Apologist",
+  "channel_follower_count": 9510,
+  "channel_id": "UC8NnvruxTXY75eZ3ub6UTTA",
+  "channel_is_verified": null,
+  "channel_url": "https://www.youtube.com/channel/UC8NnvruxTXY75eZ3ub6UTTA",
+  "description": "Theology, apologetics, and Christian worldview, the YouTube channel of Randal Rauser (aka The Tentative Apologist) has it all! For more, visit randalrauser.com.",
+  "entity": "channel",
+  "id": "UC8NnvruxTXY75eZ3ub6UTTA",
+  "modified_date": null,
+  "playlist_count": 2,
+  "raw_metadata_path": "raw/channel__UC8NnvruxTXY75eZ3ub6UTTA/channel__UC8NnvruxTXY75eZ3ub6UTTA.raw.json.gz",
+  "source_names": [
+    "Randal Rauser - The Tentative Apologist"
+  ],
+  "tags": [],
+  "uploader_id": "@Randal_Rauser",
+  "url": "https://www.youtube.com/channel/UC8NnvruxTXY75eZ3ub6UTTA",
+  "vendor": "youtube",
+  "vendor_id": "UC8NnvruxTXY75eZ3ub6UTTA",
+  "view_count": null
+}

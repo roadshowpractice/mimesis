@@ -1,0 +1,50 @@
+{
+  "_provenance": {
+    "attempt": 1,
+    "dropped_keys": [
+      "_format_sort_fields",
+      "automatic_captions",
+      "formats",
+      "heatmap",
+      "http_headers",
+      "requested_downloads",
+      "requested_formats",
+      "storyboards",
+      "subtitles",
+      "thumbnails"
+    ],
+    "extractor": "YoutubeTab",
+    "fetched_at_utc": "2026-11-27T21:29:04+00:00",
+    "host": "hogan-Lenovo-IdeaPad-S145-15IWL",
+    "input_sha256": "b4329d26abfffcf5936a08062eec389a5acf82c4f50bbc4dc3738e26ecd884c1",
+    "python": "3.12.16",
+    "run_id": "2026-11-27_r1",
+    "step": "fetch-channels",
+    "tool": "yt-dlp 2026.11.23",
+    "url": "https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA"
+  },
+  "channel": "Luke Beasley",
+  "channel_follower_count": 1610000,
+  "channel_id": "UCM05jgFNwoeXvWfO9GuExzA",
+  "channel_is_verified": true,
+  "channel_url": "https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA",
+  "description": "The Luke Beasley Show is a political humor and commentary program! Videos posted daily.\n\nTune in to the show Mon-Fri live on YouTube at noon(ish) ET!\n\nWant to support what we do and gain access to the daily, members-only Bonus Show?\nBecome a member by clicking the join button!\n",
+  "entity": "channel",
+  "id": "UCM05jgFNwoeXvWfO9GuExzA",
+  "modified_date": null,
+  "playlist_count": 3,
+  "raw_metadata_path": "raw/channel__UCM05jgFNwoeXvWfO9GuExzA/channel__UCM05jgFNwoeXvWfO9GuExzA.raw.json.gz",
+  "source_names": [
+    "Luke Beasley"
+  ],
+  "tags": [
+    "politics",
+    "progressive",
+    "liberal"
+  ],
+  "uploader_id": "@LukeBeasley",
+  "url": "https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA",
+  "vendor": "youtube",
+  "vendor_id": "UCM05jgFNwoeXvWfO9GuExzA",
+  "view_count": null
+}
