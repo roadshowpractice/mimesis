@@ -1,0 +1,17 @@
+# Audio / interview analysis tools (numpy + ffmpeg + optional scipy/matplotlib)
+#
+# The base repo venv (venv/) already pins numpy==1.24.4 and has yt-dlp etc.
+# These pins are for bin/voice_range.py, bin/interview_scene_split.py,
+# bin/srt_similarity.py, bin/interview_characteristics.py and
+# lib/mimesis/speakers.py.
+#
+# ffmpeg is a system binary, not a pip package:
+#   ffmpeg -version     (expect 8.x here)
+#
+# scipy is only needed by interview_characteristics.py (clustering/DCT/median
+# filtering); voice_range.py, interview_scene_split.py and speaker_scenes.py are
+# numpy + ffmpeg only. matplotlib is only used for the optional timeline plot.
+
+numpy==1.24.4
+scipy==1.13.1
+matplotlib==3.8.4
