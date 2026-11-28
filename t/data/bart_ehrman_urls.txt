@@ -1,0 +1,22 @@
+# Bart Ehrman videos — "Misquoting Jesus" set plus related uploads
+# four entries probed 2026-11-23 with yt-dlp 2026.10.21 (public)
+# one URL per line; blank lines and # comments are ignored
+# roughly short -> long; entries with unverified duration are last
+
+# C-SPAN interview, 10m32s
+https://www.youtube.com/watch?v=5etsLwBM_Tc
+
+# WPSU "Misquoting Jesus", 21m43s
+https://www.youtube.com/watch?v=RQW5lm3hR2M
+
+# National Cathedral Lecture — Misquoting Jesus, 48m25s
+https://www.youtube.com/watch?v=Pz-z8j67Ids
+
+# Full lecture — Misquoting Jesus in the Bible, 95m20s
+https://www.youtube.com/watch?v=pfheSAcCsrE
+
+# Bart Fact Checks Apologist Wes Huff (id -o0pScm2dK4), added 2026-11-23
+# title/author from oEmbed; duration unverified — yt-dlp hit YouTube's
+# "Sign in to confirm you're not a bot" on every player client, so live
+# runs need cookies until that clears
+https://www.youtube.com/watch?v=-o0pScm2dK4

@@ -1,0 +1,6 @@
+Revision history for Acme-Frobnitz (Perl harness in mimesis)
+
+0.06    2026-11-05
+        Restored the Perl harness dropped when mimesis went Python-only:
+        Acme::Frobnitz, Makefile.PL and a live prove suite (download +
+        watermark) that drives the shared frobnitz/mimesis pipeline.
