@@ -23,7 +23,10 @@ logger.info(f"📦 {__name__} imported into {__file__}")
 
 def whisper_transcribe_full_video(video_path):
     import whisper
-    from moviepy.editor import VideoFileClip
+    try:  # moviepy < 2.0
+        from moviepy.editor import VideoFileClip
+    except ModuleNotFoundError:  # moviepy >= 2.0
+        from moviepy import VideoFileClip
     import tempfile
     import os
 
@@ -44,7 +47,10 @@ def whisper_transcribe_full_video(video_path):
 
 def whisper_transcribe_video_by_minute(video_path):
     import whisper
-    from moviepy.editor import VideoFileClip
+    try:  # moviepy < 2.0
+        from moviepy.editor import VideoFileClip
+    except ModuleNotFoundError:  # moviepy >= 2.0
+        from moviepy import VideoFileClip
     import tempfile
     import os
 

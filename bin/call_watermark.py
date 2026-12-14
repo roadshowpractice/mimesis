@@ -39,14 +39,18 @@ if __name__ == "__main__":
 
         logger.info(f"Processing video file: {input_video_path}")
 
-        # Locate and read metadata JSON
-        # Fallback: guess based on input path
-        json_path = os.path.join("metadata", os.path.basename(input_video_path).replace(".mp4", ".json"))
+        # Locate and read metadata JSON: beside the media first, then ./metadata.
+        stem = os.path.splitext(os.path.basename(input_video_path))[0]
+        json_candidates = [
+            os.path.splitext(input_video_path)[0] + ".json",
+            os.path.join("metadata", f"{stem}.json"),
+        ]
+        json_path = next((p for p in json_candidates if os.path.isfile(p)), None)
 
-        logger.info(f"Looking for metadata file: {json_path}")
+        logger.info(f"Looking for metadata file: {json_candidates}")
 
-        if not os.path.isfile(json_path):
-            logger.error(f"Metadata file not found: {json_path}")
+        if not json_path:
+            logger.error(f"Metadata file not found: {json_candidates}")
             sys.exit(1)
 
         try:

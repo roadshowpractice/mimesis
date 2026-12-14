@@ -81,10 +81,14 @@ def main():
         download_date = datetime.now().strftime("%Y-%m-%d")
         download_path = os.path.join(target_usb, download_date)
 
-        # Check if the USB is mounted and writable
+        # The target may be a mounted USB stick or a local harness directory.
         if not os.path.exists(target_usb):
-            logger.error(f"Error: USB drive {target_usb} is not mounted.")
-            sys.exit(1)
+            try:
+                os.makedirs(target_usb, exist_ok=True)
+                logger.warning(f"Target {target_usb} did not exist; created it.")
+            except OSError as exc:
+                logger.error(f"Error: cannot create target {target_usb}: {exc}")
+                sys.exit(1)
 
         if not os.path.exists(download_path):
             logger.warning(f"Download path {download_path} does not exist. Creating it now.")
@@ -121,67 +125,67 @@ def main():
         logger.warning("❌ No metadata found for URL. Proceeding with download...")
 
         # Prepare parameters for function calls
+        video_download = dict(app_config.get("video_download", {}))
+        cookie_path = app_config.get("cookie_path") or video_download.get("cookie_path")
+        if cookie_path and not os.path.exists(os.path.expanduser(cookie_path)):
+            logger.warning(f"Cookie file not found, ignoring: {cookie_path}")
+            cookie_path = None
+        video_download["cookie_path"] = cookie_path
+
         params = {
             "download_path": download_path,
-            "cookie_path": app_config.get("cookie_path"),
+            "cookie_path": cookie_path,
+            "video_download": video_download,
             "url": url,
             "host": host,
             **app_config.get("watermark_config", {}),
         }
 
-        params["task"] = task  # ✅ add this
+        params["task"] = task
 
         # Log initial params before any function call
         logger.debug(f"Initial params: {params}")
+
+        # Metadata + filename must exist before yt-dlp writes the file.
+        for func in (downloader5.mask_metadata, downloader5.create_original_filename):
+            logger.info(f"➡️ Calling: {func.__name__}")
+            try:
+                result = func(params)
+                if result:
+                    params.update(result)
+            except Exception as e:
+                logger.error(f"Error in {func.__name__}: {e}")
+                logger.debug(traceback.format_exc())
+
+        if not params.get("original_filename"):
+            logger.error("Could not derive an output filename; aborting.")
+            sys.exit(1)
 
         # Execute the downloader function (to fetch the video)
         try:
             downloader_result = downloader5.download_video(params)
             if not downloader_result:  # If no video was downloaded
-                logger.warning(f"No video to download for URL: {url}. Skipping to next URL.")
-                return  # Exit this function early and move to the next URL
+                logger.warning(f"No video to download for URL: {url}.")
+                return
+            params.update(downloader_result)
         except Exception as e:
             logger.error(f"Error in downloading video for URL: {url}: {e}")
-            return  # Exit this function early and move to the next URL
+            logger.debug(traceback.format_exc())
+            return
 
-        # Continue with other functions only if video is successfully downloaded
-        function_calls = [
-            downloader5.mask_metadata,
-            downloader5.create_original_filename,
-            store_params_as_json,
-            copy_metadata_to_backup,
-            extend_metadata_with_task_output,
-        ]
-
-        for func in function_calls:
-            logger.info(f"➡️ Calling: {func.__name__}")
-            try:
-                # Log the params before calling the function
-                logger.debug(f"Before calling {func.__name__}, params: {params}")
-
-                result = func(params)
-
-                if result:  # If the function returns a result (typically a dictionary)
-                    params.update(result)
-                    # Log the params after the function has updated it
-                    logger.debug(f"After calling {func.__name__}, updated params: {params}")
-
-            except Exception as e:
-                logger.error(f"Error in {func.__name__}: {e}")
-                logger.debug(traceback.format_exc())
-
-        # Final output check
+        # Persist metadata next to the media, then mark the download task done.
+        saved = store_params_as_json(params)
+        if saved:
+            params.update(saved)
+        metadata_path = params.get("config_json") or params.get("full_metadata_json")
         original_filename = params.get("original_filename")
+        if metadata_path:
+            add_default_tasks_to_metadata(metadata_path)
+            update_task_output_path(metadata_path, task, original_filename)
+
         if original_filename:
             logger.info(f"Downloaded file: {original_filename}")
-
-            metadata_path = params.get("full_metadata_json")
-            if metadata_path:
-                add_default_tasks_to_metadata(metadata_path)
-                update_task_output_path(metadata_path, task, original_filename)  # ✅ ← Add this
-            else:
-                logger.warning("No metadata path found — skipping default task injection.")
-
+            print(original_filename)
         else:
             logger.warning("No filename produced after download.")
 

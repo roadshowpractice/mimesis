@@ -7,6 +7,9 @@ from urllib.parse import urlparse, parse_qs
 def sanitize_facebook_url(url: str) -> str:
     """Return a simplified Facebook video URL if possible."""
     parsed = urlparse(url)
+    host = (parsed.netloc or "").lower()
+    if "facebook.com" not in host and "fb.watch" not in host:
+        return url
 
     # Query parameter based share URLs
     qs = parse_qs(parsed.query)

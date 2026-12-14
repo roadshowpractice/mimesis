@@ -276,10 +276,22 @@ def smooth_labels(lab: np.ndarray, min_run: int = 2, k: int = 2) -> np.ndarray:
     return lab
 
 
-def silhouette(F: np.ndarray, lab: np.ndarray) -> float:
+def silhouette(F: np.ndarray, lab: np.ndarray, max_points: int = 2000) -> float:
+    """Mean silhouette over the points, subsampled to at most max_points.
+
+    The exact metric is O(n^2 * dim); a long recording yields >10k windows and
+    the full pairwise array is tens of GiB. An even subsample keeps the estimate
+    stable and bounded (silhouette is a summary, not a per-point result).
+    """
+    F = np.asarray(F)
+    lab = np.asarray(lab)
     n = len(F)
     if n < 3:
         return 0.0
+    if n > max_points:
+        idx = np.linspace(0, n - 1, max_points).astype(int)
+        F, lab = F[idx], lab[idx]
+        n = max_points
     d = np.sqrt(((F[:, None, :] - F[None, :, :]) ** 2).sum(axis=2))
     s = []
     for i in range(n):

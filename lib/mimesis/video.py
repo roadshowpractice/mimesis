@@ -46,13 +46,22 @@ import tempfile
 import time
 import platform
 import speech_recognition as sr
-from moviepy.editor import (
-    VideoFileClip,
-    TextClip,
-    CompositeVideoClip,
-    ColorClip,
-    concatenate_videoclips,
-)
+try:  # moviepy < 2.0
+    from moviepy.editor import (
+        VideoFileClip,
+        TextClip,
+        CompositeVideoClip,
+        ColorClip,
+        concatenate_videoclips,
+    )
+except ModuleNotFoundError:  # moviepy >= 2.0
+    from moviepy import (
+        VideoFileClip,
+        TextClip,
+        CompositeVideoClip,
+        ColorClip,
+        concatenate_videoclips,
+    )
 import threading
 import platform
 
@@ -106,7 +115,7 @@ def initialize_logging(log_name: str = "tja", log_dir: str = "./logs") -> loggin
         file_handler.setFormatter(file_formatter)
         root_logger.addHandler(file_handler)
 
-        console_handler = logging.StreamHandler(sys.stdout)
+        console_handler = logging.StreamHandler(sys.stderr)
         console_handler.setLevel(logging.INFO)
         console_formatter = logging.Formatter(
             "%(asctime)s - %(levelname)s - %(message)s"

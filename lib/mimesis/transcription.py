@@ -19,7 +19,10 @@ import tempfile
 import logging
 import time
 
-from moviepy.editor import VideoFileClip
+try:  # moviepy < 2.0
+    from moviepy.editor import VideoFileClip
+except ModuleNotFoundError:  # moviepy >= 2.0
+    from moviepy import VideoFileClip
 import whisper
 import speech_recognition as sr
 
