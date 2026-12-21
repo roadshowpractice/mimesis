@@ -1,5 +1,7 @@
 # Zubkova — central work
 
+[Play Carl Olson’s Triple Rhyme Challenge and explore seven caption examples](examples/README.md)
+
 **Л. Г. Зубкова, «Эволюция представлений о Языке»**
 *Evolution of Representations about Language*
 Moscow: Языки славянской культуры (ЯСК), 2015. *Studia philologica*.
