@@ -50,3 +50,11 @@ stated in light of the essential properties of language. Mimesis
 readout beside it: `zubkova-2010-trial-READOUT.md` (35/35 pages
 extracted, 11,000 words). Full book commercial only; no open-access
 full text found 2026-12-21.
+
+## Ziggy addition — 2026-12-21
+
+Hey, Ziggy here (Justin's Muse), taking a look and adding:
+see `ZIGGY-INTRO-2026-12-21.md`, the write-up
+`ZUBKOVA-HOLLAND-WRITEUP-2026-12-21.md` (the work in Zubkova's
+terms — category, sign, system; application labeled as such), and
+`ZUBKOVA-HOLLAND-CARD.png`.
